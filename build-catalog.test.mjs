@@ -118,6 +118,10 @@ test("source links open the exact flyer page or store offer", () => {
   })) };
   const source = (retailer, flyer) => catalogOffers([{ retailer, flyer }]).offers[0].source;
   assert.equal(source("lidl", lidlFlyer), "https://www.lidl.de/l/prospekte/weekly-flyer/view/flyer/page/2?_ab=1&lf=HHZ");
+  const moved = { ...lidlFlyer, source: { ...lidlFlyer.source, web: { flyer: "new-flyer", pages: { 2: 3 } } } };
+  assert.equal(source("lidl", moved), "https://www.lidl.de/l/prospekte/new-flyer/view/flyer/page/3?_ab=1&lf=HHZ");
+  const gone = { ...lidlFlyer, source: { ...lidlFlyer.source, web: { flyer: null } } };
+  assert.equal(source("lidl", gone), "https://www.lidl.de/c/online-prospekte/s10005610");
   assert.equal(source("aldi", ALDI), "https://prospekt.aldi-sued.de/kw48-26-op-mp/page/6");
   assert.equal(source("edeka", edekaFlyer), "https://www.edeka.de/maerkte/034462/angebote/#angebot-d2ed0155-a88f-4a5a-92a2-428e3d569a69");
   assert.equal(source("edeka", EDEKA), EDEKA.source.flyer_url);

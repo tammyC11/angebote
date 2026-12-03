@@ -1,0 +1,40 @@
+name: Check Lidl links
+
+# Lidl takes flyers offline or replaces them during the week, which breaks the catalog's links.
+# No Claude calls: this only checks which flyers still exist and rebuilds catalog.js.
+
+on:
+  schedule:
+    - cron: "0 5 * * *" # every day, 05:00 UTC
+  workflow_dispatch:
+
+# Shared with refresh-offers: both commit data/ and catalog.js.
+concurrency:
+  group: refresh-offers
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  relink:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run relink-lidl
+      - run: npm run build-catalog
+      - name: Commit and push
+        run: |
+          git add data/lidl catalog.js
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Lidl links ($(date -u +%Y-%m-%d))"
+          git push

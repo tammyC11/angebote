@@ -115,6 +115,14 @@ node scripts/find-lidl-flyer-url.mjs | while read -r url; do npm run extract-fly
 Each flyer is saved as `data/lidl/<PDF name>-<hash>.json`; the hash is the end of the flyer's identifier,
 so two flyers with the same PDF name don't overwrite each other.
 
+## Lidl links
+
+Lidl takes flyers offline after their week, and sometimes replaces a running flyer with a corrected
+one under a new identifier, which breaks the links to it. `npm run relink-lidl` checks every flyer
+in `data/lidl/`: a replaced flyer is linked to the same week's flyer that shows its products, and a
+flyer that is gone is linked to Lidl's flyer overview. Run `npm run build-catalog` afterwards. The
+`check-lidl-links` workflow does both every morning. No API key is needed.
+
 ## get-edeka-offers
 
 `scripts/get-edeka-offers.mjs` reads one EDEKA store's weekly offers from edeka.de and

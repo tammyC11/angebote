@@ -5,7 +5,11 @@
     "title": "30.11.2026 – 05.12.2026",
     "offer_start": "2026-11-30",
     "offer_end": "2026-12-05",
-    "image_key": "image"
+    "image_key": "image",
+    "web": {
+      "flyer": "aktionsprospekt-30-11-2026-05-12-2026-103c56",
+      "pages": {}
+    }
   },
   "model": "claude-sonnet-5-5",
   "prompt_sha256": "c2ea0bfc946dd3c4d77aa84278fd604988905dee64824377e242ec6589f37664",

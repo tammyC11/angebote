@@ -11,7 +11,7 @@ export const RETAILERS = ["lidl", "aldi", "edeka"];
 
 const UNIT_LINE = /^(Grundpreis(?! mit App)|(?:1\s*)?(?:kg|l|100\s*g)\s*(?:-Preis|=))/i;
 
-function offerSource(retailer, flyerUrl, pageNumber, edeka) {
+function offerSource(retailer, flyerUrl, pageNumber, edeka, web) {
   const url = URL.parse(flyerUrl);
   if (!url) return null;
   if (retailer === "edeka" && edeka?.uuid) {
@@ -19,11 +19,13 @@ function offerSource(retailer, flyerUrl, pageNumber, edeka) {
     return url.href;
   }
   if (retailer === "lidl") {
-    const slug = url.searchParams.get("flyer_identifier");
-    if (!slug || !Number.isInteger(pageNumber) || pageNumber < 1) {
+    // `web` is written by scripts/relink-lidl.mjs when Lidl took the flyer offline or replaced it
+    const slug = web ? web.flyer : url.searchParams.get("flyer_identifier");
+    const page = web?.pages?.[pageNumber] ?? pageNumber;
+    if (!slug || !Number.isInteger(page) || page < 1) {
       return "https://www.lidl.de/c/online-prospekte/s10005610";
     }
-    return `https://www.lidl.de/l/prospekte/${encodeURIComponent(slug)}/view/flyer/page/${pageNumber}?_ab=1&lf=HHZ`;
+    return `https://www.lidl.de/l/prospekte/${encodeURIComponent(slug)}/view/flyer/page/${page}?_ab=1&lf=HHZ`;
   }
   if (retailer === "aldi" && Number.isInteger(pageNumber) && pageNumber > 0) {
     url.pathname = url.pathname.replace(/\/$/, "") + "/page/" + pageNumber;
@@ -33,7 +35,7 @@ function offerSource(retailer, flyerUrl, pageNumber, edeka) {
 
 /** One product → the offer the page shows. */
 export function toOffer(retailer, flyer, product, { page, edeka, aldi }) {
-  const { offer_start: week, offer_end: weekEnd, flyer_url: source, title, flyer_id } = flyer.source;
+  const { offer_start: week, offer_end: weekEnd, flyer_url: source, title, flyer_id, web } = flyer.source;
   const identity = aldi?.id ?? edeka?.offer_id ?? [product.product, product.brand, product.page, product.image_bbox].join("|");
   const id = createHash("sha256")
     .update(JSON.stringify([retailer, week, weekEnd, retailer === "edeka" ? flyer_id : null, identity]))
@@ -47,7 +49,7 @@ export function toOffer(retailer, flyer, product, { page, edeka, aldi }) {
     retailer,
     week,
     weekEnd,
-    source: offerSource(retailer, source, product.page, edeka),
+    source: offerSource(retailer, source, product.page, edeka, web),
     store: retailer === "edeka" ? title.split(":")[0] : null,
     name: product.product,
     names: { en: product.product_en?.trim() || product.product, "zh-TW": product.product_zh_tw?.trim() || product.product },
