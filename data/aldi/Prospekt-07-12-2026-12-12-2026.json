@@ -1,0 +1,5544 @@
+{
+  "source": {
+    "flyer_url": "https://prospekt.aldi-sued.de/kw50-26-op-mp/",
+    "flyer_id": "3577835",
+    "title": "ALDI SÜD Prospekt KW50: 07.12.2026 – 12.12.2026",
+    "offer_start": "2026-12-07",
+    "offer_end": "2026-12-12",
+    "image_key": "at1200"
+  },
+  "model": null,
+  "prompt_sha256": null,
+  "extracted_at": "2026-12-06T23:42:37.521Z",
+  "complete": true,
+  "failed_pages": [],
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages": [
+    {
+      "page": 1,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/b45408f6-3fd5-4031-a2e1-9d1fd24390a7-at1200.jpg",
+      "status": "ok",
+      "offers": 0,
+      "aldi": []
+    },
+    {
+      "page": 2,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/5b3d1dd3-9529-4222-9186-da883e80e3de-at1200.jpg",
+      "status": "ok",
+      "offers": 0,
+      "aldi": []
+    },
+    {
+      "page": 3,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/877b3d67-7b63-47e8-9085-8b27b1cd85c1-at1200.jpg",
+      "status": "ok",
+      "offers": 4,
+      "skipped": [
+        {
+          "title": "Apfel-Cheesecake ohne Backen",
+          "reason": "recipe"
+        }
+      ],
+      "aldi": [
+        {
+          "id": "792959_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 1.40",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Obst - Zitrusfrüchte",
+          "photo_url": "https://aldi-assets.publitas.com/2025-Image-Upload/Pubitas-Tagging/KW50/0000_51-2020_Clementinen-Mandarinen041.png.png"
+        },
+        {
+          "id": "229338_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Obst - Exotische Früchte",
+          "photo_url": "https://aldi-assets.publitas.com/2025-Image-Upload/Pubitas-Tagging/KW50/0000_39-2022_KiwiGruenZespri_V3.png"
+        },
+        {
+          "id": "778363_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Obst - Äpfel",
+          "photo_url": "https://aldi-assets.publitas.com/2025-Image-Upload/Pubitas-Tagging/KW50/0000_11-2021_BioBraeburn1.png"
+        },
+        {
+          "id": "457125_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Obst - Mangos",
+          "photo_url": "https://aldi-assets.publitas.com/2025-Image-Upload/Pubitas-Tagging/KW50/xxxx_34-2021_Mango-01_V2_1.png"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/c87685dc-62e6-4ac9-83df-12c88d0bff95-at1200.jpg",
+      "status": "ok",
+      "offers": 3,
+      "skipped": [
+        {
+          "title": "Auberginen-Zucchini-Lasagne",
+          "reason": "recipe"
+        }
+      ],
+      "aldi": [
+        {
+          "id": "230052_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Gemüse - Sonstiges Gemüse",
+          "photo_url": "https://aldi-assets.publitas.com/2025-Image-Upload/Pubitas-Tagging/KW50/0000_22-2021_Aubergine-06_v2.png"
+        },
+        {
+          "id": "228793_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 1.61",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Gemüse - Sonstiges Gemüse",
+          "photo_url": "https://aldi-assets.publitas.com/2025-Image-Upload/Pubitas-Tagging/KW50/xxxx_38-2121_Suppengruen-37652.png"
+        },
+        {
+          "id": "229921_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Gemüse - Gemüse (hart)",
+          "photo_url": "https://aldi-assets.publitas.com/2025-Image-Upload/Pubitas-Tagging/KW50/0000_03-2021_Gurke-0032_v3.png"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/b9fc684f-7adf-4eea-a730-14865aa44010-at1200.jpg",
+      "status": "ok",
+      "offers": 8,
+      "aldi": [
+        {
+          "id": "525617_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 6.83",
+          "badges": [],
+          "product_type": "Geflügel frisch - Hühnchen frisch",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/525617_001_Bio-PNL-Landhaehnchen-Fluegel-Natur_Produkt_001.png"
+        },
+        {
+          "id": "211573_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 14.98",
+          "badges": [],
+          "product_type": "Frischfleisch (ohne Schwein/Geflügel) - Rind frisch",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/211573_001_Bio-Rind-Gulasch-Bio-Rinder-Gulasch_Produkt_001.png"
+        },
+        {
+          "id": "763274_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 9.98",
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/763274_001_Spare-Ribs-Sweet-Chilli_Produkt_001.png"
+        },
+        {
+          "id": "211003_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 14.98",
+          "badges": [],
+          "product_type": "Fisch frisch - Fisch",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/211003_001_Norw-Lachs-Norwegischer-Lachs_Produkt_001.png"
+        },
+        {
+          "id": "725047_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 5.98",
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/725047_001_LTA-HF-3-Schwein-Gyros-Schwein-Gyros_Produkt_001.png"
+        },
+        {
+          "id": "685231_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 7.23",
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/685231_001_Haehnchen-Hackfleisch-FG-HF3-Haehn-Hackfleisch_Produkt_001.png"
+        },
+        {
+          "id": "615129_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/615129_001_FG-HF3-Puten-Schenkel-Puten-Schenkel_Produkt_001.png"
+        },
+        {
+          "id": "550932_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 12.98",
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/550932_001_Suppenfleisch-HF-3-Rind-Suppenfleisch_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/03542768-1b0f-40e6-8251-b7644ac58075-at1200.jpg",
+      "status": "ok",
+      "offers": 7,
+      "aldi": [
+        {
+          "id": "735880_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/735880_001_Roastbeef-am-Stueck-HF-3-Rind-Roastbeef_Produkt_001.png"
+        },
+        {
+          "id": "735883_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/735883_001_Rinderfilet-am-Stueck-HF-3-Rind-Filet_Produkt_001.png"
+        },
+        {
+          "id": "211065_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 9.99",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Fisch frisch - Fisch",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/211065_001_Lachsforelle-ganz_Produkt_001.png"
+        },
+        {
+          "id": "795038_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 9.98",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/795038_001_Haehnchen-Geschnetzeltes-Thai-Curry-Haehn-Geschnetzeltes-Thai-Curry-400g_Produkt_001_KI.png"
+        },
+        {
+          "id": "485543_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 9.99",
+          "badges": [
+            "Aktion",
+            "XXL"
+          ],
+          "product_type": "Geflügel frisch - Pute frisch",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/485543_001_Puten-Ministeaks-FG-Pute-Ministeaks-800g_Produkt_001.png"
+        },
+        {
+          "id": "341236_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 29.99",
+          "badges": [
+            "Aktion",
+            "XXL"
+          ],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/341236_001_Neuseelaendische-Lammfilets-FF-Lammfilet-mar-XXL-ca-500g_Produkt_001.png"
+        },
+        {
+          "id": "781714_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion",
+            "XXL"
+          ],
+          "product_type": "Geflügel frisch - Hühnchen frisch",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/781714_001_Haehnchen-Geschnetzeltes_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/1217739b-deba-4199-9870-a0cc928c92a7-at1200.jpg",
+      "status": "ok",
+      "offers": 7,
+      "aldi": [
+        {
+          "id": "281508_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 5.41",
+          "badges": [],
+          "product_type": "Nährmittel - Reis",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/281508_012_Express-Reis-Mediterran_Produkt_001.png"
+        },
+        {
+          "id": "203530_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 11.27 bzw. 9.39",
+          "badges": [],
+          "product_type": "Käse/Käseersatzprodukte - Käseerzeugnisse eigener Art",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/203530_002_Hirtenkaese-Patros-180150g-Kraeuter_Produkt_001.png"
+        },
+        {
+          "id": "205207_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 11.90",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Gekühlte Wurstwaren - Restliche Pökelware",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/205207_002_Finesse-Haehnbr-i-Ofe_Produkt_001.png"
+        },
+        {
+          "id": "290288_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "H-Milchprodukte/Milchersatzprodukte - Milchersatzprodukte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/290288_001_Hafer-Barista-Oatly-Hafer-Barista-1L_Produkt_001.png"
+        },
+        {
+          "id": "647983_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 5.09 bzw. 4.58",
+          "badges": [],
+          "product_type": "TK Fertiggerichte/Pizzas - Fertig-/Teilfertiggerichte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/647983_004_Fertiggericht-Frosta-Fertiggerichte-Bratkpf-m-Hae_Produkt_001.png"
+        },
+        {
+          "id": "414982_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 6.84 bzw. 5.53",
+          "badges": [],
+          "product_type": "TK Fleisch/Fisch - Fisch/Meeresfrüchte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/414982_002_Backfisch-oder-Fischstaebchen-Backfisch-Staebchen_Produkt_001.png"
+        },
+        {
+          "id": "211838_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 4.14",
+          "badges": [],
+          "product_type": "Gekühlte Fertiggerichte - Teigwaren",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/211838_001_Maultaschen-traditionell-schwaebisch-Buerger-Maultaschen-360g_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/c4f9be97-86f6-4df2-bbc9-7f74967c45e3-at1200.jpg",
+      "status": "ok",
+      "offers": 8,
+      "aldi": [
+        {
+          "id": "155723_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 8.33",
+          "badges": [],
+          "product_type": "Schokolade/Pralinen - Tafelschokolade",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/155723_001_Schokolade-Noisette_Produkt_001.png"
+        },
+        {
+          "id": "194317_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 3.51 bzw. 3.16",
+          "badges": [],
+          "product_type": "Bonbons/Kaugummi - Fruchtgummi",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/194317_004_Nimm2-Lachgummi-Apfellinge_Produkt_001.png"
+        },
+        {
+          "id": "567861_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "l-Preis 4.32",
+          "badges": [],
+          "product_type": "TK Desserts/Backwaren/Eis - Eis",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/567861_002_Magnum-Stieleis-Classic_Produkt_001.png"
+        },
+        {
+          "id": "465786_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "Preis je Anwendung 0.31 bzw. 0.25",
+          "badges": [],
+          "product_type": "Wasch-/Putz-/Reinigungsmittel - Waschmittel",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/465786_005_Kraft-Gel-Megapearls-oder-4-in-1-Discs-4-in-1-Discs-Universal_Produkt_002.png"
+        },
+        {
+          "id": "607375_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 13.95",
+          "badges": [],
+          "product_type": "Schokolade/Pralinen - Pralinen",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/607375_001_Rocher-Ferrero-Rocher-200g_Produkt_001.png"
+        },
+        {
+          "id": "182738_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "l-Preis 1.30; zzgl. Pfand 0.25",
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/182738_001_Pils-Krombacher-Pils-Dose-500ml_Produkt_001.png"
+        },
+        {
+          "id": "332911_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 35.48",
+          "badges": [],
+          "product_type": "Kaffee/Kakao - Kaffeekapseln",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/332911_001_NCC-Coffee-Caps-Lungo-6_Produkt_001.png"
+        },
+        {
+          "id": "738979_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "l-Preis 1.76; zzgl. Pfand 6 x 0.25 = 1.50",
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/738979_002_Coca-ColaCoca-Cola-ZeroFanta-CC-Zero-sugar_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/4e75b74e-c497-4d6b-8bb9-c57608245b54-at1200.jpg",
+      "status": "ok",
+      "offers": 5,
+      "aldi": [
+        {
+          "id": "153268_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 15.90",
+          "badges": [],
+          "product_type": "Nüsse/Trockenfrüchte - Trockenfrüchte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/153268_001_Bio-Maroni-Bio-Maroni-100g_Produkt_001.png"
+        },
+        {
+          "id": "512799_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 22.92, 8.09 bzw. 3.67",
+          "badges": [],
+          "product_type": "Backartikel - Backzutaten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/512799_003_Bio-Backzutaten-Bio-Backpulver-mit-Reinweinstein_Produkt_001.png"
+        },
+        {
+          "id": "592273_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 69.00",
+          "badges": [],
+          "product_type": "Backartikel - Backzutaten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/592273_001_Bio-Zitronen-oder-Orangenschale_Produkt_002.png"
+        },
+        {
+          "id": "512685_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "l-Preis 35.80",
+          "badges": [],
+          "product_type": "Backartikel - Backzutaten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/512685_001_Bio-Bourbon-Vanille-Extrakt-Bio-Vanilleextrakt_Produkt_001.png"
+        },
+        {
+          "id": "508668_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 15.90",
+          "badges": [],
+          "product_type": "Nüsse/Trockenfrüchte - Nüsse",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/508668_001_Bio-Haselnusskerne-oder-Mandeln-Bio-Mandeln-gemahlen_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/97e212f8-5a8e-447e-9469-8f302855d18e-at1200.jpg",
+      "status": "ok",
+      "offers": 7,
+      "aldi": [
+        {
+          "id": "202680_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 7.12 / Abtropfgewicht",
+          "badges": [],
+          "product_type": "Käse/Käseersatzprodukte - Käseerzeugnisse eigener Art",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/202680_001_Bio-Mozzarella-Bio-NL-Mozzarella-125g_Produkt_001.png"
+        },
+        {
+          "id": "628652_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 4.76",
+          "badges": [],
+          "product_type": "Nährmittel - Teigwaren",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/628652_003_Bio-Gemuesepasta-Lins-rot-Strozzapreti_Produkt_001.png"
+        },
+        {
+          "id": "459212_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 14.08 bzw. 11.27",
+          "badges": [],
+          "product_type": "Gekühlte Feinkost - Feinkost",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/459212_001_Bio-Antipasti-Getrocknete-Tomaten_Produkt_001.png"
+        },
+        {
+          "id": "183357_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "l-Preis 2.65",
+          "badges": [],
+          "product_type": "Wein - Weinhaltige Getränke/Weine sortiert",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/183357_001_Bio-Gluehwein-Gluehwein-Organic_Produkt_001.png"
+        },
+        {
+          "id": "500228_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 15.90",
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/500228_001_Bio-Bacon-Bio-Bacon-100g_Produkt_001.png"
+        },
+        {
+          "id": "287525_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 10.36",
+          "badges": [],
+          "product_type": "Käse/Käseersatzprodukte - Hart-/Schnittkäse",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/287525_003_Bio-Bergbauernkaese-Gipfelkaese_Produkt_001.png"
+        },
+        {
+          "id": "630562_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "l-Preis 2.58",
+          "badges": [],
+          "product_type": "Dressings/Öle/Soßen - Speiseöle",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/630562_001_Bio-Rapsoel-Bio-Rapsoel-500ml_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/d44e43a3-8c0b-4f37-819d-fa568b3a8803-at1200.jpg",
+      "status": "ok",
+      "offers": 4,
+      "aldi": [
+        {
+          "id": "194382_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 1.48",
+          "badges": [],
+          "product_type": "Dressings/Öle/Soßen - Essig",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/194382_001_Essig-Essenz-Essig-Essenz-400g_Produkt_001.png"
+        },
+        {
+          "id": "199292_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Nährmittel - Reis",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/199292_001_Jasmin-Reis-Jasmin-Reis-1kg_Produkt_001.png"
+        },
+        {
+          "id": "715394_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 2.63",
+          "badges": [],
+          "product_type": "Fertiggerichte/Suppen - Instantgerichte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/715394_001_Ramen-oder-Udon-Nudeln-Ramen_Produktbilder_001.png"
+        },
+        {
+          "id": "514027_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "l-Preis 3.99",
+          "badges": [],
+          "product_type": "Wein - Rotwein",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/514027_001_Primitivo-di-Manduria-DOC-IT-Primitivo-Manduria-DOC_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/d7763540-59ba-4eaa-8c9b-46fb84a0ef1c-at1200.jpg",
+      "status": "ok",
+      "offers": 6,
+      "aldi": [
+        {
+          "id": "211340_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 13.90",
+          "badges": [],
+          "product_type": "Gekühlter verzehrfertiger Fisch - Fisch/Meeresfrüchte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/211340_002_Meeresfruechte-Party-Crevetten_Produkt_001.png"
+        },
+        {
+          "id": "211359_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 18.32",
+          "badges": [],
+          "product_type": "Gekühlter verzehrfertiger Fisch - Fisch/Meeresfrüchte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/211359_002_Stremellachs-Natur_Produkt_001.png"
+        },
+        {
+          "id": "451038_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 9.98",
+          "badges": [],
+          "product_type": "Kaffee/Kakao - Bohnenkaffee",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/451038_001_Mahlkaffee-Kaffee-Unser-Bester-2x250g_Produkt_001.png"
+        },
+        {
+          "id": "275121_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 4.60",
+          "badges": [],
+          "product_type": "Schokolade/Pralinen - Schokoriegel",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/275121_012_Star-Rice-Knusper-Milch-Choviva_Produkt_001.png"
+        },
+        {
+          "id": "545912_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 9.16",
+          "badges": [],
+          "product_type": "Schokolade/Pralinen - Pralinen",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/545912_001_Belgische-Schokoladen-Meeresfruechte-Belgische-Meeresfruechte_Produkt_001.png"
+        },
+        {
+          "id": "191819_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 4.42",
+          "badges": [],
+          "product_type": "Gebäck - Waffeln",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/191819_001_Waffelschnitten-4x-65g-Neapolitaner_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/d5dbf5e8-7628-48b4-8d16-8f16f10b96e8-at1200.jpg",
+      "status": "ok",
+      "offers": 6,
+      "aldi": [
+        {
+          "id": "202669_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 2.45",
+          "badges": [],
+          "product_type": "H-Milchprodukte/Milchersatzprodukte - H-Sahne",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/202669_001_H-Schmand-24-Fett_Produktbilder_001.png"
+        },
+        {
+          "id": "304583_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 4.95",
+          "badges": [],
+          "product_type": "Käse/Käseersatzprodukte - Frischkäse",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/304583_005_Frischkaese-Fass-Natur_Produkt_001.png"
+        },
+        {
+          "id": "735138_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "l-Preis 0.66; zzgl. Pfand 0.25",
+          "badges": [],
+          "product_type": "Fruchtsäfte/Sirupe - Fruchtsäfte (Säfte Nektar)",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/735138_001_Apfelsaft-Apfelsaft_Produkt_001.png"
+        },
+        {
+          "id": "187699_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Bake-Off - Feinbackwaren",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/187699_001_Franzbroetchen-Franzbroetchen_Produkt_001.png"
+        },
+        {
+          "id": "651434_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Bake-Off - Brötchen/Semmeln",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/651434_001_Bio-Vollkorn-Krusti-Bio-Sauerteig-Vollkorn-Krusti_Produkt_001.png"
+        },
+        {
+          "id": "202910_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 7.93",
+          "badges": [],
+          "product_type": "Gekühlte Wurstwaren - Rohwurst",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/202910_001_Herzhafte-Edelsalami-Herzhafte-Edelsalami-150g_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/3adf0e55-03f6-4d2c-8f63-89c422519668-at1200.jpg",
+      "status": "ok",
+      "offers": 4,
+      "aldi": [
+        {
+          "id": "752876_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Damen-Textilien - Unterwäsche",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/752876_003_Body-AOP-S-3638_Produkt_001.png"
+        },
+        {
+          "id": "752975_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Damen-Textilien - Nachtwäsche",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/752975_009_Winter-Pyjama-Pink-S-3638_Produkt_001.png"
+        },
+        {
+          "id": "752416_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Damen-Textilien - Damen Textilien-Sets",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/752416_008_Loungewear-Set-Grau-S-3638_Produkt_001.png"
+        },
+        {
+          "id": "752780_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/752780_001_BH-oder-Minislip-BH-Dk-Gruen-75B_Produkt_003.png"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/2fb9f3ad-300a-4697-99c0-e7a06b013339-at1200.jpg",
+      "status": "ok",
+      "offers": 4,
+      "aldi": [
+        {
+          "id": "741345_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Sport/Camping/Freizeit - Sportartikel Indoor",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/741345_001_Pilates-Reformer-Pialtes-Reformer_Produkt_001.png"
+        },
+        {
+          "id": "763416_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Sport/Camping/Freizeit - Sportartikel Indoor",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/763416_001_Vibrationsplatte-Vibrationsplatte_Produkt_001.png"
+        },
+        {
+          "id": "736714_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Sport/Camping/Freizeit - Sportartikel Indoor",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/736714_001_Kugelhantel-10kg_Produkt_001.png"
+        },
+        {
+          "id": "741960_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Sport/Camping/Freizeit - Sportartikel Indoor",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/741960_001_Sportmatte-Glatt-Beige_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/bdc291a6-e60f-4e06-9c25-9d51f557c694-at1200.jpg",
+      "status": "ok",
+      "offers": 5,
+      "aldi": [
+        {
+          "id": "733263_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Sport/Camping/Freizeit - Sportartikel Indoor",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/733263_001_Tuerreck-Klimmzugstange_Produkt_001.png"
+        },
+        {
+          "id": "758248_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "5er-Set"
+          ],
+          "product_type": "Heimtextilien - Bettwäsche",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/758248_003_Satin_Geschenk_Set_001.png"
+        },
+        {
+          "id": "737030_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "3er-Set"
+          ],
+          "product_type": "Sport & Sportbekleidung - Socken Strümpfe",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/737030_010_Fitness-Socken-Lange-WeissBlau-3538_Produkt_003.png"
+        },
+        {
+          "id": "755929_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Haushaltsgeräte - Elektr. Körperpflegegeräte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/755929_002_Nackenmassagegeraet-oder-Shiatsu-Massagegurt-Hand-Mass_Produkt_001.png"
+        },
+        {
+          "id": "761507_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Haushaltsartikel - Badzubehör",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/761507_003_Premium-Waermflasche-Beige_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/acca349f-1b58-43af-a116-723a371883c7-at1200.jpg",
+      "status": "ok",
+      "offers": 5,
+      "aldi": [
+        {
+          "id": "757484_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Haushaltsgeräte - Elektr. Körperpflegegeräte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/757484_001_Barber-Rasierer-HS-Gold_Produkt_001.png"
+        },
+        {
+          "id": "749223_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Haushaltsgeräte - Elektr. Körperpflegegeräte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/749223_001_Hollywood-Spiegel-Horizontal_Produkt_001.png"
+        },
+        {
+          "id": "763329_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "l-Preis 166.00",
+          "badges": [],
+          "product_type": "Kosmetik/Körperpflege - Dekorative Kosmetik",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/763329_003_Nagel-Augenkosmetik-ShiNail-Po030_Produkt_001.png"
+        },
+        {
+          "id": "752102_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Haushaltsgeräte - Elektr. Körperpflegegeräte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/752102_001_LED-Gesichts-oder-Nacken-Maske-Gesichtsmaske_Produkt_001.png"
+        },
+        {
+          "id": "755119_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/755119_001_Turban-oder-Haarbuersten-Set-Kids-Haaracc1_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/92e66b2d-7e28-4063-9e49-a9fa1bcbd36a-at1200.jpg",
+      "status": "ok",
+      "offers": 7,
+      "aldi": [
+        {
+          "id": "755056_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Haushaltsgeräte - Elektr. Körperpflegegeräte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/755056_002_Haartrockner-mit-Display-Gold_Produkt_001.png"
+        },
+        {
+          "id": "749420_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Haushaltsgeräte - Elektr. Körperpflegegeräte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/749420_004_Heizdecke-Blau_Produkt_002.png"
+        },
+        {
+          "id": "751480_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "6er-Set"
+          ],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/751480_002_Gaestetuecher_im_Korb_6pk_Anthrazit_Produkt_001.png"
+        },
+        {
+          "id": "753395_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/753395_008_Frottier-Handtuchserie-DT-70x140-cm-Lila_Produkt_001.png"
+        },
+        {
+          "id": "753492_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Heimtextilien - Frottierwaren",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/753492_001_Saunatuch_und_Kilt_Wellnestuch_80-200cm_Anthra_Produkt_001.png"
+        },
+        {
+          "id": "752831_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Heimtextilien - Teppiche/Badteppiche/Fußmatten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/752831_001_Badematte-Hoher-Flor-60x100cm-Badematte-Beige_Produkt_002.png"
+        },
+        {
+          "id": "751103_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Haushaltsartikel - Aufbewahrungssysteme",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/751103_002_Deko-Korb-Weiss_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/b0f43bae-caa8-405a-99e6-2d7a8dc237a3-at1200.jpg",
+      "status": "ok",
+      "offers": 5,
+      "skipped": [
+        {
+          "title": "Fleece-Pyjama",
+          "reason": "removed from feed"
+        }
+      ],
+      "aldi": [
+        {
+          "id": "751328_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Kinder-Textilien - Tops/Shirts/Pullover",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/751328_001_Lizenz-Kinder-Sweatshirt-Minnie-Mouse-98104_Produkt_001.png"
+        },
+        {
+          "id": "756426_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Schuhe - Kinderschuhe",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/756426_001_Disney-Thermostiefel-Frozen-24_Produkt_001.png"
+        },
+        {
+          "id": "764933_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/764933_004_Disney-Vorlesebuch-Winnie-Puuh_Produkt_001.png"
+        },
+        {
+          "id": "751104_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Kinder-Textilien - Hosen",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/751104_013_Kleinkinder_Kordhose_Braun_104_Produkt_001.png"
+        },
+        {
+          "id": "748551_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Kinder-Textilien - Röcke/Kleider/Jumpsuits",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/748551_010_Disney-Tuellkleid-Minnie-Mouse-110116_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/75992a19-fbc3-43da-a90c-163ffa24cde9-at1200.jpg",
+      "status": "ok",
+      "offers": 6,
+      "aldi": [
+        {
+          "id": "745638_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Heimtextilien - Bettwäsche",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/745638_002_Biber-Bettwaesche-135x20080x80-Weiss_Produkt_002.png"
+        },
+        {
+          "id": "763506_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Pflanzen/Blumen - Sträucher/Bäume/Stauden",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/763506_001_150175-cm_Produkt_002.png"
+        },
+        {
+          "id": "751738_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "2er-Set"
+          ],
+          "product_type": "Kinder-Textilien - Socken Strümpfe",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/751738_004_Kinder_Winter_Socken_Einhorn_35-38_Produkt_001.png"
+        },
+        {
+          "id": "756905_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Schuhe - Kinderschuhe",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/756905_001_K-Winterstiefel-Warm-Braun-30_Produkt_001.png"
+        },
+        {
+          "id": "762260_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Haushaltsartikel - Kerzen/Aromatherapie",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/762260_004_Weihnachtliche-Duftkerze-Kaschmirglut_Produkt_001.png"
+        },
+        {
+          "id": "764320_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": null,
+          "badges": [
+            "AUFSTELLER"
+          ],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/764320_020_Weihnachts-Bastel-Zubehoer-6er-Streudeko_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/b5745d2c-efc4-4792-bbdf-55e0b0b46504-at1200.jpg",
+      "status": "ok",
+      "offers": 6,
+      "aldi": [
+        {
+          "id": "755509_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/755509_004_Nachtlicht-mit-Tier-Wecker-Tiger_Produkt_001.png"
+        },
+        {
+          "id": "766679_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/766679_003_Mitnehm-Squishy-Soundbuecher-Mit-Einhorn_Produkt_001.png"
+        },
+        {
+          "id": "764210_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Spielwaren - Lernspiele",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/764210_003_Logik-Lochkasten-Alter-4-5_Produkt_001.png"
+        },
+        {
+          "id": "765873_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/765873_008_Raetsel-Mal-und-Stickerbuch-Weihnachten-Wichtel_Produkt_001.png"
+        },
+        {
+          "id": "744831_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/744831_005_Grosses-Naturgeschenkbuch-Planetarium_Produkt_001.png"
+        },
+        {
+          "id": "747618_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Spielwaren - Plüsch",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/747618_003_Kinder_Spiele_Pokemon_Pluesch_Rucksack_Schiggy_001.png"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/72070c7e-a141-40ca-8b54-3c2289820086-at1200.jpg",
+      "status": "ok",
+      "offers": 6,
+      "aldi": [
+        {
+          "id": "782231_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Spielwaren - Bausteine/Bausätze",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/782231_001_Lego-Steinebox-Classic_Produkt_001.png"
+        },
+        {
+          "id": "761100_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Spielwaren - Plüsch",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/761100_001_Aufblasbares-Huepfkuscheltier-Dinosaurier_Produkt_001.png"
+        },
+        {
+          "id": "790874_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Spielwaren - Spielzeugautos/-fahrzeuge",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/790874_005_Mattel-Weihnachten-CDU-Barbie_Produkt_001.png"
+        },
+        {
+          "id": "771119_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Spielwaren - Kleinkinderspielzeug",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/771119_003_Murmelbahn-Murmelbahn-Leuc_Produkt_001.png"
+        },
+        {
+          "id": "792574_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Spielwaren - Spiele/Puzzles/Kreativspielzeug",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/792574_003_Mattel-Spielesortiment-If-You-Were_Produkt_002.png"
+        },
+        {
+          "id": "749321_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Heimtextilien - Bettwaren",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/749321_001_Huepfmatratze_Produkt_001_2.png"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/23eef3f8-a402-4554-a594-d5369135ac59-at1200.jpg",
+      "status": "ok",
+      "offers": 4,
+      "aldi": [
+        {
+          "id": "748180_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Damen-Textilien - Hosen",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/748180_007_Damen_Hose_Winter_Marineblau_S_36-38_Produkt_001.png"
+        },
+        {
+          "id": "761641_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Schuhe - Hausschuhe",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/761641_011_Memory-Foam-Hausschuh-H-Braun-41_Produkt_001.png"
+        },
+        {
+          "id": "755937_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [
+            "3er-Set"
+          ],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/755937_001_D_Hut_Handschuhe_Shal_Set_3er_Stil_1_Schwarz_Ein_Produkt_001.png"
+        },
+        {
+          "id": "745953_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [
+            "2er-Set"
+          ],
+          "product_type": "Sport & Sportbekleidung - Socken Strümpfe",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/745953_007_Socken-mit-Rueschenrand-Blau-Mix-3538_Produkt_003.png"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/3ffcd311-6a5b-4775-8466-043d8823b099-at1200.jpg",
+      "status": "ok",
+      "offers": 4,
+      "aldi": [
+        {
+          "id": "739808_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Herren-Textilien - Shirts/Pullover",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/739808_007_Merino-Pullover-Blau-M_Produkt_001.png"
+        },
+        {
+          "id": "750268_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [
+            "2er-Set"
+          ],
+          "product_type": "Herren-Textilien - Unterwäsche",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/750268_001_Herren_Retro_Unterhosen_2ER_Rot-Grau_M_Produkt_001.png"
+        },
+        {
+          "id": "749086_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Herren-Textilien - Shirts/Pullover",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/749086_004_Herren_Cardigan_Beige_M_Produkt_001.png"
+        },
+        {
+          "id": "752684_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Herren-Textilien - Hosen",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/752684_004_H-Jogginghose-in-Wolloptik-SchwarzGrau-M_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/ba3f1451-1fef-43df-aa72-f0893c0eaf0c-at1200.jpg",
+      "status": "ok",
+      "offers": 7,
+      "aldi": [
+        {
+          "id": "740988_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Auto/Motorrad/Fahrrad - Autozubehör",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/740988_001_Drehmomentschluessel-Drehmomentschluessel_Produkt_001.png"
+        },
+        {
+          "id": "607067_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Haushaltsartikel - Koch-/Küchenzubehör",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/607067_001_Crystal-30-Wassersprudler_Produkt_001.png"
+        },
+        {
+          "id": "739282_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": "kg-Preis 12.48",
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/739282_006_Auto-Zubehoer-Seitentaschenha_Produkt_001.png"
+        },
+        {
+          "id": "286682_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Haushaltsgeräte - Elektr. Haushaltsgeräte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/286682_003_Staubsauger-Beutel-Staubsaugerbeutel-UN-210_Produkt_001.png"
+        },
+        {
+          "id": "756944_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Haushaltsgeräte - Elektr. Haushaltsgeräte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/756944_001_Staubsauger-Marke-Beutelsauger-Marke_Produkt_002.png"
+        },
+        {
+          "id": "762162_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Heimwerkerbedarf - Sanitär/Heizung/Klimatechnik",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/762162_001_Heizluefter-mit-Fernbedienung-Schwarz_Produkt_001.png"
+        },
+        {
+          "id": "734484_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Auto/Motorrad/Fahrrad - Autozubehör",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/734484_001_Kofferraum-und-Ladekantenschutz-oder-Auto-Schonbezug-Kofferraumsch_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/19d5313f-b3c9-4038-9304-ae1af472d7d4-at1200.jpg",
+      "status": "ok",
+      "offers": 6,
+      "aldi": [
+        {
+          "id": "753263_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Unterhaltungselektronik - Audio",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/753263_001_Premium-Over-Ear-Kopfhoerer-Schwarz_Produkt_001.png"
+        },
+        {
+          "id": "753514_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Unterhaltungselektronik - Zubehör",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/753514_013_Smartphone-Zubehoer-Schwarz_Produkt_001.png"
+        },
+        {
+          "id": "508015_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [
+            "30 Stück",
+            "XXL"
+          ],
+          "product_type": "Audio/Video/Batterien - Batterien/Akkus",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/508015_002_Alkaline-Batterien-AAA-Batterien_Produkt_002.png"
+        },
+        {
+          "id": "751405_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Haushaltsartikel - Geschirr/Besteck",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/751405_003_Farbwechsel-Tasse-Wolke_Produkt_001.png"
+        },
+        {
+          "id": "751089_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": "Schreibwaren/Büroartikel/Papeterie - Bastelbedarf",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/751089_005_Bastel-Sortiment-Toepfer-Set_Produkt_001.png"
+        },
+        {
+          "id": "751990_kw50",
+          "start_date": "2026-12-10",
+          "unit_price": null,
+          "badges": [],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/751990_002_Karaoke-Mikrofon-Sortierung-Pink_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/7b698093-c35d-4487-ac54-46ba70c67ff3-at1200.jpg",
+      "status": "ok",
+      "offers": 8,
+      "aldi": [
+        {
+          "id": "202402_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 9.96",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Milch/Sahne/Butter - Butter/tierische Fette",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/202402_001_Meersalzbutter-President-Meersalzbutter_Produkt_001.png"
+        },
+        {
+          "id": "493377_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 10.36",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Käse/Käseersatzprodukte - Weichkäse",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/493377_001_Camembert-President-Camembert-L-Orig-250g_Produkt_001.png"
+        },
+        {
+          "id": "654937_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 19.08",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Gekühlte Wurstwaren - Schinken gekocht/gepökelt",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/654937_001_Meraner-Schinken-Meraner-Schinken-120g_Produktbilder_001.png"
+        },
+        {
+          "id": "533051_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 19.93",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Gekühlte Wurstwaren - Schinken roh/gepökelt/luftgetrocknet",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/533051_001_Prosciutto-Grande-Riserva-Prosc-Crudo-Gr-Riserva-150g_Produkt_001.png"
+        },
+        {
+          "id": "734556_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "l-Preis 9.95",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Dressings/Öle/Soßen - Ketchup/Senf",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/734556_001_Senf-Original_Produkt_001.png"
+        },
+        {
+          "id": "182507_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 5.85",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Konfitüren/Brotaufstriche - Fruchtaufstriche",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/182507_003_Schwartau-Extra-Winterkonfituere-Flockenfaenger_Produkt_001.png"
+        },
+        {
+          "id": "330686_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 5.97 / Abtropfgewicht",
+          "badges": [
+            "KAUFE 9 + 3 GRATIS"
+          ],
+          "product_type": "Wurst-/Fleisch-/Fischkonserven - Wurst-/Fleischkonserven",
+          "photo_url": "https://aldi-assets.publitas.com/2025-Image-Upload/Pubitas-Tagging/KW50-2/330686_001_Schinken-Bockwuerstchen-QSSchinken-Bockwuerstchen_Produkt_001-v2.png"
+        },
+        {
+          "id": "203508_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 7.92 / Abtropfgewicht",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Käse/Käseersatzprodukte - Käseerzeugnisse eigener Art",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/203508_001_Mozzarella-Galbani-Mozzarella_Produkt_002.png"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/e4f8c3bb-49cb-4f25-8f3e-cc8a7f209e05-at1200.jpg",
+      "status": "ok",
+      "offers": 9,
+      "aldi": [
+        {
+          "id": "202454_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "l-Preis 3.16",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/202454_001_Cremefine-7_Produkt_001.png"
+        },
+        {
+          "id": "603653_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 10.95 / Abtropfgewicht",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Konserven - Sauerkonserven",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/603653_002_Kimchi-Scharf_Produkt_001.png"
+        },
+        {
+          "id": "627070_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 54.36, 49.83 bzw. 39.87",
+          "badges": [
+            "Aktion, AUFSTELLER"
+          ],
+          "product_type": "Nährmittel - Kräuter/Gewürze/Würzzutaten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/627070_005_Gewuerzmischungen-Kartoffel-Allro_Produkt_001.png"
+        },
+        {
+          "id": "792031_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 11.19, 10.92 bzw. 10.68",
+          "badges": [
+            "Aktion, AUFSTELLER"
+          ],
+          "product_type": "Fertiggerichte/Suppen - Instantgerichte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/792031_003_Ramen-Premium-Spicy-Miso_Produkt_001.png"
+        },
+        {
+          "id": "183392_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 39.75, 39.26 bzw. 31.80",
+          "badges": [
+            "Aktion, AUFSTELLER"
+          ],
+          "product_type": "Tee - Früchtetee",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/183392_007_Teekanne-Wintertee-Huettenzauber_Produkt_001.png"
+        },
+        {
+          "id": "770177_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 5.53 bzw. 5.31",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Gekühlte Feinkost - Desserts",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/770177_002_Fruchtgruetze-Erdbeer-Rhabar_Produkt_001.png"
+        },
+        {
+          "id": "537762_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 8.95",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Schokolade/Pralinen - Schokoriegel",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/537762_001_Nippon-Original-Nippon-Original_Produkt_001.png"
+        },
+        {
+          "id": "741513_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 8.52",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Bonbons/Kaugummi - Kaubonbons",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/741513_004_Hitschies-Winter-Edition_Produkt_001.png"
+        },
+        {
+          "id": "205342_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 17.46",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Gekühlte Feinkost - Desserts",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/205342_001_kinder-choco-fresh-Kinder-Choco-Fresh-5davon1-gratis-1025g_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/3ed9e940-bb65-4610-955f-dce9f632004e-at1200.jpg",
+      "status": "ok",
+      "offers": 6,
+      "aldi": [
+        {
+          "id": "748305_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "l-Preis 1.98; zzgl. Pfand 0.25",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "CO2 Erfrischungsgetränke - Softdrinks/Fruchthaltige Erfrischungsget",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/748305_001_Orangina-Original_Produkt_001.png"
+        },
+        {
+          "id": "191314_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 16.53",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Gebäck - Gebäck",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/191314_001_Glueckskekse-72g-Glueckskekse-72g_Produkt_001.png"
+        },
+        {
+          "id": "773268_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "l-Preis 13.32",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Wein - Rotwein",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/773268_001_KANONKOP-Kadette-Cabernet-Sauvignon_Zusatz_002.png"
+        },
+        {
+          "id": "463529_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 3.73",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Gebäck - Gebäck",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/463529_002_Loeffelbiskuits-Loeffelbiskuit-400g-Zuckerkruste_Produkt_002.png"
+        },
+        {
+          "id": "182908_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "l-Preis 5.32",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Sekt/Schaumwein - Sekt/Schaumwein",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/182908_001_Mumm-Dry-Mumm-Dry_Produkt_001.png"
+        },
+        {
+          "id": "774139_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "l-Preis 38.56",
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/774139_001_Don-Papa-Masskara-Don-Papa-Masskara-40-700ml_Produkt_002.png"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/eba0a6b9-2f51-4870-b670-05400a4f0038-at1200.jpg",
+      "status": "ok",
+      "offers": 8,
+      "aldi": [
+        {
+          "id": "675818_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "l-Preis 0.65; zzgl. Pfand 0.25",
+          "badges": [
+            "Aktion",
+            "XXL"
+          ],
+          "product_type": "CO2 Erfrischungsgetränke - Softdrinks/Fruchthaltige Erfrischungsget",
+          "photo_url": "https://aldi-assets.publitas.com/2025-Image-Upload/Pubitas-Tagging/KW50-2/675818_001_50-2026_Cola-Regular_Produkt_001-v2.png"
+        },
+        {
+          "id": "508598_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 13.73 bzw. 12.23",
+          "badges": [
+            "Aktion",
+            "XXL"
+          ],
+          "product_type": "Gekühlter verzehrfertiger Fisch - Fisch/Meeresfrüchte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/508598_004_Nordsee-Backfisch-Bremer-XXL-Fischfrikadelle_Produkt_001.png"
+        },
+        {
+          "id": "742922_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 11.96",
+          "badges": [
+            "Aktion",
+            "XXL"
+          ],
+          "product_type": "Käse/Käseersatzprodukte - Hart-/Schnittkäse",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/742922_003_Gipfelkaese-nutty_Produkt_001.png"
+        },
+        {
+          "id": "202365_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 4.82",
+          "badges": [
+            "Aktion",
+            "XXL"
+          ],
+          "product_type": "Joghurts/Quark - Quark",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/202365_001_Fruchtzwerge-Danone-Fruchtzwerge12x50g_Produkt_001.png"
+        },
+        {
+          "id": "738702_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": null,
+          "badges": [
+            "Aktion",
+            "XXL"
+          ],
+          "product_type": null,
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/738702_002_Slipeinlagen-Fresh-Scent_Produktbilder_001.png"
+        },
+        {
+          "id": "732715_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "l-Preis 1.00",
+          "badges": [
+            "Aktion",
+            "XXL"
+          ],
+          "product_type": "H-Milchprodukte/Milchersatzprodukte - H-Milch",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/732715_001_Haltbare-Milch-H-Milch-6-Pack-35_Produkt_001.png"
+        },
+        {
+          "id": "774771_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 10.85",
+          "badges": [
+            "Aktion, AUFSTELLER",
+            "XXL"
+          ],
+          "product_type": "Gebäck - Gebäck",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/774771_001_Leibniz-Choco-40g-Gratis-Vollmilch_Produkt_001.png"
+        },
+        {
+          "id": "212086_kw50",
+          "start_date": "2026-12-11",
+          "unit_price": "kg-Preis 19.50",
+          "badges": [
+            "Aktion",
+            "XXL"
+          ],
+          "product_type": "Gekühlter verzehrfertiger Fisch - Fisch/Meeresfrüchte",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/212086_001_Raeucherlachs-Raeucherlachs-XXL_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/2e86de3f-1b3a-400f-87fb-c4cb0bb50c4c-at1200.jpg",
+      "status": "ok",
+      "offers": 2,
+      "aldi": [
+        {
+          "id": "769819_kw50",
+          "start_date": "2026-12-12",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Spielwaren - Spielzeugautos/-fahrzeuge",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/769819_003_Spielzeug-Auto-Set-Monster-Trucks-RHINOMITE_Produktbilder_001.png"
+        },
+        {
+          "id": "768206_kw50",
+          "start_date": "2026-12-12",
+          "unit_price": null,
+          "badges": [
+            "Aktion"
+          ],
+          "product_type": "Spielwaren - Spielzeugautos/-fahrzeuge",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/768206_003_Flexibles-Rennbahnen-Set-OrangeSchwarz_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/488ad9a5-ac50-4139-ba58-668088c09fbd-at1200.jpg",
+      "status": "ok",
+      "offers": 5,
+      "aldi": [
+        {
+          "id": "194426_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 9.45",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/194426_001_Runde-braune-Lebkuchen-Braune-Lebk-200g_Produkt_001.png"
+        },
+        {
+          "id": "584401_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 18.60",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/584401_003_Baumkuchenspitzen-ohne-Alkohol-White_Produkt_001.png"
+        },
+        {
+          "id": "499291_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 7.38",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/499291_001_Schoko-Lebkuchen-ZB_Produkt_001.png"
+        },
+        {
+          "id": "270352_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 18.45",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/270352_002_Mini-Elisen-Lebkuchen-ZB_Produkt_001.png"
+        },
+        {
+          "id": "194034_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 9.75",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/194034_001_Feine-Nuernberger-Oblaten-Lebkuchen-VM_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/89ae29d9-9865-49a2-ab64-0f6739a22809-at1200.jpg",
+      "status": "ok",
+      "offers": 7,
+      "aldi": [
+        {
+          "id": "274154_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 7.16",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/274154_001_Mini-Spekulatius-Schokolade_Produkt_001.png"
+        },
+        {
+          "id": "581328_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 9.97 bzw. 8.54",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/581328_001_Stollenkonfekt-Marzipan_Produkt_001.png"
+        },
+        {
+          "id": "194613_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 6.65",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/194613_001_Butter-Mandel-Stollen-Butter-Mandel-Stollen_Produkt_001.png"
+        },
+        {
+          "id": "272571_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 2.82",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/272571_001_Gewuerz-Spekulatius-Gewuerzspekulatius_Produkt_001.png"
+        },
+        {
+          "id": "689114_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 7.45",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/689114_001_Kokosmakronen-Kokosmakronen-200g_Produkt_001.png"
+        },
+        {
+          "id": "745660_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 15.27, 13.09 bzw. 11.45",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/745660_002_Weihnachtsgebaeck-Kipferl-Assortment-150-Chocolate-Cresc_Produkt_001.png"
+        },
+        {
+          "id": "273368_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 5.63",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/273368_001_Mandelspekulatius-Almondspekulatius-300g_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/896033a4-f703-405b-9fa2-3e01cb9a98a0-at1200.jpg",
+      "status": "ok",
+      "offers": 7,
+      "aldi": [
+        {
+          "id": "656013_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 7.96",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/656013_002_ErdnussbeP_001.png"
+        },
+        {
+          "id": "745404_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 7.96",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/745404_001_Waffelnuesse-Vollmilch_Produkt_001.png"
+        },
+        {
+          "id": "331638_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 15.92",
+          "badges": [
+            "10 Stück"
+          ],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/331638_001_Feinste-Edelnougat-Happen-Edelnougat-Happen_Produkt_001.png"
+        },
+        {
+          "id": "194106_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 11.27",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/194106_001_Choco-Lolly-VM_Produkt_001.png"
+        },
+        {
+          "id": "742981_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 15.92",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/742981_003_Mini-Weihnachtsfiguren-Bear-Milk-Cream_Produkt_001.png"
+        },
+        {
+          "id": "576211_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 11.92",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/576211_001_Edelmarzipan-Brot-Edelmarzbrot_Produkt_001.png"
+        },
+        {
+          "id": "667163_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 9.00",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/667163_001_Schoko-Weihnachtsmann-Schoko-Santa-110g_Produkt_001.png"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/c4cbc1db-b1e9-46aa-91df-16a2a499dc06-at1200.jpg",
+      "status": "ok",
+      "offers": 8,
+      "aldi": [
+        {
+          "id": "664679_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 17.79",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/664679_001_Weihnachtsmaus-Milchmaus-Hohlfigur_Produkt_001.png"
+        },
+        {
+          "id": "643505_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 15.31",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/643505_002_Milch-Maeuse-Schneebaelle-Milchcreme_Produkt_001.png"
+        },
+        {
+          "id": "568127_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 16.60",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/568127_002_Mini-Schokokugeln-Edel-Nougat_Produkt_001.png"
+        },
+        {
+          "id": "194532_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 12.90",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/194532_001_Baumstamm-GL-Nougat-Baumstamm-100g_Produkt_001.png"
+        },
+        {
+          "id": "332165_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 11.92",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/332165_001_Marzipankartoffeln-Klassik_Produkt_001.png"
+        },
+        {
+          "id": "318798_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 11.96",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/318798_001_Feine-Dominosteine-Dominosteine-zartbitter_Produkt_001.png"
+        },
+        {
+          "id": "277439_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 8.95",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/277439_001_Schokoladen-Kraenze-Schokokraenze-200g_Produkt_001.png"
+        },
+        {
+          "id": "744126_kw50",
+          "start_date": "2026-12-07",
+          "unit_price": "kg-Preis 13.45",
+          "badges": [],
+          "product_type": "Saisonartikel Süßwaren - Weihnachten",
+          "photo_url": "https://aldi-assets.publitas.com/feed-images/2026/50/744126_001_Edelmarzipan-Brote-9010-Mini-Edelmarzipan-Brote_Produkt_002.png"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/bd5d0edc-897b-4103-bdeb-c32240425671-at1200.jpg",
+      "status": "ok",
+      "offers": 0,
+      "aldi": []
+    },
+    {
+      "page": 37,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/d868f0c2-3c4c-43ca-b85b-74568318c343-at1200.jpg",
+      "status": "ok",
+      "offers": 0,
+      "aldi": []
+    },
+    {
+      "page": 38,
+      "image_url": "https://prospekt.aldi-sued.de/73714/3577835/pages/cba6bb39-f278-48b2-a2ec-3a57a54da5c9-at1200.jpg",
+      "status": "ok",
+      "offers": 0,
+      "aldi": []
+    }
+  ],
+  "products": [
+    {
+      "product": "Clementinen",
+      "brand": null,
+      "price": 2.79,
+      "original_price": 3.33,
+      "discount": null,
+      "detail": "Ursprung: Spanien; Klasse: II; 2-kg-Netz\nkg-Preis 1.40",
+      "image_bbox": [
+        0.0144,
+        0,
+        0.9599,
+        0.3406
+      ],
+      "page": 3,
+      "category": "fruits",
+      "product_en": "Clementines",
+      "product_zh_tw": "克萊門小柑橘"
+    },
+    {
+      "product": "Kiwi, grün",
+      "brand": null,
+      "price": 0.25,
+      "original_price": null,
+      "discount": null,
+      "detail": "Ursprung: Italien/Griechenland; Klasse: I; Stück",
+      "image_bbox": [
+        0.0144,
+        0.4921,
+        0.4751,
+        0.6822
+      ],
+      "page": 3,
+      "category": "fruits",
+      "product_en": "Kiwi, green",
+      "product_zh_tw": "奇異果，綠色"
+    },
+    {
+      "product": "Äpfel, süß-säuerlich",
+      "brand": null,
+      "price": 1.59,
+      "original_price": null,
+      "discount": null,
+      "detail": "Ursprung: Deutschland; Sorte: Braeburn; Klasse: I; 1-kg-Schale",
+      "image_bbox": [
+        0.0041,
+        0.6822,
+        0.4751,
+        0.9423
+      ],
+      "page": 3,
+      "category": "fruits",
+      "product_en": "Apples, sweet-sour",
+      "product_zh_tw": "蘋果，酸甜"
+    },
+    {
+      "product": "Mango",
+      "brand": null,
+      "price": 1.19,
+      "original_price": null,
+      "discount": null,
+      "detail": "Ursprung: siehe Sticker; Klasse: I; Stück",
+      "image_bbox": [
+        0.4998,
+        0.4956,
+        1,
+        0.9423
+      ],
+      "page": 3,
+      "category": "fruits",
+      "product_en": "Mango",
+      "product_zh_tw": "芒果"
+    },
+    {
+      "product": "Aubergine",
+      "brand": null,
+      "price": 0.55,
+      "original_price": 0.79,
+      "discount": null,
+      "detail": "Ursprung: Spanien; Klasse: I; Stück",
+      "image_bbox": [
+        0.0313,
+        0.4473,
+        0.4612,
+        0.9196
+      ],
+      "page": 4,
+      "category": "vegetables",
+      "product_en": "Eggplant",
+      "product_zh_tw": "茄子"
+    },
+    {
+      "product": "Suppengemüse",
+      "brand": null,
+      "price": 1.29,
+      "original_price": 1.99,
+      "discount": null,
+      "detail": "Ursprung: siehe Etikett; 800-g-Packung\nkg-Preis 1.61",
+      "image_bbox": [
+        0.4766,
+        0.2659,
+        0.9702,
+        0.6344
+      ],
+      "page": 4,
+      "category": "vegetables",
+      "product_en": "Soup vegetables",
+      "product_zh_tw": "湯用蔬菜"
+    },
+    {
+      "product": "Gurke",
+      "brand": null,
+      "price": 0.75,
+      "original_price": null,
+      "discount": null,
+      "detail": "Ursprung: Spanien/Marokko/Griechenland; Klasse: I; Stück",
+      "image_bbox": [
+        0.0248,
+        0.0653,
+        0.9702,
+        0.2528
+      ],
+      "page": 4,
+      "category": "vegetables",
+      "product_en": "Cucumber",
+      "product_zh_tw": "黃瓜"
+    },
+    {
+      "product": "Bio-Landhähnchen-Flügel",
+      "brand": "NUR NUR NATUR",
+      "price": 2.39,
+      "original_price": 2.99,
+      "discount": "-20%",
+      "detail": "Versch. Sorten; je 350-g-Packung\nkg-Preis 6.83",
+      "image_bbox": [
+        0.0206,
+        0,
+        0.4854,
+        0.3475
+      ],
+      "page": 5,
+      "category": "meat",
+      "product_en": "Organic country chicken wings",
+      "product_zh_tw": "有機農場雞翅膀"
+    },
+    {
+      "product": "Bio-Gulasch",
+      "brand": "BIO",
+      "price": 5.99,
+      "original_price": 7.79,
+      "discount": "-23%",
+      "detail": "Vom Rind; 400-g-Packung\nkg-Preis 14.98",
+      "image_bbox": [
+        0.0206,
+        0.3475,
+        0.4854,
+        0.5353
+      ],
+      "page": 5,
+      "category": "meat",
+      "product_en": "Organic goulash",
+      "product_zh_tw": "有機燉牛肉"
+    },
+    {
+      "product": "Spare Ribs",
+      "brand": "GOURMET FINEST CUISINE",
+      "price": 5.99,
+      "original_price": 7.99,
+      "discount": "-25%",
+      "detail": "Vom Schwein; versch. Sorten; je 600-g-Packung\nkg-Preis 9.98",
+      "image_bbox": [
+        0.0206,
+        0.5353,
+        0.4854,
+        0.7293
+      ],
+      "page": 5,
+      "category": "meat",
+      "product_en": "Spare ribs",
+      "product_zh_tw": "豬肋排"
+    },
+    {
+      "product": "Lachsfilet-Portionen",
+      "brand": "GOLDEN SEAFOOD",
+      "price": 7.49,
+      "original_price": 9.49,
+      "discount": "-21%",
+      "detail": "Mit Haut; 4 x 125 g = 500-g-Packung\nkg-Preis 14.98",
+      "image_bbox": [
+        0.0206,
+        0.7293,
+        0.4854,
+        0.9508
+      ],
+      "page": 5,
+      "category": "seafood",
+      "product_en": "Salmon fillet portions",
+      "product_zh_tw": "鮭魚排分裝"
+    },
+    {
+      "product": "Gyros",
+      "brand": "MEINE METZGEREI",
+      "price": 2.99,
+      "original_price": 3.79,
+      "discount": "-21%",
+      "detail": "Vom Schwein; gewürzt; 500-g-Packung\nkg-Preis 5.98",
+      "image_bbox": [
+        0.5064,
+        0.0653,
+        0.964,
+        0.2659
+      ],
+      "page": 5,
+      "category": "meat",
+      "product_en": "Gyros",
+      "product_zh_tw": "Gyros 烤肉"
+    },
+    {
+      "product": "Hähnchen-Hackfleisch",
+      "brand": "MEINE METZGEREI",
+      "price": 2.89,
+      "original_price": 3.49,
+      "discount": "-17%",
+      "detail": "Gewürzt; 400-g-Packung\nkg-Preis 7.23",
+      "image_bbox": [
+        0.5064,
+        0.3603,
+        0.964,
+        0.5644
+      ],
+      "page": 5,
+      "category": "meat",
+      "product_en": "Chicken mince",
+      "product_zh_tw": "雞絞肉"
+    },
+    {
+      "product": "Puten-Schenkel",
+      "brand": "MEINE METZGEREI",
+      "price": 4.49,
+      "original_price": 5.49,
+      "discount": "-18%",
+      "detail": "Versch. Gewichte, z. B. 2447 g für 10.99",
+      "image_bbox": [
+        0.5064,
+        0.5644,
+        0.964,
+        0.7533
+      ],
+      "page": 5,
+      "category": "meat",
+      "product_en": "Turkey legs",
+      "product_zh_tw": "火雞腿"
+    },
+    {
+      "product": "Suppenfleisch",
+      "brand": "MEINE METZGEREI",
+      "price": 6.49,
+      "original_price": 7.79,
+      "discount": "-16%",
+      "detail": "Vom Rind; 500-g-Packung\nkg-Preis 12.98",
+      "image_bbox": [
+        0.5064,
+        0.7533,
+        0.964,
+        0.9422
+      ],
+      "page": 5,
+      "category": "meat",
+      "product_en": "Soup meat",
+      "product_zh_tw": "湯用肉"
+    },
+    {
+      "product": "Roastbeef am Stück",
+      "brand": "GOURMET FINEST CUISINE",
+      "price": 19.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Vom Rind; versch. Gewichte, z. B. 1000 g",
+      "image_bbox": [
+        0.0318,
+        0.0362,
+        0.4966,
+        0.4585
+      ],
+      "page": 6,
+      "category": "meat",
+      "product_en": "Roast beef in one piece",
+      "product_zh_tw": "整塊烤牛肉"
+    },
+    {
+      "product": "Rinderfilet am Stück",
+      "brand": "GOURMET FINEST CUISINE",
+      "price": 29.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Flüssig gewürzt; versch. Gewichte, z. B. 1000 g",
+      "image_bbox": [
+        0.0318,
+        0.4585,
+        0.4966,
+        0.7034
+      ],
+      "page": 6,
+      "category": "meat",
+      "product_en": "Beef tenderloin in one piece",
+      "product_zh_tw": "整塊牛里脊"
+    },
+    {
+      "product": "Lachsforelle",
+      "brand": "GOLDEN SEAFOOD",
+      "price": 7.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Gewichte, z. B. 749 g\nkg-Preis 9.99",
+      "image_bbox": [
+        0.0318,
+        0.7034,
+        0.4966,
+        0.9366
+      ],
+      "page": 6,
+      "category": "seafood",
+      "product_en": "Salmon trout",
+      "product_zh_tw": "鮭鱒魚"
+    },
+    {
+      "product": "Hähnchen-Geschnetzeltes Thai Curry",
+      "brand": "MEINE METZGEREI",
+      "price": 3.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "400-g-Packung\nkg-Preis 9.98",
+      "image_bbox": [
+        0.5146,
+        0.0548,
+        0.9815,
+        0.281
+      ],
+      "page": 6,
+      "category": "meat",
+      "product_en": "Chicken strips Thai curry",
+      "product_zh_tw": "雞肉絲 泰式咖哩"
+    },
+    {
+      "product": "Puten-Ministeaks",
+      "brand": "MEINE METZGEREI",
+      "price": 7.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "800-g-Packung\nkg-Preis 9.99",
+      "image_bbox": [
+        0.5146,
+        0.281,
+        0.9815,
+        0.5143
+      ],
+      "page": 6,
+      "category": "meat",
+      "product_en": "Turkey mini steaks",
+      "product_zh_tw": "火雞迷你牛排"
+    },
+    {
+      "product": "Neuseeländische Lammfilets",
+      "brand": "MEINE METZGEREI",
+      "price": 14.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Mariniert; versch. Gewichte, z. B. 500 g\nkg-Preis 29.99",
+      "image_bbox": [
+        0.5146,
+        0.5143,
+        0.9815,
+        0.7301
+      ],
+      "page": 6,
+      "category": "meat",
+      "product_en": "New Zealand lamb fillets",
+      "product_zh_tw": "紐西蘭羔羊菲力"
+    },
+    {
+      "product": "Hähnchen-Geschnetzeltes",
+      "brand": "MEINE METZGEREI",
+      "price": 7.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "1-kg-Packung",
+      "image_bbox": [
+        0.5146,
+        0.7301,
+        0.9815,
+        0.9517
+      ],
+      "page": 6,
+      "category": "meat",
+      "product_en": "Chicken strips",
+      "product_zh_tw": "雞肉絲"
+    },
+    {
+      "product": "Express-Reis",
+      "brand": "BEN’S ORIGINAL",
+      "price": 1.19,
+      "original_price": 2.29,
+      "discount": "-48%",
+      "detail": "Versch. Sorten; je 220-g-Packung\nkg-Preis 5.41",
+      "image_bbox": [
+        0.0206,
+        0.2367,
+        0.4854,
+        0.4292
+      ],
+      "page": 7,
+      "category": "pantry",
+      "product_en": "Express rice",
+      "product_zh_tw": "快速米飯"
+    },
+    {
+      "product": "Hirtenkäse",
+      "brand": "PATROS",
+      "price": 1.69,
+      "original_price": 2.99,
+      "discount": "-43%",
+      "detail": "Versch. Sorten; je 150- bzw. 180-g-Packung\nkg-Preis 11.27 bzw. 9.39",
+      "image_bbox": [
+        0.0206,
+        0.4292,
+        0.4854,
+        0.5946
+      ],
+      "page": 7,
+      "category": "dairy",
+      "product_en": "Shepherd's cheese",
+      "product_zh_tw": "牧羊人起司"
+    },
+    {
+      "product": "Finesse",
+      "brand": "HERTA",
+      "price": 1.19,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 100-g-Packung\nkg-Preis 11.90",
+      "image_bbox": [
+        0.0206,
+        0.5946,
+        0.4854,
+        0.759
+      ],
+      "page": 7,
+      "category": "meat",
+      "product_en": "Finesse",
+      "product_zh_tw": "Finesse"
+    },
+    {
+      "product": "Haferdrink Barista-Edition",
+      "brand": "OATLY!",
+      "price": 1.59,
+      "original_price": 2.55,
+      "discount": "-37%",
+      "detail": "1-l-Packung",
+      "image_bbox": [
+        0.0206,
+        0.759,
+        0.4854,
+        0.9517
+      ],
+      "page": 7,
+      "category": "dairy",
+      "product_en": "Oat drink Barista Edition",
+      "product_zh_tw": "燕麥飲 Barista 版"
+    },
+    {
+      "product": "Fertiggericht",
+      "brand": "FROSTA",
+      "price": 2.29,
+      "original_price": 4.79,
+      "discount": "-52%",
+      "detail": "Versch. Sorten; je 450- bzw. 500-g-Packung\nkg-Preis 5.09 bzw. 4.58",
+      "image_bbox": [
+        0.5043,
+        0.3147,
+        0.9706,
+        0.531
+      ],
+      "page": 7,
+      "category": "instant_food",
+      "product_en": "Ready meal",
+      "product_zh_tw": "即食餐點"
+    },
+    {
+      "product": "Backfisch- oder Fischstäbchen",
+      "brand": "IGLO",
+      "price": 2.49,
+      "original_price": 5.79,
+      "discount": "-56%",
+      "detail": "Je 13 bzw. 15 Stück; je 364- bzw. 450-g-Packung\nkg-Preis 6.84 bzw. 5.53",
+      "image_bbox": [
+        0.5043,
+        0.531,
+        0.9706,
+        0.7455
+      ],
+      "page": 7,
+      "category": "instant_food",
+      "product_en": "Battered fish or fish fingers",
+      "product_zh_tw": "裹粉炸魚或魚條"
+    },
+    {
+      "product": "Maultaschen",
+      "brand": "BÜRGER",
+      "price": 1.49,
+      "original_price": 2.29,
+      "discount": "-34%",
+      "detail": "Je 360-g-Packung\nkg-Preis 4.14",
+      "image_bbox": [
+        0.5043,
+        0.7455,
+        0.9706,
+        0.9517
+      ],
+      "page": 7,
+      "category": "instant_food",
+      "product_en": "Maultaschen",
+      "product_zh_tw": "Maultaschen"
+    },
+    {
+      "product": "Schokolade",
+      "brand": "MILKA",
+      "price": 0.75,
+      "original_price": 1.99,
+      "discount": "-62%",
+      "detail": "Versch. Sorten, je 90-g-Tafel\nkg-Preis 8.33",
+      "image_bbox": [
+        0.0313,
+        0,
+        0.4961,
+        0.2076
+      ],
+      "page": 8,
+      "category": "sweets_snacks",
+      "product_en": "Chocolate",
+      "product_zh_tw": "巧克力"
+    },
+    {
+      "product": "Nimm2 Lachgummi",
+      "brand": "STORCK",
+      "price": 0.79,
+      "original_price": 1.29,
+      "discount": "-38%",
+      "detail": "Versch. Sorten; je 225- bzw. 250-g-Packung\nkg-Preis 3.51 bzw. 3.16",
+      "image_bbox": [
+        0.0313,
+        0.2076,
+        0.4961,
+        0.4525
+      ],
+      "page": 8,
+      "category": "sweets_snacks",
+      "product_en": "Nimm2 Gummies",
+      "product_zh_tw": "Nimm2 軟糖"
+    },
+    {
+      "product": "Magnum®-Stieleis",
+      "brand": "LANGNESE",
+      "price": 2.59,
+      "original_price": 5.49,
+      "discount": "-52%",
+      "detail": "Versch. Sorten; je 6 x 100 ml = 600-ml-Packung\nl-Preis 4.32",
+      "image_bbox": [
+        0.0313,
+        0.4525,
+        0.4961,
+        0.6857
+      ],
+      "page": 8,
+      "category": "sweets_snacks",
+      "product_en": "Magnum® Ice Lolly",
+      "product_zh_tw": "Magnum® 冰棒"
+    },
+    {
+      "product": "Kraft-Gel, Megapearls® oder 4-in-1-Discs",
+      "brand": "PERSIL",
+      "price": 4.99,
+      "original_price": 6.75,
+      "discount": "-26%",
+      "detail": "Versch. Sorten; je 16 bzw. 20 Waschladungen; Preis je Anwendung 0.31 bzw. 0.25\nPreis je Anwendung 0.31 bzw. 0.25",
+      "image_bbox": [
+        0.0313,
+        0.6857,
+        0.4961,
+        0.9493
+      ],
+      "page": 8,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Rocher",
+      "brand": "FERRERO",
+      "price": 2.79,
+      "original_price": 4.79,
+      "discount": "-41%",
+      "detail": "16 Stück; 200-g-Packung\nkg-Preis 13.95",
+      "image_bbox": [
+        0.5109,
+        0.0571,
+        0.984,
+        0.2204
+      ],
+      "page": 8,
+      "category": "sweets_snacks",
+      "product_en": "Rocher",
+      "product_zh_tw": "Rocher"
+    },
+    {
+      "product": "Pils",
+      "brand": "KROMBACHER",
+      "price": 0.65,
+      "original_price": 0.99,
+      "discount": "-34%",
+      "detail": "0,5-l-Dose\nl-Preis 1.30; zzgl. Pfand 0.25",
+      "image_bbox": [
+        0.5109,
+        0.7417,
+        0.984,
+        0.9493
+      ],
+      "page": 8,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Kaffeekapseln",
+      "brand": "JACOBS",
+      "price": 3.69,
+      "original_price": 5.49,
+      "discount": "-32%",
+      "detail": "Versch. Sorten; je 20 Kapseln; je 104-g-Packung\nkg-Preis 35.48",
+      "image_bbox": [
+        0.5109,
+        0.2204,
+        0.984,
+        0.4537
+      ],
+      "page": 8,
+      "category": "drinks",
+      "product_en": "Coffee capsules",
+      "product_zh_tw": "咖啡膠囊"
+    },
+    {
+      "product": "Coca-Cola®, Fanta® oder Sprite®",
+      "brand": "COCA-COLA",
+      "price": 3.49,
+      "original_price": 4.69,
+      "discount": "-25%",
+      "detail": "Teilweise koffeinhaltig; versch. Sorten; 6 x 0,33 l = 1,98-l-Packung\nl-Preis 1.76; zzgl. Pfand 6 x 0.25 = 1.50",
+      "image_bbox": [
+        0.5109,
+        0.4525,
+        0.984,
+        0.7417
+      ],
+      "page": 8,
+      "category": "drinks",
+      "product_en": "Coca-Cola®, Fanta® or Sprite®",
+      "product_zh_tw": "Coca-Cola®、Fanta® 或 Sprite®"
+    },
+    {
+      "product": "Bio-Snack-Maronen",
+      "brand": "BIO",
+      "price": 1.59,
+      "original_price": 2.39,
+      "discount": "-33%",
+      "detail": "100-g-Packung\nkg-Preis 15.90",
+      "image_bbox": [
+        0.0165,
+        0.4082,
+        0.4792,
+        0.6274
+      ],
+      "page": 9,
+      "category": "sweets_snacks",
+      "product_en": "Organic snack chestnuts",
+      "product_zh_tw": "有機零食栗子"
+    },
+    {
+      "product": "Bio-Backzutaten",
+      "brand": "BIO",
+      "price": 0.55,
+      "original_price": 0.69,
+      "discount": "-20%",
+      "detail": "Versch. Sorten; je 3 x 8 g = 24-, 4 x 17 g = 68- bzw. 10 x 15 g = 150-g-Packung\nkg-Preis 22.92, 8.09 bzw. 3.67",
+      "image_bbox": [
+        0.0165,
+        0.6274,
+        0.4792,
+        0.9365
+      ],
+      "page": 9,
+      "category": "pantry",
+      "product_en": "Organic baking ingredients",
+      "product_zh_tw": "有機烘焙材料"
+    },
+    {
+      "product": "Bio-Zitronen- oder Orangenschale",
+      "brand": "BIO",
+      "price": 0.69,
+      "original_price": 0.95,
+      "discount": "-27%",
+      "detail": "Je 2 x 5 g = 10-g-Packung\nkg-Preis 69.00",
+      "image_bbox": [
+        0.4998,
+        0.7149,
+        0.9708,
+        0.9458
+      ],
+      "page": 9,
+      "category": "pantry",
+      "product_en": "Organic lemon or orange zest",
+      "product_zh_tw": "有機檸檬或橙皮"
+    },
+    {
+      "product": "Bio-Bourbon-Vanille-Extrakt",
+      "brand": "BIO",
+      "price": 1.79,
+      "original_price": 2.49,
+      "discount": "-28%",
+      "detail": "50-ml-Flasche\nl-Preis 35.80",
+      "image_bbox": [
+        0.4998,
+        0.5201,
+        0.9708,
+        0.7149
+      ],
+      "page": 9,
+      "category": "pantry",
+      "product_en": "Organic bourbon vanilla extract",
+      "product_zh_tw": "有機波本香草萃取液"
+    },
+    {
+      "product": "Bio-Haselnusskerne oder -Mandeln",
+      "brand": "BIO",
+      "price": 1.59,
+      "original_price": 2.29,
+      "discount": "-30%",
+      "detail": "Gemahlen; je 100-g-Packung\nkg-Preis 15.90",
+      "image_bbox": [
+        0.4998,
+        0.2391,
+        0.9708,
+        0.5201
+      ],
+      "page": 9,
+      "category": "sweets_snacks",
+      "product_en": "Organic hazelnut kernels or almonds",
+      "product_zh_tw": "有機榛果仁或杏仁"
+    },
+    {
+      "product": "Bio-Mozzarella",
+      "brand": "BIO",
+      "price": 0.89,
+      "original_price": 1.29,
+      "discount": "-31%",
+      "detail": "200-g-Packung; Abtropfgewicht 125 g\nkg-Preis 7.12 / Abtropfgewicht",
+      "image_bbox": [
+        0.0354,
+        0.0187,
+        0.4961,
+        0.2822
+      ],
+      "page": 10,
+      "category": "dairy",
+      "product_en": "Organic mozzarella",
+      "product_zh_tw": "有機莫札瑞拉起司"
+    },
+    {
+      "product": "Bio-Gemüsepasta",
+      "brand": "BIO",
+      "price": 1.19,
+      "original_price": 1.55,
+      "discount": "-23%",
+      "detail": "Versch. Sorten; je 250-g-Packung\nkg-Preis 4.76",
+      "image_bbox": [
+        0.0144,
+        0.4293,
+        0.4961,
+        0.7301
+      ],
+      "page": 10,
+      "category": "pantry",
+      "product_en": "Organic vegetable pasta",
+      "product_zh_tw": "有機蔬菜義大利麵"
+    },
+    {
+      "product": "Bio-Antipasti",
+      "brand": "BIO",
+      "price": 1.69,
+      "original_price": 2.19,
+      "discount": "-22%",
+      "detail": "Versch. Sorten; je 120- bzw. 150-g-Packung\nkg-Preis 14.08 bzw. 11.27",
+      "image_bbox": [
+        0.0354,
+        0.7301,
+        0.4961,
+        0.9459
+      ],
+      "page": 10,
+      "category": "other",
+      "product_en": "Organic antipasti",
+      "product_zh_tw": "有機前菜"
+    },
+    {
+      "product": "Bio-Glühwein",
+      "brand": null,
+      "price": 1.99,
+      "original_price": 2.99,
+      "discount": "-33%",
+      "detail": "Würzig-aromatisch; 0,75-l-Flasche\nl-Preis 2.65",
+      "image_bbox": [
+        0.5085,
+        0.6787,
+        0.9753,
+        0.9459
+      ],
+      "page": 10,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Bio-Bacon",
+      "brand": "BIO",
+      "price": 1.59,
+      "original_price": 1.99,
+      "discount": "-20%",
+      "detail": "Vom Schwein; 100-g-Packung\nkg-Preis 15.90",
+      "image_bbox": [
+        0.5085,
+        0.4782,
+        0.9753,
+        0.6787
+      ],
+      "page": 10,
+      "category": "meat",
+      "product_en": "Organic bacon",
+      "product_zh_tw": "有機培根"
+    },
+    {
+      "product": "Bio-Bergbauernkäse",
+      "brand": "BIO",
+      "price": 2.59,
+      "original_price": 3.49,
+      "discount": "-25%",
+      "detail": "Am Stück; versch. Sorten; je 250-g-Packung\nkg-Preis 10.36",
+      "image_bbox": [
+        0.5085,
+        0.2718,
+        0.9753,
+        0.4782
+      ],
+      "page": 10,
+      "category": "dairy",
+      "product_en": "Organic mountain farmer cheese",
+      "product_zh_tw": "有機高山農夫起司"
+    },
+    {
+      "product": "Bio-Rapsöl",
+      "brand": "BIO",
+      "price": 1.29,
+      "original_price": 1.55,
+      "discount": "-16%",
+      "detail": "Nativ; kaltgepresst; 500-ml-Flasche\nl-Preis 2.58",
+      "image_bbox": [
+        0.5085,
+        0.0432,
+        0.9753,
+        0.2717
+      ],
+      "page": 10,
+      "category": "pantry",
+      "product_en": "Organic rapeseed oil",
+      "product_zh_tw": "有機菜籽油"
+    },
+    {
+      "product": "Essig-Essenz",
+      "brand": "DELIKATO",
+      "price": 0.59,
+      "original_price": 0.79,
+      "discount": "-25%",
+      "detail": "400-g-Flasche\nkg-Preis 1.48",
+      "image_bbox": [
+        0.0165,
+        0.4969,
+        0.4833,
+        0.708
+      ],
+      "page": 11,
+      "category": "pantry",
+      "product_en": "Vinegar essence",
+      "product_zh_tw": "醋精"
+    },
+    {
+      "product": "Jasmin-Reis",
+      "brand": "BON-RI",
+      "price": 1.39,
+      "original_price": 1.99,
+      "discount": "-30%",
+      "detail": "1-kg-Packung",
+      "image_bbox": [
+        0.0165,
+        0.708,
+        0.4833,
+        0.9459
+      ],
+      "page": 11,
+      "category": "pantry",
+      "product_en": "Jasmine rice",
+      "product_zh_tw": "茉莉香米"
+    },
+    {
+      "product": "Ramen- oder Udon-Nudeln",
+      "brand": "ASIA GREEN GARDEN",
+      "price": 0.79,
+      "original_price": 1.29,
+      "discount": "-38%",
+      "detail": "Je 300-g-Packung\nkg-Preis 2.63",
+      "image_bbox": [
+        0.4998,
+        0.2387,
+        0.9646,
+        0.507
+      ],
+      "page": 11,
+      "category": "pantry",
+      "product_en": "Ramen or udon noodles",
+      "product_zh_tw": "拉麵或烏龍麵"
+    },
+    {
+      "product": "2025 Primitivo di Manduria DOC",
+      "brand": "EXQUISITE COLLECTION",
+      "price": 2.99,
+      "original_price": 4.99,
+      "discount": "-40%",
+      "detail": "Italien; trocken; 0,75-l-Flasche\nl-Preis 3.99",
+      "image_bbox": [
+        0.4998,
+        0.5178,
+        0.9646,
+        0.9364
+      ],
+      "page": 11,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Meeresfrüchte",
+      "brand": "ALMARE SEAFOOD",
+      "price": 1.39,
+      "original_price": 1.99,
+      "discount": "-30%",
+      "detail": "Geschält und entdarmt; versch. Sorten; je 100-g-Packung\nkg-Preis 13.90",
+      "image_bbox": [
+        0.0191,
+        0.0999,
+        0.4983,
+        0.3192
+      ],
+      "page": 12,
+      "category": "seafood",
+      "product_en": "Seafood",
+      "product_zh_tw": "海鮮"
+    },
+    {
+      "product": "Stremellachs",
+      "brand": "ALMARE SEAFOOD",
+      "price": 2.29,
+      "original_price": 3.29,
+      "discount": "-30%",
+      "detail": "Versch. Sorten; je 125-g-Packung\nkg-Preis 18.32",
+      "image_bbox": [
+        0.0191,
+        0.3192,
+        0.4983,
+        0.5722
+      ],
+      "page": 12,
+      "category": "seafood",
+      "product_en": "Stremel salmon",
+      "product_zh_tw": "Stremel 鮭魚"
+    },
+    {
+      "product": "Unser Bester",
+      "brand": "BARISSIMO",
+      "price": 4.99,
+      "original_price": 5.99,
+      "discount": "-16%",
+      "detail": "Mahlkaffee; 2 x 250 g = 500-g-Packung\nkg-Preis 9.98",
+      "image_bbox": [
+        0.017,
+        0.6646,
+        0.4983,
+        0.9382
+      ],
+      "page": 12,
+      "category": "drinks",
+      "product_en": "Our Best",
+      "product_zh_tw": "我們的最佳"
+    },
+    {
+      "product": "Star Rice",
+      "brand": "CHOCEUR",
+      "price": 1.15,
+      "original_price": 1.69,
+      "discount": "-31%",
+      "detail": "Versch. Sorten; je 250-g-Packung\nkg-Preis 4.60",
+      "image_bbox": [
+        0.5126,
+        0.2323,
+        0.9774,
+        0.4387
+      ],
+      "page": 12,
+      "category": "sweets_snacks",
+      "product_en": "Star Rice",
+      "product_zh_tw": "Star Rice"
+    },
+    {
+      "product": "Belgische Schokoladen Meeresfrüchte",
+      "brand": "CHOCEUR",
+      "price": 2.29,
+      "original_price": 2.99,
+      "discount": "-23%",
+      "detail": "250-g-Packung\nkg-Preis 9.16",
+      "image_bbox": [
+        0.5126,
+        0.4387,
+        0.9774,
+        0.644
+      ],
+      "page": 12,
+      "category": "sweets_snacks",
+      "product_en": "Belgian chocolate seafood",
+      "product_zh_tw": "比利時巧克力海鮮"
+    },
+    {
+      "product": "Waffelschnitten",
+      "brand": "BISCOTTO",
+      "price": 1.15,
+      "original_price": 1.39,
+      "discount": "-17%",
+      "detail": "Versch. Sorten; je 4 x 65 g = 260-g-Packung\nkg-Preis 4.42",
+      "image_bbox": [
+        0.5126,
+        0.644,
+        0.9774,
+        0.9382
+      ],
+      "page": 12,
+      "category": "sweets_snacks",
+      "product_en": "Waffle slices",
+      "product_zh_tw": "華夫餅切片"
+    },
+    {
+      "product": "Schmand",
+      "brand": "MILSANI",
+      "price": 0.49,
+      "original_price": 0.79,
+      "discount": "-37%",
+      "detail": "24 % Fett; 200-g-Becher\nkg-Preis 2.45",
+      "image_bbox": [
+        0.0021,
+        0.2358,
+        0.4923,
+        0.4486
+      ],
+      "page": 13,
+      "category": "dairy",
+      "product_en": "Sour cream",
+      "product_zh_tw": "酸奶油"
+    },
+    {
+      "product": "Frischkäse-Fass",
+      "brand": null,
+      "price": 0.99,
+      "original_price": 1.49,
+      "discount": "-33%",
+      "detail": "Versch. Sorten; je 200-g-Packung\nkg-Preis 4.95",
+      "image_bbox": [
+        0.0185,
+        0.4486,
+        0.4779,
+        0.6783
+      ],
+      "page": 13,
+      "category": "dairy",
+      "product_en": "Cream cheese barrel",
+      "product_zh_tw": "奶油起司桶"
+    },
+    {
+      "product": "Apfelsaft",
+      "brand": "RIO D’ORO",
+      "price": 0.99,
+      "original_price": 1.49,
+      "discount": "-33%",
+      "detail": "Aus Apfelsaftkonzentrat; 1,5-l-Flasche\nl-Preis 0.66; zzgl. Pfand 0.25",
+      "image_bbox": [
+        0.0185,
+        0.6783,
+        0.4779,
+        0.9464
+      ],
+      "page": 13,
+      "category": "drinks",
+      "product_en": "Apple juice",
+      "product_zh_tw": "蘋果汁"
+    },
+    {
+      "product": "Franzbrötchen",
+      "brand": "MEINE BACKWELT",
+      "price": 0.49,
+      "original_price": 0.75,
+      "discount": "-34%",
+      "detail": "Saftiger Plunder mit Zimtfüllung;",
+      "image_bbox": [
+        0.5046,
+        0.1749,
+        0.9633,
+        0.3942
+      ],
+      "page": 13,
+      "category": "bread",
+      "product_en": "Franzbrötchen",
+      "product_zh_tw": "Franzbrötchen"
+    },
+    {
+      "product": "Bio-Sauerteig-Vollkorn-Krusti",
+      "brand": "NUR NUR NATUR",
+      "price": 0.35,
+      "original_price": 0.49,
+      "discount": "-28%",
+      "detail": "Weizen-Sauerteig-Brötchen;",
+      "image_bbox": [
+        0.5046,
+        0.4567,
+        0.9633,
+        0.6981
+      ],
+      "page": 13,
+      "category": "bread",
+      "product_en": "Organic sourdough wholegrain Krusti",
+      "product_zh_tw": "有機酸種全麥 Krusti"
+    },
+    {
+      "product": "Herzhafte Edelsalami",
+      "brand": "GUT DREI EICHEN",
+      "price": 1.19,
+      "original_price": 1.39,
+      "discount": "-14%",
+      "detail": "150-g-Packung\nkg-Preis 7.93",
+      "image_bbox": [
+        0.5046,
+        0.6981,
+        0.9633,
+        0.9464
+      ],
+      "page": 13,
+      "category": "meat",
+      "product_en": "Hearty gourmet salami",
+      "product_zh_tw": "醇厚精選沙拉米"
+    },
+    {
+      "product": "Body",
+      "brand": "SYLVIE MEIS",
+      "price": 9.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Materialien; Größen: S (36/38) – XL (48/50);",
+      "image_bbox": [
+        0.0354,
+        0.1586,
+        0.492,
+        0.4851
+      ],
+      "page": 14,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Pyjama",
+      "brand": "SYLVIE MEIS",
+      "price": 14.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Materialien; Größen: S (36/38) – XL (48/50);",
+      "image_bbox": [
+        0.0149,
+        0.5679,
+        0.492,
+        0.9516
+      ],
+      "page": 14,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Loungewear-Set",
+      "brand": "SYLVIE MEIS",
+      "price": 24.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Materialien; Größen: S (36/38) – XL (48/50);",
+      "image_bbox": [
+        0.5146,
+        0.2239,
+        0.9856,
+        0.7207
+      ],
+      "page": 14,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "BH oder Minislips",
+      "brand": "SYLVIE MEIS",
+      "price": 12.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Materialien; Größen: BH: 75B–85C, Minislip: S (36/38) – L (44/46)",
+      "image_bbox": [
+        0.5002,
+        0.7184,
+        0.9856,
+        0.9516
+      ],
+      "page": 14,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Pilates-Reformer",
+      "brand": "CRANE",
+      "price": 129,
+      "original_price": null,
+      "discount": null,
+      "detail": "Einstellbarer Widerstand; höhenverstellbar: für Körpergrößen von 150 bis 190 cm; max. Belastbarkeit: 125 kg; mit Durchschubstange, Gleitschlitten, Schulter-, Kopf- bzw. Fußstützen und Seilzugsystem mit Schlaufen; 1 Jahr Garantie;",
+      "image_bbox": [
+        0.0206,
+        0,
+        0.9687,
+        0.4513
+      ],
+      "page": 15,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Vibrationsplatte",
+      "brand": "CRANE",
+      "price": 49.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "5 Trainingsprogramme; LED-Anzeige; mit Widerstandsbändern; max. Belastbarkeit: 150 kg; Maße: 49 x 32 x 12 cm; inkl. Batterien; 2 Jahre Garantie;",
+      "image_bbox": [
+        0.0206,
+        0.4583,
+        0.4854,
+        0.9446
+      ],
+      "page": 15,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Kugelhantel",
+      "brand": "CRANE",
+      "price": 7.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Mit je 4 rutschfesten Gummifüßen; Gewicht: 10 bzw. 12 kg;",
+      "image_bbox": [
+        0.5018,
+        0.4583,
+        0.9687,
+        0.7429
+      ],
+      "page": 15,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Sportmatte",
+      "brand": "CRANE",
+      "price": 12.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Elastisch; rutschfest; Maße ca.: 170 × 58 x 1,5 cm;",
+      "image_bbox": [
+        0.5018,
+        0.7429,
+        0.9872,
+        0.9516
+      ],
+      "page": 15,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Türreck",
+      "brand": "CRANE",
+      "price": 29.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Geeignete Türrahmen-Breite bzw. -Tiefe: ca. 70–95 cm bzw. 15–23 cm; gepolsterte Griffe;",
+      "image_bbox": [
+        0.0292,
+        0.0432,
+        0.5002,
+        0.5621
+      ],
+      "page": 16,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Satin-Geschenk-Set",
+      "brand": "NOVITESSE",
+      "price": 6.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "100 % Polyester; je 1 x Turban, Schlafmaske und Haargummi, 2 x Kissenhülle",
+      "image_bbox": [
+        0.0292,
+        0.5726,
+        0.5002,
+        0.9458
+      ],
+      "page": 16,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Fitness-Socken",
+      "brand": "CRANE",
+      "price": 3.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Materialien; Größen: 35/38–43/46",
+      "image_bbox": [
+        0.5167,
+        0.0373,
+        0.9897,
+        0.2251
+      ],
+      "page": 16,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Nacken-Massagegerät oder Shiatsu-Massagegurt",
+      "brand": "AMBIANO PROFESSIONAL",
+      "price": 14.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "7,4-V-Akku; 3 Massage-Modi bzw. Geschwindigkeitsstufen; Massage-Stärke durch Rückengurt bzw. Handschlaufen variierbar; für Nacken, Rücken bzw. Beine; inkl. USB-C-Ladekabel; 3 Jahre Garantie;",
+      "image_bbox": [
+        0.5167,
+        0.2251,
+        0.9774,
+        0.6122
+      ],
+      "page": 16,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Wärmflasche",
+      "brand": "HOME CREATION",
+      "price": 6.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Aus Naturkautschuk; abnehmbarer Plüsch-Bezug: 100 % Polyester; Volumen: 0,9 l, 1,2 l, 1,7 l bzw. 2,0 l;",
+      "image_bbox": [
+        0.5043,
+        0.6122,
+        0.9774,
+        0.9458
+      ],
+      "page": 16,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Akku-Haar- oder Bartschneider",
+      "brand": "AMBIANO",
+      "price": 6.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Edelstahlklinge; Metallgehäuse; LED-Display; max. Betriebszeit: 60 Min.; inkl. USB-C-Ladekabel;",
+      "image_bbox": [
+        0,
+        0.6122,
+        0.4854,
+        0.9458
+      ],
+      "page": 17,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Kosmetikspiegel mit Beleuchtung",
+      "brand": "AMBIANO",
+      "price": 12.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "12 LEDs; 3 Lichtfarben; dimmbar; mit USB-Anschluss; 3 Jahre Garantie;",
+      "image_bbox": [
+        0,
+        0,
+        0.4854,
+        0.5306
+      ],
+      "page": 17,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Nagel- oder Augenkosmetik",
+      "brand": "p2",
+      "price": 2.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "Serum-Highlighter, je 15-ml-Tube (l-Preis 166.00); Mascara, Eyeliner bzw. Nagellack, je Stück\nl-Preis 166.00",
+      "image_bbox": [
+        0.4977,
+        0.0338,
+        0.9687,
+        0.2869
+      ],
+      "page": 17,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Premium-LED-Gesichts- oder -Dekolleté-Maske",
+      "brand": "SOLAS",
+      "price": 49.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Aus flexiblem Silikon; 102 rote LEDs (633 nm), 102 Nahinfrarot-LEDs (850 nm); Kabelfernbedienung; mit Abschaltautomatik; inkl. Klettbänder und USB-C-Ladekabel; 3 Jahre Garantie;",
+      "image_bbox": [
+        0.4977,
+        0.2869,
+        0.9687,
+        0.6717
+      ],
+      "page": 17,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Haarpflege- und Styling-Set",
+      "brand": "LACURA",
+      "price": 5.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Microfaser-Turban mit Strähnenkamm und Haar-Clips bzw. Natur- und Kunststoffbürste, Baby-Kamm und -Stirnband",
+      "image_bbox": [
+        0.4977,
+        0.6764,
+        0.9687,
+        0.9458
+      ],
+      "page": 17,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Haartrockner",
+      "brand": "AMBIANO",
+      "price": 19.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "1600 W; 4 Temperaturstufen, 3 Geschwindigkeitsstufen; 2 Jahre Garantie;",
+      "image_bbox": [
+        0.5167,
+        0.0455,
+        1,
+        0.5551
+      ],
+      "page": 18,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Heizdecke",
+      "brand": "AMBIANO",
+      "price": 39.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "160 W; aus Mikro-Fleece; 9 Temperaturstufen; mit Abschaltautomatik und Überhitzungsschutz; Maße ca.: 130 x 180 cm; 3 Jahre Garantie;",
+      "image_bbox": [
+        0.5043,
+        0.5551,
+        1,
+        0.7778
+      ],
+      "page": 18,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Gästetücher",
+      "brand": "NOVITESSE",
+      "price": 6.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "100 % Baumwolle; Maße: je 30 x 30 cm",
+      "image_bbox": [
+        0.0334,
+        0.021,
+        0.5002,
+        0.2227
+      ],
+      "page": 18,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Handtücher oder Duschtuch",
+      "brand": "NOVITESSE",
+      "price": 6.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "100 % Baumwolle; je 50 x 100 cm bzw. 70 x 140 cm",
+      "image_bbox": [
+        0.0334,
+        0.2204,
+        0.5002,
+        0.386
+      ],
+      "page": 18,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Saunatuch oder -kilt",
+      "brand": "NOVITESSE",
+      "price": 9.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "100 % Baumwolle; Maße: Saunatuch: 80 x 200 cm, Saunakilt: 80 x 140 cm bzw. 60 x 140 cm;",
+      "image_bbox": [
+        0.0334,
+        0.386,
+        0.5002,
+        0.7429
+      ],
+      "page": 18,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Badematte",
+      "brand": "NOVITESSE",
+      "price": 9.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Nutzschicht: 100 % Polyester, Rückseite: TPR; für Fußbodenheizung geeignet; Maße: 60 x 100 cm;",
+      "image_bbox": [
+        0.0334,
+        0.7429,
+        0.5002,
+        0.9493
+      ],
+      "page": 18,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Deko-Korb",
+      "brand": "HOME CREATION",
+      "price": 6.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Weich und formstabil; Maße: 38 x 30 x 21 cm;",
+      "image_bbox": [
+        0.5167,
+        0.7778,
+        0.9856,
+        0.9493
+      ],
+      "page": 18,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Sweatshirt",
+      "brand": null,
+      "price": 3.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "100 % Baumwolle; Größen: 98/104–122/128;",
+      "image_bbox": [
+        0,
+        0.021,
+        0.4792,
+        0.386
+      ],
+      "page": 19,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Thermostiefel",
+      "brand": null,
+      "price": 9.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Obermaterial aus wasserbasiertem Polyurethan und Polyestertextil, mit wasserdichter Membran, Polyester-Textilfutter, EVA-Decksohle mit Aluminiumbeschichtung und Polyestertextil-Bezug, TPR-Laufsohle; Größen: 24–29;",
+      "image_bbox": [
+        0,
+        0.4676,
+        0.4792,
+        0.709
+      ],
+      "page": 19,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Illustriertes Vorlesebuch",
+      "brand": "DISNEY",
+      "price": 3.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Titel; je 144 Seiten; je 7 Geschichten;",
+      "image_bbox": [
+        0.0144,
+        0.709,
+        0.4792,
+        0.9493
+      ],
+      "page": 19,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Cordhose",
+      "brand": "LILY & DAN",
+      "price": 4.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "100 % Baumwolle; Größen: 92–116;",
+      "image_bbox": [
+        0.5039,
+        0.0455,
+        0.9646,
+        0.2426
+      ],
+      "page": 19,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Tüllkleid",
+      "brand": null,
+      "price": 7.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Oberteil und Futter: 100 % Baumwolle, Tüllrock: 100 % Polyester; Größen: 98/104–134/140;",
+      "image_bbox": [
+        0.5039,
+        0.6286,
+        0.9646,
+        0.9493
+      ],
+      "page": 19,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Biber-Bettwäsche",
+      "brand": "NOVITESSE",
+      "price": 14.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "100 % Baumwolle; Maße: Bettdecke: 135 x 200 cm, Kissen: 80 x 80 cm;",
+      "image_bbox": [
+        0.0313,
+        0.0443,
+        0.4982,
+        0.4968
+      ],
+      "page": 20,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Nordmanntanne",
+      "brand": "GARDENLINE",
+      "price": 16.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Größe: 150–175 cm; pyramidenförmiger Wuchs; im Transportnetz;",
+      "image_bbox": [
+        0.0313,
+        0.519,
+        0.4982,
+        0.9434
+      ],
+      "page": 20,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Winter-Socken",
+      "brand": "LILY & DAN",
+      "price": 1.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Materialien; Größen: 23/26–35/38",
+      "image_bbox": [
+        0.5167,
+        0.0781,
+        0.9794,
+        0.2799
+      ],
+      "page": 20,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Winterstiefel",
+      "brand": "LILY & DAN",
+      "price": 14.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Obermaterial aus Rindsleder und Textil, weiches Futter aus Textil, Decksohle aus weichem Textil und mit Aluminiumbeschichtung, TPR-Laufsohle; Größen: 30–36;",
+      "image_bbox": [
+        0.5167,
+        0.2799,
+        0.9794,
+        0.5061
+      ],
+      "page": 20,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Weihnachtliche Duftkerze",
+      "brand": "HOME CREATION",
+      "price": 2.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "Brenndauer ca.: 50 Std.;",
+      "image_bbox": [
+        0.5167,
+        0.5061,
+        0.9794,
+        0.6846
+      ],
+      "page": 20,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Weihnachts-Deko oder Bastel-Zubehör",
+      "brand": "JES COLLECTION",
+      "price": 1,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Modelle",
+      "image_bbox": [
+        0.5167,
+        0.6846,
+        0.9794,
+        0.9516
+      ],
+      "page": 20,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "LED-Nachtlicht-Wecker",
+      "brand": "BAUHN",
+      "price": 5.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Aus Silikon; mit Touchfunktion; dimmbar; inkl. Ladekabel; 2 Jahre Garantie;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0,
+        0.0245,
+        0.4874,
+        0.4665
+      ],
+      "page": 21,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Sound-Buch",
+      "brand": null,
+      "price": 4.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Titel; mit 5 bzw. 10 Sound-Effekten; ab 18 Monaten;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0,
+        0.4665,
+        0.4874,
+        0.6997
+      ],
+      "page": 21,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Logik-Steckspiel",
+      "brand": "TOYLINO",
+      "price": 4.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "50 Karten mit 100 Logik-Aufgaben; Prüfstation aus Holz mit Prüfstab; ab 2, 3 bzw. 4 Jahren;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0,
+        0.6647,
+        0.4874,
+        0.9516
+      ],
+      "page": 21,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Aktivitätsbuch",
+      "brand": null,
+      "price": 2.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Titel; Rätsel- und Malbuch bzw. Rätsel-, Mal- und Stickerbuch mit über 200 Stickern; ab 3 Jahren;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.5023,
+        0.0466,
+        0.9671,
+        0.2915
+      ],
+      "page": 21,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Illustriertes Natur-Sachbuch",
+      "brand": null,
+      "price": 5.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Titel; Buchreihe: Eintritt frei! Komm mit ins Museum; je 112 Seiten; ab 8 Jahren;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.5023,
+        0.2915,
+        0.9671,
+        0.5586
+      ],
+      "page": 21,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Plüsch-Rucksack",
+      "brand": "POKEMON",
+      "price": 14.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Größe: 29–37 cm;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.5023,
+        0.5586,
+        0.9671,
+        0.9353
+      ],
+      "page": 21,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Klemmbausteine",
+      "brand": "LEGO",
+      "price": 18.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "65 bzw. 484 Klemmbausteine; ab 18 Monaten bzw. 4 Jahren; UVP 29.99;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.5167,
+        0.4245,
+        1,
+        0.6367
+      ],
+      "page": 22,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Aufblasbares Hüpfkuscheltier",
+      "brand": "TOYLINO",
+      "price": 9.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Für den Innenbereich; abnehm- und waschbarer Plüschbezug; max. Belastbarkeit: 50 kg; ab 2 Jahren;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.5167,
+        0.6367,
+        1,
+        0.9493
+      ],
+      "page": 22,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Spielzeug",
+      "brand": null,
+      "price": 4.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Fahrzeuge, Spielfiguren bzw. Puppen; ab 3 bzw. 4 Jahren; UVP 5.99;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.0231,
+        0.098,
+        0.5002,
+        0.3615
+      ],
+      "page": 22,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Murmelbahn",
+      "brand": "TOYLINO",
+      "price": 12.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "79 bzw. 75 Bausteine, Verbindungsteile und Stützen; ab 3 Jahren;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.0354,
+        0.3615,
+        0.5002,
+        0.73
+      ],
+      "page": 22,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Gesellschaftsspiel",
+      "brand": "MATTEL",
+      "price": 14.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Für 2–4, 2–6 bzw. 3–8 Spieler; ab 7, 10 bzw. 16 Jahren\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.0251,
+        0.73,
+        0.5002,
+        0.9493
+      ],
+      "page": 22,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Hüpfmatratze",
+      "brand": "NOVITESSE",
+      "price": 39.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Für den Innenbereich; Bezug und Innenhülle: 100 % Polyester, Kernpolsterung: 100 % Polyurethan, rutschhemmende Unterseite; mit Federkern; Bezug abnehm- und waschbar; max. Belastbarkeit: 40 kg; ab 3 Jahren;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.5167,
+        0.0554,
+        1,
+        0.3423
+      ],
+      "page": 22,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Hose",
+      "brand": "UP2FASHION",
+      "price": 6.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Materialien; Größen: S (36/38) – L (44/46);\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0,
+        0.04,
+        0.4895,
+        0.6214
+      ],
+      "page": 23,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Pantoffeln",
+      "brand": "UP2FASHION",
+      "price": 7.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Obermaterial und Futter aus Textil, weich gepolsterte Decksohle mit Memory Foam, Laufsohle aus TPR mit Textilbeschichtung; Größen: 37/41–42/46;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.0168,
+        0.6297,
+        0.4895,
+        0.9493
+      ],
+      "page": 23,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Winter-Accessoires",
+      "brand": "UP2FASHION",
+      "price": 9.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Materialien; Mütze, Schal und Fingerhandschuhe bzw. Klappfäustlinge; Einheitsgröße\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.508,
+        0.0653,
+        0.979,
+        0.6041
+      ],
+      "page": 23,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Socken",
+      "brand": "UP2FASHION",
+      "price": 2.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "99 % Polyester (recycelt), 1 % Elasthan; Größen: 35/38–39/42\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.508,
+        0.6041,
+        0.979,
+        0.9493
+      ],
+      "page": 23,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Pullover",
+      "brand": "UP2FASHION",
+      "price": 17.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "52 % Merinowolle, 48 % Baumwolle; Größen: M–XL;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.0272,
+        0.0338,
+        0.4982,
+        0.386
+      ],
+      "page": 24,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Retropants",
+      "brand": "UP2FASHION",
+      "price": 4.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Materialien; Größen: M–XXL\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.0272,
+        0.386,
+        0.4982,
+        0.5998
+      ],
+      "page": 24,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Strick-Cardigan",
+      "brand": "UP2FASHION",
+      "price": 12.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "50 % Baumwolle, 50 % Polyacryl; Größen: M–XL;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.4982,
+        0.056,
+        0.985,
+        0.2787
+      ],
+      "page": 24,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Business-Look-Joggpants",
+      "brand": "UP2FASHION",
+      "price": 9.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Materialien; Größen: M–XL;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.4982,
+        0.2787,
+        0.985,
+        0.5831
+      ],
+      "page": 24,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Drehmomentschlüssel",
+      "brand": "RIDE+GO",
+      "price": 9.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Drehmoment: 40–210 Nm; 12,5-mm-Verbindungsvierkant; mit Schnellauswurf;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0,
+        0.4245,
+        0.4885,
+        0.6146
+      ],
+      "page": 25,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Wassersprudler Crystal® 3.0",
+      "brand": "SODASTREAM",
+      "price": 59.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Edelstahl-Elemente; 3 Sprudelstärken; Maße: 16 x 44 x 28 cm; inkl. 0,7-l-Glaskaraffe (spülmaschinengeeignet); UVP 119.99;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0,
+        0,
+        0.4885,
+        0.3357
+      ],
+      "page": 25,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Auto-Zubehör",
+      "brand": "RIDE+GO",
+      "price": 5.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Reinigungs-Gel,  x --Dose = 480  ( ); Kindersitz-Abdeckung, Zigarettenanzünder-USB-Adapter, Seitentaschenhalter, Smartphone-Halterung, USB-A- bzw. USB-C-Ladekabel\nkg-Preis 12.48\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0,
+        0.6146,
+        0.4885,
+        0.9481
+      ],
+      "page": 25,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Staubsauger-Beutel",
+      "brand": null,
+      "price": 3.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Modelle; 100 % Polypropylen; mehrschichtiges Filtermaterial (MicrofiltPlus®), inkl. Filter (außer UN 210) und Hygieneverschluss; je 4 Stück;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.5018,
+        0.0093,
+        0.9852,
+        0.2204
+      ],
+      "page": 25,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "BC 7052 S’POWER® „Home & Car“",
+      "brand": "SEVERIN",
+      "price": 89.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "850 W; 74 dB; Staubbehälter-Volumen: 4 l; inkl. Bodendüse mit elektronischer Leistungsregulierung, Parkettdüse, XXL-Polsterdüse, flexibler Fugendüse, Fugen- und Möbelaufsatz; 2 Jahre Garantie;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.5018,
+        0.2204,
+        0.9687,
+        0.5166
+      ],
+      "page": 25,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Heizlüfter",
+      "brand": "AMBIANO",
+      "price": 19.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "2 Leistungsstufen: max. 2000 W; digitale Anzeige und Touchpanel; mit Raumthermostat, 24-Std.-Timer und Oszillation; Maße: 200 x 270 x 125 mm; 3 Jahre Garantie;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.5018,
+        0.5271,
+        0.9687,
+        0.7475
+      ],
+      "page": 25,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Kofferraum- und Ladekantenschutz oder Auto-Schonbezug",
+      "brand": "RIDE+GO",
+      "price": 5.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Kratzfest; mit Klick- und Klettverschlüssen bzw. Karabinerhaken; Maße ca.: 100 x 175 cm (Seitenteile je 72 x 37,5 cm) bzw. 128 x 150 cm;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.5018,
+        0.7475,
+        1,
+        0.9481
+      ],
+      "page": 25,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Kabellose Over-Ear-Kopfhörer",
+      "brand": "BAUHN",
+      "price": 19.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Zusammenklapp- und drehbar; Akku-Ladezeit: 2,5 Std.; Bluetooth-Verbindung; USB-C-Anschluss; 2 Jahre Garantie;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.0354,
+        0.0327,
+        0.4982,
+        0.358
+      ],
+      "page": 26,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Smartphone-Zubehör",
+      "brand": "BAUHN",
+      "price": 4.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Verstell- und faltbarer Tisch-Ständer; magnetischer Kartenhalter mit Ständerfunktion, USB-A- bzw. USB-C-Ladekabel bzw. Netzteil mit USB-A- und USB-C-Anschluss; 2 Jahre Garantie;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.0292,
+        0.358,
+        0.4982,
+        0.7709
+      ],
+      "page": 26,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Alkaline-Batterien",
+      "brand": "ENERGIZER",
+      "price": 7.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "AA/LR6 bzw. AAA/LR03; je 30 Stück;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.0292,
+        0.7709,
+        0.4982,
+        0.9504
+      ],
+      "page": 26,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Tasse",
+      "brand": "CROFTON",
+      "price": 2.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Aus Steingut; Volumen ca.: 300 ml;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.5146,
+        0.695,
+        0.9753,
+        0.9504
+      ],
+      "page": 26,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Bastel-Set",
+      "brand": "CRAFTMAKER",
+      "price": 4.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Glasmalerei, Schmuckset aus Modelliermasse, Modellierset für Mini-Lebensmittel bzw. Kreativset mit lufttrocknendem Ton;\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.5146,
+        0.07,
+        0.9753,
+        0.3032
+      ],
+      "page": 26,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Karaoke-Lautsprecher-Set oder -Mikrofon",
+      "brand": "BAUHN",
+      "price": 11.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Karaoke-Lautsprecher-Set mit 2 Karaoke-Mikrofonen bzw. kabelloses Karaoke-Mikrofon mit integr. Lautsprecher; 5 W RMS; max. Akku-Laufzeit: 3 Std.; kompatibel mit gängigen Karaoke-Apps; inkl. USB-C-Ladekabel; 2 Jahre Garantie\nVerfügbar ab 10.12.2026",
+      "image_bbox": [
+        0.5146,
+        0.3032,
+        0.9753,
+        0.695
+      ],
+      "page": 26,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Meersalz-Butter",
+      "brand": "PRÉSIDENT",
+      "price": 2.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "250-g-Packung\nkg-Preis 9.96\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.0185,
+        0.6041,
+        0.3208,
+        0.7708
+      ],
+      "page": 27,
+      "category": "dairy",
+      "product_en": "Sea salt butter",
+      "product_zh_tw": "海鹽奶油"
+    },
+    {
+      "product": "Camembert",
+      "brand": "PRÉSIDENT",
+      "price": 2.59,
+      "original_price": null,
+      "discount": null,
+      "detail": "250-g-Packung\nkg-Preis 10.36\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.0185,
+        0.7709,
+        0.3208,
+        0.9504
+      ],
+      "page": 27,
+      "category": "dairy",
+      "product_en": "Camembert",
+      "product_zh_tw": "卡門貝爾乳酪"
+    },
+    {
+      "product": "Meraner Schinken",
+      "brand": "GOURMET FINEST CUISINE",
+      "price": 2.29,
+      "original_price": null,
+      "discount": null,
+      "detail": "120-g-Packung\nkg-Preis 19.08\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.3394,
+        0.2426,
+        0.6273,
+        0.442
+      ],
+      "page": 27,
+      "category": "meat",
+      "product_en": "Meraner ham",
+      "product_zh_tw": "Meraner 火腿"
+    },
+    {
+      "product": "Prosciutto Crudo Grande Riserva",
+      "brand": "GOURMET FINEST CUISINE",
+      "price": 2.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "150-g-Packung\nkg-Preis 19.93\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.3394,
+        0.442,
+        0.6273,
+        0.695
+      ],
+      "page": 27,
+      "category": "meat",
+      "product_en": "Raw prosciutto Grande Riserva",
+      "product_zh_tw": "生火腿 Grande Riserva"
+    },
+    {
+      "product": "Dijon-Senf",
+      "brand": "MAILLE",
+      "price": 1.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 200-ml-Glas\nl-Preis 9.95\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.3311,
+        0.695,
+        0.6273,
+        0.9341
+      ],
+      "page": 27,
+      "category": "pantry",
+      "product_en": "Dijon mustard",
+      "product_zh_tw": "第戎芥末醬"
+    },
+    {
+      "product": "Extra Winterkonfitüre",
+      "brand": "SCHWARTAU",
+      "price": 1.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 340-g-Glas\nkg-Preis 5.85\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.6442,
+        0.7067,
+        0.9753,
+        0.9469
+      ],
+      "page": 27,
+      "category": "pantry",
+      "product_en": "Extra winter jam",
+      "product_zh_tw": "Extra 冬季果醬"
+    },
+    {
+      "product": "Delikatess Schinkenwürstchen",
+      "brand": "LANDBECK",
+      "price": 17.91,
+      "original_price": 23.88,
+      "discount": "-25%",
+      "detail": "12 x 390-g-Glas = 4,68 kg; Abtropfgewicht 12 x 250 g = 3 kg; (Einzelpreis 1.99);\nkg-Preis 5.97 / Abtropfgewicht\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.6607,
+        0.2915,
+        0.963,
+        0.7067
+      ],
+      "page": 27,
+      "category": "meat",
+      "product_en": "Delicacy ham sausages",
+      "product_zh_tw": "美味火腿香腸"
+    },
+    {
+      "product": "Mozzarella",
+      "brand": "GALBANI",
+      "price": 0.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "230-g-Packung; Abtropfgewicht 125 g\nkg-Preis 7.92 / Abtropfgewicht\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.6607,
+        0.0198,
+        0.963,
+        0.2834
+      ],
+      "page": 27,
+      "category": "dairy",
+      "product_en": "Mozzarella",
+      "product_zh_tw": "莫札瑞拉起司"
+    },
+    {
+      "product": "Cremefine",
+      "brand": "RAMA",
+      "price": 0.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 250-ml-Flasche\nl-Preis 3.16\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.0309,
+        0.0315,
+        0.3352,
+        0.3347
+      ],
+      "page": 28,
+      "category": "dairy",
+      "product_en": "Cremefine",
+      "product_zh_tw": "Cremefine"
+    },
+    {
+      "product": "Kimchi",
+      "brand": "HENGSTENBERG",
+      "price": 2.19,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 260-g-Glas; Abtropfgewicht je 200 g\nkg-Preis 10.95 / Abtropfgewicht\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.0309,
+        0.3347,
+        0.3352,
+        0.6752
+      ],
+      "page": 28,
+      "category": "pantry",
+      "product_en": "Kimchi",
+      "product_zh_tw": "泡菜"
+    },
+    {
+      "product": "Gewürzmischung",
+      "brand": "JUST SPICES",
+      "price": 2.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 55-, 60- bzw. 75-g-Dose\nkg-Preis 54.36, 49.83 bzw. 39.87\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.0165,
+        0.6752,
+        0.3352,
+        0.9434
+      ],
+      "page": 28,
+      "category": "pantry",
+      "product_en": "Spice mix",
+      "product_zh_tw": "綜合香料"
+    },
+    {
+      "product": "Ramen Premium",
+      "brand": "NISSIN",
+      "price": 0.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 88,5-, 90,7- bzw. 92,7-g-Packung\nkg-Preis 11.19, 10.92 bzw. 10.68\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.3352,
+        0.077,
+        0.6581,
+        0.3429
+      ],
+      "page": 28,
+      "category": "instant_food",
+      "product_en": "Ramen Premium",
+      "product_zh_tw": "拉麵 Premium"
+    },
+    {
+      "product": "Wintertee",
+      "brand": "TEEKANNE",
+      "price": 1.59,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 40-, 40,5- bzw. 50-g-Packung\nkg-Preis 39.75, 39.26 bzw. 31.80\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.3352,
+        0.3429,
+        0.6581,
+        0.6752
+      ],
+      "page": 28,
+      "category": "drinks",
+      "product_en": "Wintertee",
+      "product_zh_tw": "Wintertee"
+    },
+    {
+      "product": "Pudding oder Fruchtgrütze",
+      "brand": "ZUM DORFKRUG",
+      "price": 1.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 360- bzw. 375-g-Glas\nkg-Preis 5.53 bzw. 5.31\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.3352,
+        0.6752,
+        0.6581,
+        0.9341
+      ],
+      "page": 28,
+      "category": "dairy",
+      "product_en": "Pudding or fruit jelly",
+      "product_zh_tw": "布丁或水果凍"
+    },
+    {
+      "product": "Original",
+      "brand": "NIPPON",
+      "price": 1.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "200-g-Packung\nkg-Preis 8.95\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.6771,
+        0.0187,
+        0.9794,
+        0.351
+      ],
+      "page": 28,
+      "category": "sweets_snacks",
+      "product_en": "Original",
+      "product_zh_tw": "原味"
+    },
+    {
+      "product": "Kaubonbons",
+      "brand": "HITSCHIES",
+      "price": 1.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 210-g-Packung\nkg-Preis 8.52\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.6771,
+        0.351,
+        0.9794,
+        0.6927
+      ],
+      "page": 28,
+      "category": "sweets_snacks",
+      "product_en": "Chewy candies",
+      "product_zh_tw": "咀嚼軟糖"
+    },
+    {
+      "product": "Kinder Choco Fresh",
+      "brand": "FERRERO",
+      "price": 1.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "1 Riegel gratis; 5 x 20,5 g = 102,5-g-Packung\nkg-Preis 17.46\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.6771,
+        0.6927,
+        0.9794,
+        0.9434
+      ],
+      "page": 28,
+      "category": "dairy",
+      "product_en": "Kinder Choco Fresh",
+      "product_zh_tw": "Kinder Choco Fresh"
+    },
+    {
+      "product": "Orangina®",
+      "brand": null,
+      "price": 0.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 0,5-l-Flasche\nl-Preis 1.98; zzgl. Pfand 0.25\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.0185,
+        0.0093,
+        0.325,
+        0.2869
+      ],
+      "page": 29,
+      "category": "drinks",
+      "product_en": "Orangina®",
+      "product_zh_tw": "Orangina®"
+    },
+    {
+      "product": "Glückskekse",
+      "brand": null,
+      "price": 1.19,
+      "original_price": null,
+      "discount": null,
+      "detail": "12 Stück; einzeln verpackt; 72-g-Packung\nkg-Preis 16.53\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.0185,
+        0.2985,
+        0.325,
+        0.6356
+      ],
+      "page": 29,
+      "category": "sweets_snacks",
+      "product_en": "Lucky cookies",
+      "product_zh_tw": "幸運餅乾"
+    },
+    {
+      "product": "2024 Kadette Cabernet Sauvignon",
+      "brand": "KANONKOP",
+      "price": 9.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Stellenbosch; trocken; 0,75-l-Flasche\nl-Preis 13.32\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.0185,
+        0.6507,
+        0.325,
+        0.9341
+      ],
+      "page": 29,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Löffelbiskuits",
+      "brand": "BISCOTTO",
+      "price": 1.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "400-g-Packung\nkg-Preis 3.73\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.6607,
+        0.2064,
+        0.9671,
+        0.3953
+      ],
+      "page": 29,
+      "category": "sweets_snacks",
+      "product_en": "Spoon biscuits",
+      "product_zh_tw": "湯匙餅乾"
+    },
+    {
+      "product": "Jahrgangssekt",
+      "brand": "MUMM",
+      "price": 3.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Trocken; fruchtig; 0,75-l-Flasche\nl-Preis 5.32\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.6607,
+        0.3953,
+        0.9671,
+        0.7464
+      ],
+      "page": 29,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Masskara",
+      "brand": "DON PAPA",
+      "price": 26.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "40 % vol.; 0,7-l-Flasche\nl-Preis 38.56\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.6607,
+        0.7464,
+        0.9671,
+        0.9434
+      ],
+      "page": 29,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Coca-Cola®",
+      "brand": "COCA-COLA",
+      "price": 1.29,
+      "original_price": null,
+      "discount": null,
+      "detail": "Koffeinhaltig; versch. Sorten; je 2-l-Flasche\nl-Preis 0.65; zzgl. Pfand 0.25\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.6714,
+        0.7148,
+        0.9815,
+        0.9539
+      ],
+      "page": 30,
+      "category": "drinks",
+      "product_en": "Coca-Cola®",
+      "product_zh_tw": "Coca-Cola®"
+    },
+    {
+      "product": "Fischfrikadellen oder Backfisch",
+      "brand": "NORDSEE",
+      "price": 3.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "Mit Tomatenketchup bzw. Remoulade; 210 g + 60 ml bzw. 255 g + 60 ml = je 276- bzw. 310-g-Packung\nkg-Preis 13.73 bzw. 12.23\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.6714,
+        0.129,
+        0.9815,
+        0.4427
+      ],
+      "page": 30,
+      "category": "instant_food",
+      "product_en": "Fish patties or fried fish",
+      "product_zh_tw": "魚肉排或炸魚"
+    },
+    {
+      "product": "Käsescheiben",
+      "brand": "BERGADER",
+      "price": 2.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 250-g-Packung\nkg-Preis 11.96\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.348,
+        0.129,
+        0.6586,
+        0.3553
+      ],
+      "page": 30,
+      "category": "dairy",
+      "product_en": "Cheese slices",
+      "product_zh_tw": "起司片"
+    },
+    {
+      "product": "Fruchtzwerge",
+      "brand": "DANONE",
+      "price": 2.89,
+      "original_price": null,
+      "discount": null,
+      "detail": "12 x 50 g = 600-g-Packung\nkg-Preis 4.82\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.348,
+        0.3553,
+        0.6586,
+        0.5652
+      ],
+      "page": 30,
+      "category": "dairy",
+      "product_en": "Fruchtzwerge",
+      "product_zh_tw": "Fruchtzwerge"
+    },
+    {
+      "product": "Slipeinlagen",
+      "brand": "CAREFREE",
+      "price": 3.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 100 Stück;\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.0309,
+        0.7148,
+        0.3398,
+        0.9341
+      ],
+      "page": 30,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "H-Milch",
+      "brand": "WEIHENSTEPHAN",
+      "price": 5.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "1,5 % bzw. 3,5 % Fett; je 6 x 1 l = 6-l-Packung\nl-Preis 1.00\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.0309,
+        0.3553,
+        0.3398,
+        0.7148
+      ],
+      "page": 30,
+      "category": "dairy",
+      "product_en": "Long-life milk",
+      "product_zh_tw": "保久乳"
+    },
+    {
+      "product": "Choco",
+      "brand": "LEIBNIZ",
+      "price": 1.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 165-g-Packung\nkg-Preis 10.85\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.0309,
+        0.1278,
+        0.3439,
+        0.3553
+      ],
+      "page": 30,
+      "category": "sweets_snacks",
+      "product_en": "Choco",
+      "product_zh_tw": "Choco"
+    },
+    {
+      "product": "Räucherlachs",
+      "brand": "ALMARE",
+      "price": 4.29,
+      "original_price": null,
+      "discount": null,
+      "detail": "220-g-Packung\nkg-Preis 19.50\nVerfügbar ab 11.12.2026",
+      "image_bbox": [
+        0.6714,
+        0.5039,
+        0.9815,
+        0.7148
+      ],
+      "page": 30,
+      "category": "seafood",
+      "product_en": "Smoked salmon",
+      "product_zh_tw": "煙燻鮭魚"
+    },
+    {
+      "product": "Spielzeug-Auto-Set",
+      "brand": "HOT WHEELS",
+      "price": 14.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "City Speed Track Transporter, UVP 29.99; Farbwechsel-Tunnel-Autowaschanlage, UVP 32.99; fernsteuerbarer Monster Truck, UVP 27.99; ab 3 bzw. 4 Jahren;\nVerfügbar ab 12.12.2026",
+      "image_bbox": [
+        0,
+        0.0315,
+        0.4847,
+        0.6123
+      ],
+      "page": 31,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Flexibles Rennstrecken-Set",
+      "brand": "TOYLINO",
+      "price": 4.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Rennstrecken-Länge: 5 m; mit 3 Verbindungsclips und Saugnäpfen zur Befestigung; ab 3 Jahren;\nVerfügbar ab 12.12.2026",
+      "image_bbox": [
+        0.4847,
+        0.1492,
+        0.9659,
+        0.4139
+      ],
+      "page": 31,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Runde braune Lebkuchen",
+      "brand": "WINTERTRAUM",
+      "price": 1.89,
+      "original_price": null,
+      "discount": null,
+      "detail": "200-g-Packung\nkg-Preis 9.45",
+      "image_bbox": [
+        0.5043,
+        0,
+        0.9692,
+        0.4058
+      ],
+      "page": 32,
+      "category": "sweets_snacks",
+      "product_en": "Round brown gingerbread",
+      "product_zh_tw": "圓形棕色薑餅"
+    },
+    {
+      "product": "Baumkuchenspitzen",
+      "brand": "WINTERTRAUM",
+      "price": 2.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 150-g-Packung\nkg-Preis 18.60",
+      "image_bbox": [
+        0.5043,
+        0.4058,
+        0.9692,
+        0.6752
+      ],
+      "page": 32,
+      "category": "sweets_snacks",
+      "product_en": "Baumkuchen tips",
+      "product_zh_tw": "Baumkuchen 尖端"
+    },
+    {
+      "product": "Schoko-Lebkuchen",
+      "brand": "WINTERTRAUM",
+      "price": 3.69,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 500-g-Packung\nkg-Preis 7.38",
+      "image_bbox": [
+        0.5043,
+        0.6752,
+        0.9692,
+        0.9423
+      ],
+      "page": 32,
+      "category": "sweets_snacks",
+      "product_en": "Chocolate gingerbread",
+      "product_zh_tw": "巧克力薑餅"
+    },
+    {
+      "product": "Mini-Elisen-Lebkuchen",
+      "brand": "WINTERTRAUM",
+      "price": 3.69,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 200-g-Packung\nkg-Preis 18.45",
+      "image_bbox": [
+        0.0213,
+        0.6985,
+        0.4802,
+        0.9481
+      ],
+      "page": 32,
+      "category": "sweets_snacks",
+      "product_en": "Mini Elisen gingerbread",
+      "product_zh_tw": "迷你 Elisen 薑餅"
+    },
+    {
+      "product": "Feine Nürnberger Oblaten-Lebkuchen",
+      "brand": "WINTERTRAUM",
+      "price": 1.95,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 200-g-Packung\nkg-Preis 9.75",
+      "image_bbox": [
+        0.0213,
+        0.2601,
+        0.4802,
+        0.4743
+      ],
+      "page": 32,
+      "category": "sweets_snacks",
+      "product_en": "Fine Nürnberger wafer gingerbread",
+      "product_zh_tw": "精選 Nürnberger 薄餅薑餅"
+    },
+    {
+      "product": "Mini-Spekulatius",
+      "brand": "WINTERTRAUM",
+      "price": 1.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 250-g-Packung\nkg-Preis 7.16",
+      "image_bbox": [
+        0.5224,
+        0.1236,
+        0.9877,
+        0.3569
+      ],
+      "page": 33,
+      "category": "sweets_snacks",
+      "product_en": "Mini Spekulatius",
+      "product_zh_tw": "迷你 Spekulatius"
+    },
+    {
+      "product": "Stollenkonfekt",
+      "brand": "WINTERTRAUM",
+      "price": 2.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 300- bzw. 350-g-Packung\nkg-Preis 9.97 bzw. 8.54",
+      "image_bbox": [
+        0.5224,
+        0.3569,
+        0.9877,
+        0.5481
+      ],
+      "page": 33,
+      "category": "sweets_snacks",
+      "product_en": "Stollen confectionery",
+      "product_zh_tw": "Stollen 糖果"
+    },
+    {
+      "product": "Butter-Mandel-Stollen",
+      "brand": "WINTERTRAUM",
+      "price": 4.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "750-g-Packung\nkg-Preis 6.65",
+      "image_bbox": [
+        0.5224,
+        0.5481,
+        0.9877,
+        0.7475
+      ],
+      "page": 33,
+      "category": "sweets_snacks",
+      "product_en": "Butter almond stollen",
+      "product_zh_tw": "奶油杏仁 Stollen"
+    },
+    {
+      "product": "Gewürz-Spekulatius",
+      "brand": "WINTERTRAUM",
+      "price": 1.69,
+      "original_price": null,
+      "discount": null,
+      "detail": "600-g-Packung\nkg-Preis 2.82",
+      "image_bbox": [
+        0.5224,
+        0.7475,
+        0.9877,
+        0.9504
+      ],
+      "page": 33,
+      "category": "sweets_snacks",
+      "product_en": "Spiced Spekulatius",
+      "product_zh_tw": "香料 Spekulatius"
+    },
+    {
+      "product": "Kokosmakronen",
+      "brand": "WINTERTRAUM",
+      "price": 1.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "200-g-Packung\nkg-Preis 7.45",
+      "image_bbox": [
+        0.0309,
+        0.2601,
+        0.4998,
+        0.6612
+      ],
+      "page": 33,
+      "category": "sweets_snacks",
+      "product_en": "Coconut macaroons",
+      "product_zh_tw": "椰子馬卡龍"
+    },
+    {
+      "product": "Weihnachtsgebäck",
+      "brand": "WINTERTRAUM",
+      "price": 2.29,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 150-, 175- bzw. 200-g-Packung\nkg-Preis 15.27, 13.09 bzw. 11.45",
+      "image_bbox": [
+        0.0309,
+        0.6612,
+        0.4998,
+        0.9504
+      ],
+      "page": 33,
+      "category": "sweets_snacks",
+      "product_en": "Christmas pastries",
+      "product_zh_tw": "聖誕糕點"
+    },
+    {
+      "product": "Mandelspekulatius",
+      "brand": "WINTERTRAUM",
+      "price": 1.69,
+      "original_price": null,
+      "discount": null,
+      "detail": "300-g-Packung\nkg-Preis 5.63",
+      "image_bbox": [
+        0.0309,
+        0.0618,
+        0.4833,
+        0.2601
+      ],
+      "page": 33,
+      "category": "sweets_snacks",
+      "product_en": "Almond Spekulatius",
+      "product_zh_tw": "杏仁 Spekulatius"
+    },
+    {
+      "product": "Erdnussberge",
+      "brand": "WINTERTRAUM",
+      "price": 1.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 250-g-Packung\nkg-Preis 7.96",
+      "image_bbox": [
+        0.5023,
+        0.1539,
+        0.9506,
+        0.3709
+      ],
+      "page": 34,
+      "category": "sweets_snacks",
+      "product_en": "Peanut mountains",
+      "product_zh_tw": "花生山"
+    },
+    {
+      "product": "Waffelnüsse",
+      "brand": "WINTERTRAUM",
+      "price": 1.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 250-g-Packung\nkg-Preis 7.96",
+      "image_bbox": [
+        0.5023,
+        0.3709,
+        0.9506,
+        0.6041
+      ],
+      "page": 34,
+      "category": "sweets_snacks",
+      "product_en": "Wafer nuts",
+      "product_zh_tw": "華夫堅果"
+    },
+    {
+      "product": "Edel-Marzipan oder -Nougathappen",
+      "brand": "WINTERTRAUM",
+      "price": 1.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Je 10 Stück; je 125-g-Packung\nkg-Preis 15.92",
+      "image_bbox": [
+        0.5023,
+        0.6482,
+        0.965,
+        0.9502
+      ],
+      "page": 34,
+      "category": "sweets_snacks",
+      "product_en": "Fine marzipan or nougat bites",
+      "product_zh_tw": "精緻杏仁膏或牛軋糖"
+    },
+    {
+      "product": "Choco Lolly",
+      "brand": "WINTERTRAUM",
+      "price": 1.69,
+      "original_price": null,
+      "discount": null,
+      "detail": "10 x 15 g = 150-g-Packung\nkg-Preis 11.27",
+      "image_bbox": [
+        0.0292,
+        0.4571,
+        0.4899,
+        0.6904
+      ],
+      "page": 34,
+      "category": "sweets_snacks",
+      "product_en": "Choco Lolly",
+      "product_zh_tw": "Choco Lolly"
+    },
+    {
+      "product": "Mini-Schokofiguren",
+      "brand": "WINTERTRAUM",
+      "price": 1.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 125-g-Packung\nkg-Preis 15.92",
+      "image_bbox": [
+        0.0292,
+        0.6904,
+        0.4899,
+        0.9502
+      ],
+      "page": 34,
+      "category": "sweets_snacks",
+      "product_en": "Mini chocolate figures",
+      "product_zh_tw": "迷你巧克力造型"
+    },
+    {
+      "product": "Edelmarzipan-Brot",
+      "brand": "WINTERTRAUM",
+      "price": 1.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "125-g-Packung\nkg-Preis 11.92",
+      "image_bbox": [
+        0.0292,
+        0.3125,
+        0.4899,
+        0.4571
+      ],
+      "page": 34,
+      "category": "sweets_snacks",
+      "product_en": "Fine Marzipan Bread",
+      "product_zh_tw": "精緻杏仁膏麵包"
+    },
+    {
+      "product": "Schoko-Nikolaus",
+      "brand": "WINTERTRAUM",
+      "price": 0.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "110-g-Figur\nkg-Preis 9.00",
+      "image_bbox": [
+        0.019,
+        0.035,
+        0.4899,
+        0.3125
+      ],
+      "page": 34,
+      "category": "sweets_snacks",
+      "product_en": "Chocolate Saint Nicholas",
+      "product_zh_tw": "巧克力聖尼古拉"
+    },
+    {
+      "product": "Milch Mäuse Weihnachtsmaus",
+      "brand": "CHOCEUR",
+      "price": 1.69,
+      "original_price": null,
+      "discount": null,
+      "detail": "95-g-Figur\nkg-Preis 17.79",
+      "image_bbox": [
+        0.5142,
+        0.0606,
+        0.9831,
+        0.2204
+      ],
+      "page": 35,
+      "category": "sweets_snacks",
+      "product_en": "Milch Mäuse Christmas Mouse",
+      "product_zh_tw": "Milch Mäuse 聖誕鼠"
+    },
+    {
+      "product": "Milch Mäuse Schneebälle",
+      "brand": "CHOCEUR",
+      "price": 1.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 130-g-Packung\nkg-Preis 15.31",
+      "image_bbox": [
+        0.5142,
+        0.2204,
+        0.9831,
+        0.4012
+      ],
+      "page": 35,
+      "category": "sweets_snacks",
+      "product_en": "Milch Mäuse Snowballs",
+      "product_zh_tw": "Milch Mäuse 雪球"
+    },
+    {
+      "product": "Schokokugeln",
+      "brand": "MOSER ROTH",
+      "price": 2.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 150-g-Packung\nkg-Preis 16.60",
+      "image_bbox": [
+        0.5142,
+        0.4012,
+        0.9831,
+        0.6682
+      ],
+      "page": 35,
+      "category": "sweets_snacks",
+      "product_en": "Chocolate balls",
+      "product_zh_tw": "巧克力球"
+    },
+    {
+      "product": "Baumstamm",
+      "brand": "WINTERTRAUM",
+      "price": 1.29,
+      "original_price": null,
+      "discount": null,
+      "detail": "100-g-Packung\nkg-Preis 12.90",
+      "image_bbox": [
+        0.5142,
+        0.6682,
+        0.9831,
+        0.9364
+      ],
+      "page": 35,
+      "category": "sweets_snacks",
+      "product_en": "Tree trunk",
+      "product_zh_tw": "樹幹"
+    },
+    {
+      "product": "Marzipan-Kartoffeln",
+      "brand": "WINTERTRAUM",
+      "price": 1.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "125-g-Packung\nkg-Preis 11.92",
+      "image_bbox": [
+        0.0309,
+        0.0152,
+        0.4957,
+        0.3545
+      ],
+      "page": 35,
+      "category": "sweets_snacks",
+      "product_en": "Marzipan potatoes",
+      "product_zh_tw": "杏仁膏馬鈴薯"
+    },
+    {
+      "product": "Dominosteine",
+      "brand": "WINTERTRAUM",
+      "price": 2.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; je 250-g-Packung\nkg-Preis 11.96",
+      "image_bbox": [
+        0.0309,
+        0.3545,
+        0.4957,
+        0.6006
+      ],
+      "page": 35,
+      "category": "sweets_snacks",
+      "product_en": "Dominosteine",
+      "product_zh_tw": "Dominosteine"
+    },
+    {
+      "product": "Schokoladenkränze",
+      "brand": "WINTERTRAUM",
+      "price": 1.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "200-g-Packung\nkg-Preis 8.95",
+      "image_bbox": [
+        0.0309,
+        0.6006,
+        0.4957,
+        0.7324
+      ],
+      "page": 35,
+      "category": "sweets_snacks",
+      "product_en": "Chocolate Wreaths",
+      "product_zh_tw": "巧克力花圈"
+    },
+    {
+      "product": "Edelmarzipan-Brote",
+      "brand": "WINTERTRAUM",
+      "price": 2.69,
+      "original_price": null,
+      "discount": null,
+      "detail": "200-g-Packung\nkg-Preis 13.45",
+      "image_bbox": [
+        0.0309,
+        0.7324,
+        0.4957,
+        0.9364
+      ],
+      "page": 35,
+      "category": "sweets_snacks",
+      "product_en": "Edelmarzipan loaves",
+      "product_zh_tw": "Edelmarzipan 小條"
+    }
+  ]
+}
