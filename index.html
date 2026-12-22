@@ -1,366 +1,599 @@
 <!doctype html>
 <html lang="de">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Wochenangebote von Lidl, ALDI SÜD und EDEKA Braun durchsuchen und merken.">
-<title>Wochenangebote</title>
-<link rel="stylesheet" href="site.css">
-</head>
-<body>
-<header><div class="wrap">
-  <div><h1 id="page-title">Wochenangebote</h1><p>Lidl, ALDI SÜD und EDEKA Braun</p></div>
-  <div class="selectors">
-    <button type="button" class="header-button" id="saved" aria-haspopup="dialog">♡ Merkliste</button>
-    <label><span id="week-label">Prospektwoche</span><select id="week"></select></label>
-    <label><span id="language-label">Sprache</span><select id="language">
-      <option value="en" lang="en">English</option><option value="de" lang="de" selected>Deutsch</option><option value="zh-TW" lang="zh-TW">台灣繁體中文</option>
-    </select></label>
-  </div>
-</div></header>
-<main class="wrap">
-  <section class="favorite-deals" id="favorite-deals" aria-labelledby="favorite-deals-title" hidden>
-    <h2 id="favorite-deals-title"></h2>
-    <div class="grid" id="favorite-deals-grid"></div>
-  </section>
-  <div class="controls">
-    <label><span class="sr" id="search-label">Produkt oder Marke suchen</span><input class="search" id="search" type="search" placeholder="Produkt oder Marke suchen"></label>
-    <div class="filters" id="filters" role="group" aria-label="Angebote filtern">
-      <button type="button" class="pill" data-retailer="" aria-pressed="true">Alle Märkte</button>
-      <button type="button" class="pill" data-retailer="lidl" aria-pressed="false">Lidl</button>
-      <button type="button" class="pill" data-retailer="aldi" aria-pressed="false">ALDI SÜD</button>
-      <button type="button" class="pill" data-retailer="edeka" aria-pressed="false">EDEKA Braun</button>
-    </div>
-    <div class="filters" id="category-filters" role="group" aria-label="Nach Kategorie filtern"></div>
-  </div>
-  <p id="count" role="status"></p>
-  <p id="storage-status" role="status" hidden></p>
-  <section class="grid" id="grid" aria-label="Angebote"></section>
-  <button type="button" class="more" id="more" hidden>Weitere Angebote anzeigen</button>
-</main>
-<dialog id="details" aria-labelledby="detail-title">
-  <div class="dialog-top"><form method="dialog"><button type="submit" class="close" autofocus>Schließen</button></form><button type="button" class="pill" id="share-offer"></button><div id="detail-favorite"></div></div>
-  <div id="detail-body"></div>
-</dialog>
-<dialog id="favorites-dialog" aria-labelledby="favorites-title">
-  <div class="dialog-top"><h2 id="favorites-title"></h2><form method="dialog"><button type="submit" class="close" id="favorites-close" autofocus>Schließen</button></form></div>
-  <ul class="saved-list" id="saved-list"></ul>
-</dialog>
-<script src="catalog.js"></script>
-<script src="favorites-match.js"></script>
-<script src="site.js"></script>
-<script src="offer-order.js"></script>
-<script>
-// The list page. Shared texts, language, favourites and card drawing are in site.js.
-const weeks = new Map(offers.map(offer => [offer.week, offer.weekEnd]));
-const batchSize = 24;
-const weekSelect = byId('week');
-const languageSelect = byId('language');
-const search = byId('search');
-const saved = byId('saved');
-const grid = byId('grid');
-const more = byId('more');
-const dialog = byId('details');
-const favoritesDialog = byId('favorites-dialog');
-const retailerButtons = [...document.querySelectorAll('[data-retailer]')];
-const categoryFilters = byId('category-filters');
-// our categories, in the order the buttons show them (names come with each offer)
-const categoryOrder = ['meat', 'seafood', 'vegetables', 'fruits', 'eggs', 'bread', 'dairy',
-  'sweets_snacks', 'pantry', 'instant_food', 'drinks', 'other'];
-const searchIndex = new Map(offers.map(offer => [
-  offer.id, normalize([offer.name, ...Object.values(offer.names ?? {}), offer.brand]
-    .filter(Boolean).join(' '))
-]));
-let retailer = '';
-let category = '';
-let matches = [];
-let shown = 0;
-let detailOffer = null;
-let detailTrigger = null;
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Wochenangebote von Lidl, ALDI SÜD und EDEKA Braun durchsuchen und merken."
+    />
+    <title>Wochenangebote</title>
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <div>
+          <h1 id="page-title">Wochenangebote</h1>
+          <p>Lidl, ALDI SÜD und EDEKA Braun</p>
+        </div>
+        <div class="selectors">
+          <button
+            type="button"
+            class="header-button"
+            id="saved"
+            aria-haspopup="dialog"
+          >
+            ♡ Merkliste
+          </button>
+          <label
+            ><span id="week-label">Prospektwoche</span
+            ><select id="week"></select
+          ></label>
+          <label
+            ><span id="language-label">Sprache</span
+            ><select id="language">
+              <option value="en" lang="en">English</option>
+              <option value="de" lang="de" selected>Deutsch</option>
+              <option value="zh-TW" lang="zh-TW">台灣繁體中文</option>
+            </select></label
+          >
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section
+        class="favorite-deals"
+        id="favorite-deals"
+        aria-labelledby="favorite-deals-title"
+        hidden
+      >
+        <h2 id="favorite-deals-title"></h2>
+        <div class="grid" id="favorite-deals-grid"></div>
+      </section>
+      <div class="controls">
+        <label
+          ><span class="sr" id="search-label">Produkt oder Marke suchen</span
+          ><input
+            class="search"
+            id="search"
+            type="search"
+            placeholder="Produkt oder Marke suchen"
+        /></label>
+        <div
+          class="filters"
+          id="filters"
+          role="group"
+          aria-label="Angebote filtern"
+        >
+          <button
+            type="button"
+            class="pill"
+            data-retailer="lidl"
+            aria-pressed="false"
+          >
+            Lidl
+          </button>
+          <button
+            type="button"
+            class="pill"
+            data-retailer="aldi"
+            aria-pressed="false"
+          >
+            ALDI SÜD
+          </button>
+          <button
+            type="button"
+            class="pill"
+            data-retailer="edeka"
+            aria-pressed="false"
+          >
+            EDEKA Braun
+          </button>
+        </div>
+        <div
+          class="filters"
+          id="category-filters"
+          role="group"
+          aria-label="Nach Kategorie filtern"
+        ></div>
+        <div>
+          <button type="button" class="pill reset" id="reset">
+            Zurücksetzen
+          </button>
+        </div>
+      </div>
+      <p id="count" role="status"></p>
+      <p id="storage-status" role="status" hidden></p>
+      <section class="grid" id="grid" aria-label="Angebote"></section>
+      <button type="button" class="more" id="more" hidden>
+        Weitere Angebote anzeigen
+      </button>
+    </main>
+    <dialog id="details" aria-labelledby="detail-title">
+      <div class="dialog-top">
+        <form method="dialog">
+          <button type="submit" class="close" autofocus>Schließen</button>
+        </form>
+        <button type="button" class="pill" id="share-offer"></button>
+        <div id="detail-favorite"></div>
+      </div>
+      <div id="detail-body"></div>
+    </dialog>
+    <dialog id="favorites-dialog" aria-labelledby="favorites-title">
+      <div class="dialog-top">
+        <h2 id="favorites-title"></h2>
+        <form method="dialog">
+          <button type="submit" class="close" id="favorites-close" autofocus>
+            Schließen
+          </button>
+        </form>
+      </div>
+      <ul class="saved-list" id="saved-list"></ul>
+    </dialog>
+    <script src="catalog.js"></script>
+    <script src="favorites-match.js"></script>
+    <script src="site.js"></script>
+    <script src="offer-order.js"></script>
+    <script>
+      // The list page. Shared texts, language, favourites and card drawing are in site.js.
+      const weeks = new Map(offers.map((offer) => [offer.week, offer.weekEnd]));
+      const batchSize = 24;
+      const weekSelect = byId("week");
+      const languageSelect = byId("language");
+      const search = byId("search");
+      const saved = byId("saved");
+      const grid = byId("grid");
+      const more = byId("more");
+      const dialog = byId("details");
+      const favoritesDialog = byId("favorites-dialog");
+      const retailerButtons = [...document.querySelectorAll("[data-retailer]")];
+      const categoryFilters = byId("category-filters");
+      // our categories, in the order the buttons show them (names come with each offer)
+      const categoryOrder = [
+        "meat",
+        "seafood",
+        "vegetables",
+        "fruits",
+        "eggs",
+        "bread",
+        "dairy",
+        "sweets_snacks",
+        "pantry",
+        "instant_food",
+        "drinks",
+        "other",
+      ];
+      const searchIndex = new Map(
+        offers.map((offer) => [
+          offer.id,
+          normalize(
+            [offer.name, ...Object.values(offer.names ?? {}), offer.brand]
+              .filter(Boolean)
+              .join(" "),
+          ),
+        ]),
+      );
+      const markets = new Set(); // the selected stores; none means all of them
+      const categories = new Set(); // the selected ones; none means all of them
+      // Selected categories add up (fruit + vegetables). "bio" is picked like one of them and adds
+      // the organic offers of every category.
+      const isBio = (offer) => globalThis.offerOrder?.isBio(offer) ?? false;
+      const inCategory = (offer) =>
+        !categories.size ||
+        categories.has(offer.category) ||
+        (categories.has("bio") && isBio(offer));
+      let matches = [];
+      let shown = 0;
+      let detailOffer = null;
+      let detailTrigger = null;
 
-function updateFavoritesCount() {
-  saved.textContent = '♡ ' + t.saved + ' (' + Object.keys(favoriteProducts).length + ')';
-}
+      function updateFavoritesCount() {
+        saved.textContent =
+          "♡ " + t.saved + " (" + Object.keys(favoriteProducts).length + ")";
+      }
 
-// The saved products, whatever week they were saved in, each with its cheapest deal in the selected week.
-function renderSavedList() {
-  const rows = Object.entries(favoriteProducts).map(([id, product]) => {
-    const row = element('li');
-    const text = element('div');
-    const name = element('strong', '', displayName(product));
-    name.lang = displayName(product) === product.name ? 'de' : language;
-    const about = [product.brand, product.category && categoryName(product.category)].filter(Boolean).join(' · ');
-    const [deal] = globalThis.favoriteMatching?.favoriteDeals(offers, weekSelect.value, [product]) ?? [];
-    text.append(name, element('span', 'brand', about), element('span', deal ? 'on-offer' : 'brand', deal
-      ? t.savedOnOffer(deal.price == null ? t.noPrice : euro.format(deal.price), deal.store ?? retailers[deal.retailer])
-      : t.notOnOffer));
-    const remove = element('button', 'pill', t.remove);
-    remove.type = 'button';
-    remove.setAttribute('aria-label', t.unfavorite(displayName(product)));
-    remove.addEventListener('click', () => removeFavorites([id]));
-    row.append(text, remove);
-    return row;
-  });
-  byId('favorites-title').textContent = t.saved + ' (' + rows.length + ')';
-  byId('saved-list').replaceChildren(...(rows.length ? rows : [element('li', '', t.noSaved)]));
-}
+      // The saved products, whatever week they were saved in, each with its cheapest deal in the selected week.
+      function renderSavedList() {
+        const rows = Object.entries(favoriteProducts).map(([id, product]) => {
+          const row = element("li");
+          const text = element("div");
+          const name = element("strong", "", displayName(product));
+          name.lang = displayName(product) === product.name ? "de" : language;
+          const about = [
+            product.brand,
+            product.category && categoryName(product.category),
+          ]
+            .filter(Boolean)
+            .join(" · ");
+          const [deal] =
+            globalThis.favoriteMatching?.favoriteDeals(
+              offers,
+              weekSelect.value,
+              [product],
+            ) ?? [];
+          text.append(
+            name,
+            element("span", "brand", about),
+            element(
+              "span",
+              deal ? "on-offer" : "brand",
+              deal
+                ? t.savedOnOffer(
+                    deal.price == null ? t.noPrice : euro.format(deal.price),
+                    deal.store ?? retailers[deal.retailer],
+                  )
+                : t.notOnOffer,
+            ),
+          );
+          const remove = element("button", "pill", t.remove);
+          remove.type = "button";
+          remove.setAttribute("aria-label", t.unfavorite(displayName(product)));
+          remove.addEventListener("click", () => removeFavorites([id]));
+          row.append(text, remove);
+          return row;
+        });
+        byId("favorites-title").textContent =
+          t.saved + " (" + rows.length + ")";
+        byId("saved-list").replaceChildren(
+          ...(rows.length ? rows : [element("li", "", t.noSaved)]),
+        );
+      }
 
-// called by site.js when favourites change (here or in another tab)
-function favoritesChanged({ stored, activeButton } = {}) {
-  if (stored === true) byId('storage-status').hidden = true;
-  if (stored === false) {
-    byId('storage-status').textContent = t.storage;
-    byId('storage-status').hidden = false;
-  }
-  syncHearts();
-  renderFavoriteDeals();
-  updateFavoritesCount();
-  if (favoritesDialog.open) {
-    renderSavedList();
-    if (activeButton && !activeButton.isConnected) byId('favorites-close').focus();
-  } else if (activeButton && !activeButton.isConnected && !dialog.open) saved.focus({ preventScroll: true });
-}
+      // called by site.js when favourites change (here or in another tab)
+      function favoritesChanged({ stored, activeButton } = {}) {
+        if (stored === true) byId("storage-status").hidden = true;
+        if (stored === false) {
+          byId("storage-status").textContent = t.storage;
+          byId("storage-status").hidden = false;
+        }
+        syncHearts();
+        renderFavoriteDeals();
+        updateFavoritesCount();
+        if (favoritesDialog.open) {
+          renderSavedList();
+          if (activeButton && !activeButton.isConnected)
+            byId("favorites-close").focus();
+        } else if (activeButton && !activeButton.isConnected && !dialog.open)
+          saved.focus({ preventScroll: true });
+      }
 
-function openDetail(offer, trigger) {
-  detailOffer = offer;
-  detailTrigger = trigger;
-  byId('detail-body').replaceChildren(media(offer, true), detailCopy(offer));
-  byId('detail-favorite').replaceChildren(heart(offer));
-  byId('share-offer').textContent = t.share;
-  if (!dialog.open) dialog.showModal();
-  dialog.scrollTop = 0;
-}
+      function openDetail(offer, trigger) {
+        detailOffer = offer;
+        detailTrigger = trigger;
+        byId("detail-body").replaceChildren(
+          media(offer, true),
+          detailCopy(offer),
+        );
+        byId("detail-favorite").replaceChildren(heart(offer));
+        byId("share-offer").textContent = t.share;
+        if (!dialog.open) dialog.showModal();
+        dialog.scrollTop = 0;
+      }
 
-function card(offer) {
-  const article = element('article', 'card');
-  const open = element('a', 'open');
-  open.href = '#offer=' + offer.id;
-  open.dataset.offer = offer.id;
-  open.setAttribute('aria-haspopup', 'dialog');
-  open.setAttribute('aria-label', t.details(displayName(offer), offer.store ?? retailers[offer.retailer]));
-  article.append(media(offer, false), summary(offer), open, heart(offer));
-  return article;
-}
+      function card(offer) {
+        const article = element("article", "card");
+        const open = element("a", "open");
+        open.href = "#offer=" + offer.id;
+        open.dataset.offer = offer.id;
+        open.setAttribute("aria-haspopup", "dialog");
+        open.setAttribute(
+          "aria-label",
+          t.details(
+            displayName(offer),
+            offer.store ?? retailers[offer.retailer],
+          ),
+        );
+        article.append(media(offer, false), summary(offer), open, heart(offer));
+        return article;
+      }
 
-// Offers of the selected week that match a favourite. Search and the filter buttons don't apply.
-let favoriteDealsShown = '';
+      // Offers of the selected week that match a favourite. Search and the filter buttons don't apply.
+      let favoriteDealsShown = "";
 
-function renderFavoriteDeals() {
-  if (!globalThis.favoriteMatching) return; // the rest of the page still works without it
-  const key = [weekSelect.value, language, ...favorites].join('|');
-  if (key === favoriteDealsShown) return; // don't redraw (and reload pictures) while typing
-  favoriteDealsShown = key;
-  const section = byId('favorite-deals');
-  const list = byId('favorite-deals-grid');
-  const focused = list.contains(document.activeElement) ? document.activeElement.dataset.favorite : null;
-  const deals = favoriteMatching.favoriteDeals(offers, weekSelect.value,
-    [...favorites].map(id => favoriteProducts[id]).filter(Boolean));
-  byId('favorite-deals-title').textContent = t.favoriteDeals + ' (' + deals.length + ')';
-  list.replaceChildren(...deals.map(card));
-  section.hidden = deals.length === 0;
-  if (focused) list.querySelector(`[data-favorite="${focused}"]`)?.focus();
-}
+      function renderFavoriteDeals() {
+        if (!globalThis.favoriteMatching) return; // the rest of the page still works without it
+        const key = [weekSelect.value, language, ...favorites].join("|");
+        if (key === favoriteDealsShown) return; // don't redraw (and reload pictures) while typing
+        favoriteDealsShown = key;
+        const section = byId("favorite-deals");
+        const list = byId("favorite-deals-grid");
+        const focused = list.contains(document.activeElement)
+          ? document.activeElement.dataset.favorite
+          : null;
+        const deals = favoriteMatching.favoriteDeals(
+          offers,
+          weekSelect.value,
+          [...favorites].map((id) => favoriteProducts[id]).filter(Boolean),
+        );
+        byId("favorite-deals-title").textContent =
+          t.favoriteDeals + " (" + deals.length + ")";
+        list.replaceChildren(...deals.map(card));
+        section.hidden = deals.length === 0;
+        if (focused)
+          list.querySelector(`[data-favorite="${focused}"]`)?.focus();
+      }
 
-function appendBatch(moveFocus = false) {
-  const batch = matches.slice(shown, shown + batchSize).map(card);
-  grid.append(...batch);
-  shown += batch.length;
-  more.hidden = shown >= matches.length;
-  if (moveFocus) batch[0]?.querySelector('.open').focus();
-}
+      function appendBatch(moveFocus = false) {
+        const batch = matches.slice(shown, shown + batchSize).map(card);
+        grid.append(...batch);
+        shown += batch.length;
+        more.hidden = shown >= matches.length;
+        if (moveFocus) batch[0]?.querySelector(".open").focus();
+      }
 
-function render() {
-  const terms = normalize(search.value).trim().split(/\s+/).filter(Boolean);
-  matches = offers.filter(offer =>
-    offer.week === weekSelect.value &&
-    (!retailer || offer.retailer === retailer) &&
-    (!category || offer.category === category) &&
-    terms.every(term => searchIndex.get(offer.id).includes(term))
-  );
-  // Sorted when the list is drawn, not on every heart tap, so cards don't move away under the finger.
-  matches = globalThis.offerOrder?.defaultOrder(matches, offer => savedIdsFor(offer.id).length > 0) ?? matches;
-  byId('count').textContent = t.count(matches.length);
-  retailerButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.retailer === retailer)));
-  renderCategoryButtons();
-  updateFavoritesCount();
-  renderFavoriteDeals();
-  grid.replaceChildren();
-  shown = 0;
-  appendBatch();
-  if (!matches.length) grid.append(element('p', 'empty', t.empty));
-}
+      function render() {
+        const terms = normalize(search.value)
+          .trim()
+          .split(/\s+/)
+          .filter(Boolean);
+        matches = offers.filter(
+          (offer) =>
+            offer.week === weekSelect.value &&
+            (!markets.size || markets.has(offer.retailer)) &&
+            inCategory(offer) &&
+            terms.every((term) => searchIndex.get(offer.id).includes(term)),
+        );
+        // Sorted when the list is drawn, not on every heart tap, so cards don't move away under the finger.
+        matches =
+          globalThis.offerOrder?.defaultOrder(
+            matches,
+            (offer) => savedIdsFor(offer.id).length > 0,
+          ) ?? matches;
+        byId("count").textContent = t.count(matches.length);
+        retailerButtons.forEach((button) =>
+          button.setAttribute(
+            "aria-pressed",
+            String(markets.has(button.dataset.retailer)),
+          ),
+        );
+        renderCategoryButtons();
+        updateFavoritesCount();
+        renderFavoriteDeals();
+        grid.replaceChildren();
+        shown = 0;
+        appendBatch();
+        if (!matches.length) grid.append(element("p", "empty", t.empty));
+      }
 
-function renderCategoryButtons() {
-  const counts = new Map();
-  for (const offer of offers) {
-    if (offer.week !== weekSelect.value || !offer.category) continue;
-    if (!counts.has(offer.category)) counts.set(offer.category, 0);
-    if (!retailer || offer.retailer === retailer) counts.set(offer.category, counts.get(offer.category) + 1);
-  }
-  const keys = ['', ...categoryOrder.filter(key => counts.has(key)),
-    ...[...counts.keys()].filter(key => !categoryOrder.includes(key))];
-  const existing = new Map([...categoryFilters.children].map(button => [button.dataset.category, button]));
-  const buttons = keys.map(key => {
-    let button = existing.get(key);
-    if (!button) {
-      button = element('button', 'pill');
-      button.type = 'button';
-      button.dataset.category = key;
-      button.addEventListener('click', () => {
-        category = key;
+      function renderCategoryButtons() {
+        const counts = new Map();
+        let bio = null; // no button in a week without organic offers
+        for (const offer of offers) {
+          if (offer.week === weekSelect.value && isBio(offer)) {
+            bio =
+              (bio ?? 0) +
+              (!markets.size || markets.has(offer.retailer) ? 1 : 0);
+          }
+          if (offer.week !== weekSelect.value || !offer.category) continue;
+          if (!counts.has(offer.category)) counts.set(offer.category, 0);
+          if (!markets.size || markets.has(offer.retailer))
+            counts.set(offer.category, counts.get(offer.category) + 1);
+        }
+        const keys = [
+          ...(bio === null ? [] : ["bio"]),
+          ...categoryOrder.filter((key) => counts.has(key)),
+          ...[...counts.keys()].filter((key) => !categoryOrder.includes(key)),
+        ];
+        const existing = new Map(
+          [...categoryFilters.children].map((button) => [
+            button.dataset.category,
+            button,
+          ]),
+        );
+        const buttons = keys.map((key) => {
+          let button = existing.get(key);
+          if (!button) {
+            button = element("button", "pill");
+            button.type = "button";
+            button.dataset.category = key;
+            // switches that category on or off; with none selected, all show
+            button.addEventListener("click", () => {
+              if (!categories.delete(key)) categories.add(key);
+              update();
+            });
+          }
+          const total = key === "bio" ? bio : counts.get(key);
+          const label = key === "bio" ? t.bio : categoryName(key);
+          button.replaceChildren(label, element("span", "n", String(total)));
+          button.setAttribute(
+            "aria-pressed",
+            String(categories.has(key)),
+          );
+          return button;
+        });
+        if (
+          buttons.some((button, i) => categoryFilters.children[i] !== button) ||
+          categoryFilters.children.length !== buttons.length
+        ) {
+          categoryFilters.replaceChildren(...buttons);
+        }
+        categoryFilters.hidden = counts.size === 0;
+      }
+
+      function readUrl() {
+        const params = new URLSearchParams(location.search);
+        const requestedWeek = params.get("week");
+        weekSelect.value = weeks.has(requestedWeek)
+          ? requestedWeek
+          : ([...weeks.keys()].sort().at(-1) ?? "");
+        markets.clear();
+        for (const name of (params.get("market") ?? "").split(","))
+          if (Object.hasOwn(retailers, name)) markets.add(name);
+        categories.clear();
+        for (const name of (params.get("cat") ?? "").split(","))
+          if (categoryNames.has(name) || name === "bio") categories.add(name);
+        search.value = params.get("q") ?? "";
+      }
+
+      function update() {
+        const url = new URL(location.href);
+        for (const [key, value] of [
+          ["week", weekSelect.value],
+          ["market", [...markets].join(",")],
+          ["cat", [...categories].join(",")],
+          ["q", search.value.trim()],
+          ["saved", ""],
+          ["lang", languageCode()],
+        ]) {
+          // 'saved': an old filter
+          if (value) url.searchParams.set(key, value);
+          else url.searchParams.delete(key);
+        }
+        try {
+          history.replaceState(null, "", url);
+        } catch {
+          // Some browsers disallow changing the URL of a local file.
+        }
+        render();
+      }
+
+      function applyLanguage() {
+        applyTexts();
+        document.title = t.title;
+        languageSelect.value = language;
+        byId("page-title").textContent = t.title;
+        byId("week-label").textContent = t.week;
+        byId("language-label").textContent = t.language;
+        byId("search-label").textContent = t.search;
+        search.placeholder = t.search;
+        byId("filters").setAttribute("aria-label", t.filters);
+        categoryFilters.setAttribute("aria-label", t.categoryFilters);
+        byId("reset").textContent = t.reset;
+        grid.setAttribute("aria-label", t.offers);
+        more.textContent = t.more;
+        dialog.querySelector(".close").textContent = t.close;
+        byId("favorites-close").textContent = t.close;
+        byId("storage-status").textContent = t.storage;
+
+        const selectedWeek = weekSelect.value;
+        weekSelect.replaceChildren();
+        for (const [start, end] of [...weeks].sort(([first], [second]) =>
+          second.localeCompare(first),
+        )) {
+          const label =
+            date(start) +
+            " – " +
+            date(end) +
+            (start > berlinDate ? " · " + t.preview : "");
+          const option = element("option", "", label);
+          option.value = start;
+          weekSelect.append(option);
+        }
+        if (weeks.has(selectedWeek)) weekSelect.value = selectedWeek;
+      }
+
+      languageSelect.addEventListener("change", () => {
+        setLanguage(languageSelect.value);
+        applyLanguage();
+        render();
+        if (detailOffer) openDetail(detailOffer, detailTrigger);
+      });
+      weekSelect.addEventListener("change", update);
+      search.addEventListener("input", update);
+      retailerButtons.forEach((button) =>
+        button.addEventListener("click", () => {
+          // a store button switches that store on or off
+          const name = button.dataset.retailer;
+          if (!markets.delete(name)) markets.add(name);
+          update();
+        }),
+      );
+      // clears the stores, category and search; the week and the favorites stay
+      byId("reset").addEventListener("click", () => {
+        markets.clear();
+        categories.clear();
+        search.value = "";
         update();
       });
-    }
-    const total = key ? counts.get(key) : [...counts.values()].reduce((sum, n) => sum + n, 0);
-    button.replaceChildren(key ? categoryName(key) : t.allCategories, element('span', 'n', String(total)));
-    button.setAttribute('aria-pressed', String(key === category));
-    return button;
-  });
-  if (buttons.some((button, i) => categoryFilters.children[i] !== button) || categoryFilters.children.length !== buttons.length) {
-    categoryFilters.replaceChildren(...buttons);
-  }
-  categoryFilters.hidden = counts.size === 0;
-}
+      saved.addEventListener("click", () => {
+        renderSavedList();
+        favoritesDialog.showModal();
+      });
+      more.addEventListener("click", () => appendBatch(true));
+      function syncDetail() {
+        const id = location.hash.slice("#offer=".length);
+        const offer = location.hash.startsWith("#offer=") && offersById.get(id);
+        if (offer && offer.id !== detailOffer?.id) {
+          // the card that was clicked may be in the favourites section, not in the main list
+          const trigger =
+            document.activeElement?.dataset.offer === offer.id
+              ? document.activeElement
+              : grid.querySelector(`[data-offer="${offer.id}"]`);
+          openDetail(offer, trigger);
+        } else if (!offer && dialog.open) {
+          dialog.close();
+        }
+      }
 
-function readUrl() {
-  const params = new URLSearchParams(location.search);
-  const requestedWeek = params.get('week');
-  weekSelect.value = weeks.has(requestedWeek) ? requestedWeek : [...weeks.keys()].sort().at(-1) ?? '';
-  retailer = Object.hasOwn(retailers, params.get('market')) ? params.get('market') : '';
-  category = categoryNames.has(params.get('cat')) ? params.get('cat') : '';
-  search.value = params.get('q') ?? '';
-}
+      // The shared link opens the offer's own page (offer.html), in the current language.
+      byId("share-offer").addEventListener("click", async () => {
+        if (!detailOffer) return;
+        const offer = detailOffer;
+        const link = offerPageUrl(offer);
+        try {
+          await navigator.clipboard.writeText(link);
+          if (detailOffer === offer) byId("share-offer").textContent = t.copied;
+        } catch {
+          window.prompt(t.manualCopy, link);
+        }
+      });
 
-function update() {
-  const url = new URL(location.href);
-  for (const [key, value] of [['week', weekSelect.value], ['market', retailer], ['cat', category],
-    ['q', search.value.trim()], ['saved', ''], ['lang', languageCode()]]) { // 'saved': an old filter
-    if (value) url.searchParams.set(key, value);
-    else url.searchParams.delete(key);
-  }
-  try {
-    history.replaceState(null, '', url);
-  } catch {
-    // Some browsers disallow changing the URL of a local file.
-  }
-  render();
-}
+      window.addEventListener("hashchange", syncDetail);
 
-function applyLanguage() {
-  applyTexts();
-  document.title = t.title;
-  languageSelect.value = language;
-  byId('page-title').textContent = t.title;
-  byId('week-label').textContent = t.week;
-  byId('language-label').textContent = t.language;
-  byId('search-label').textContent = t.search;
-  search.placeholder = t.search;
-  byId('filters').setAttribute('aria-label', t.filters);
-  categoryFilters.setAttribute('aria-label', t.categoryFilters);
-  retailerButtons[0].textContent = t.all;
-  grid.setAttribute('aria-label', t.offers);
-  more.textContent = t.more;
-  dialog.querySelector('.close').textContent = t.close;
-  byId('favorites-close').textContent = t.close;
-  byId('storage-status').textContent = t.storage;
-
-  const selectedWeek = weekSelect.value;
-  weekSelect.replaceChildren();
-  for (const [start, end] of [...weeks].sort(([first], [second]) => second.localeCompare(first))) {
-    const label = date(start) + ' – ' + date(end) + (start > berlinDate ? ' · ' + t.preview : '');
-    const option = element('option', '', label);
-    option.value = start;
-    weekSelect.append(option);
-  }
-  if (weeks.has(selectedWeek)) weekSelect.value = selectedWeek;
-}
-
-languageSelect.addEventListener('change', () => {
-  setLanguage(languageSelect.value);
-  applyLanguage();
-  render();
-  if (detailOffer) openDetail(detailOffer, detailTrigger);
-});
-weekSelect.addEventListener('change', update);
-search.addEventListener('input', update);
-retailerButtons.forEach(button => button.addEventListener('click', () => {
-  retailer = button.dataset.retailer;
-  update();
-}));
-saved.addEventListener('click', () => {
-  renderSavedList();
-  favoritesDialog.showModal();
-});
-more.addEventListener('click', () => appendBatch(true));
-function syncDetail() {
-  const id = location.hash.slice('#offer='.length);
-  const offer = location.hash.startsWith('#offer=') && offersById.get(id);
-  if (offer && offer.id !== detailOffer?.id) {
-    // the card that was clicked may be in the favourites section, not in the main list
-    const trigger = document.activeElement?.dataset.offer === offer.id
-      ? document.activeElement : grid.querySelector(`[data-offer="${offer.id}"]`);
-    openDetail(offer, trigger);
-  } else if (!offer && dialog.open) {
-    dialog.close();
-  }
-}
-
-// The shared link opens the offer's own page (offer.html), in the current language.
-byId('share-offer').addEventListener('click', async () => {
-  if (!detailOffer) return;
-  const offer = detailOffer;
-  const link = offerPageUrl(offer);
-  try {
-    await navigator.clipboard.writeText(link);
-    if (detailOffer === offer) byId('share-offer').textContent = t.copied;
-  } catch {
-    window.prompt(t.manualCopy, link);
-  }
-});
-
-window.addEventListener('hashchange', syncDetail);
-
-// A click on the dark area around a dialog closes it. Only when the press also started
-// there, so selecting text inside and letting go outside doesn't close it.
-function closeOnOutsideClick(box) {
-  const outside = event => {
-    const area = box.getBoundingClientRect();
-    return event.clientX < area.left || event.clientX > area.right || event.clientY < area.top || event.clientY > area.bottom;
-  };
-  let pressedOutside = false;
-  box.addEventListener('pointerdown', event => {
-    pressedOutside = event.target === box && outside(event);
-  });
-  box.addEventListener('click', event => {
-    if (pressedOutside && event.target === box && outside(event)) box.close();
-    pressedOutside = false;
-  });
-}
-closeOnOutsideClick(dialog);
-closeOnOutsideClick(favoritesDialog);
-dialog.addEventListener('close', () => {
-  if (dialog.open) return;
-  if (detailOffer && location.hash === '#offer=' + detailOffer.id) {
-    const url = new URL(location.href);
-    url.hash = '';
-    try {
-      history.replaceState(history.state, '', url);
-    } catch {
-      location.replace(url.href);
-    }
-  }
-  const target = detailTrigger?.isConnected ? detailTrigger
-    : [...grid.querySelectorAll('.open')].find(button => button.dataset.offer === detailOffer?.id);
-  (target ?? saved).focus();
-  detailOffer = null;
-  detailTrigger = null;
-});
-window.addEventListener('popstate', () => { readUrl(); render(); });
-applyLanguage();
-readUrl();
-writeLanguageToUrl();
-render();
-syncDetail();
-</script>
-</body>
+      // A click on the dark area around a dialog closes it. Only when the press also started
+      // there, so selecting text inside and letting go outside doesn't close it.
+      function closeOnOutsideClick(box) {
+        const outside = (event) => {
+          const area = box.getBoundingClientRect();
+          return (
+            event.clientX < area.left ||
+            event.clientX > area.right ||
+            event.clientY < area.top ||
+            event.clientY > area.bottom
+          );
+        };
+        let pressedOutside = false;
+        box.addEventListener("pointerdown", (event) => {
+          pressedOutside = event.target === box && outside(event);
+        });
+        box.addEventListener("click", (event) => {
+          if (pressedOutside && event.target === box && outside(event))
+            box.close();
+          pressedOutside = false;
+        });
+      }
+      closeOnOutsideClick(dialog);
+      closeOnOutsideClick(favoritesDialog);
+      dialog.addEventListener("close", () => {
+        if (dialog.open) return;
+        if (detailOffer && location.hash === "#offer=" + detailOffer.id) {
+          const url = new URL(location.href);
+          url.hash = "";
+          try {
+            history.replaceState(history.state, "", url);
+          } catch {
+            location.replace(url.href);
+          }
+        }
+        const target = detailTrigger?.isConnected
+          ? detailTrigger
+          : [...grid.querySelectorAll(".open")].find(
+              (button) => button.dataset.offer === detailOffer?.id,
+            );
+        (target ?? saved).focus();
+        detailOffer = null;
+        detailTrigger = null;
+      });
+      window.addEventListener("popstate", () => {
+        readUrl();
+        render();
+      });
+      applyLanguage();
+      readUrl();
+      writeLanguageToUrl();
+      render();
+      syncDetail();
+    </script>
+  </body>
 </html>

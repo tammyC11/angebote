@@ -16,7 +16,7 @@ const productsKey = 'weekly-offers.favorite-products.v1';
 const translations = {
   en: {
     title: 'Weekly offers', favoriteDeals: 'Your favorites on offer', week: 'Flyer week', language: 'Language', search: 'Search for a product or brand',
-    filters: 'Filter offers', all: 'All stores', categoryFilters: 'Filter by category', allCategories: 'All categories', offers: 'Offers', saved: 'Favorites',
+    filters: 'Filter offers', reset: 'Reset', categoryFilters: 'Filter by category', bio: 'Organic', offers: 'Offers', saved: 'Favorites',
     more: 'Show more offers', close: 'Close', preview: 'Upcoming',
     noImage: 'No product image', noPrice: 'See flyer for price', loyalty: 'With Lidl Plus',
     appOnly: 'EDEKA app only', app: 'With app', from: 'From', until: 'Until', valid: 'Valid',
@@ -32,7 +32,7 @@ const translations = {
   },
   de: {
     title: 'Wochenangebote', favoriteDeals: 'Deine Merkliste im Angebot', week: 'Prospektwoche', language: 'Sprache', search: 'Produkt oder Marke suchen',
-    filters: 'Angebote filtern', all: 'Alle Märkte', categoryFilters: 'Nach Kategorie filtern', allCategories: 'Alle Kategorien', offers: 'Angebote', saved: 'Merkliste',
+    filters: 'Angebote filtern', reset: 'Zurücksetzen', categoryFilters: 'Nach Kategorie filtern', bio: 'Bio', offers: 'Angebote', saved: 'Merkliste',
     more: 'Weitere Angebote anzeigen', close: 'Schließen', preview: 'Vorschau',
     noImage: 'Kein Produktbild', noPrice: 'Preis siehe Prospekt', loyalty: 'Mit Lidl Plus',
     appOnly: 'Nur mit EDEKA App', app: 'Mit App', from: 'Ab', until: 'Bis', valid: 'Gültig',
@@ -48,7 +48,7 @@ const translations = {
   },
   'zh-TW': {
     title: '每週特價', favoriteDeals: '收藏商品特價中', week: '優惠週期', language: '語言', search: '搜尋商品或品牌',
-    filters: '篩選優惠', all: '所有超市', categoryFilters: '依類別篩選', allCategories: '所有類別', offers: '優惠商品', saved: '我的收藏',
+    filters: '篩選優惠', reset: '重設', categoryFilters: '依類別篩選', bio: '有機', offers: '優惠商品', saved: '我的收藏',
     more: '顯示更多優惠', close: '關閉', preview: '即將開始',
     noImage: '沒有商品圖片', noPrice: '價格請見型錄', loyalty: '限 Lidl Plus 會員',
     appOnly: '限 EDEKA App', app: 'App 優惠價', from: '開始日期', until: '截止日期', valid: '優惠期間',
