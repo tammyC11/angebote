@@ -9,7 +9,7 @@ const retailers = { lidl: 'Lidl', aldi: 'ALDI SÜD', edeka: 'EDEKA Braun' };
 const categoryNames = new Map(offers.filter(offer => offer.categories).map(offer => [offer.category, offer.categories]));
 const storageKey = 'weekly-offers.favorites.v1';
 const languageKey = 'weekly-offers.language.v1';
-// what each favourite is ({ name, brand, category } by offer id), so it can be matched against later
+// what each favourite is ({ name, names, brand, category } by offer id), so it can be matched against later
 // weeks even after its own offer has left the catalog
 const productsKey = 'weekly-offers.favorite-products.v1';
 
@@ -25,7 +25,9 @@ const translations = {
     source: 'Open offer source', details: (name, store) => `Details for ${name} at ${store}`,
     favorite: name => `Save ${name} to favorites`, unfavorite: name => `Remove ${name} from favorites`,
     count: n => `${n} ${n === 1 ? 'offer' : 'offers'}`, empty: 'No offers match these filters.',
-    emptySaved: 'No saved offers match these filters.',
+    noSaved: 'Nothing saved yet. Tap ♡ on an offer to watch that product.',
+    savedOnOffer: (price, store) => `On offer in the selected week: from ${price} at ${store}`,
+    notOnOffer: 'Not on offer in the selected week', remove: 'Remove',
     storage: 'Browser storage is unavailable. Favorites will last until you reload.'
   },
   de: {
@@ -39,7 +41,9 @@ const translations = {
     source: 'Angebotsquelle öffnen', details: (name, store) => `Details zu ${name} bei ${store}`,
     favorite: name => `${name} merken`, unfavorite: name => `${name} aus Merkliste entfernen`,
     count: n => `${n} ${n === 1 ? 'Angebot' : 'Angebote'}`, empty: 'Keine Angebote für diese Auswahl.',
-    emptySaved: 'Keine gemerkten Angebote für diese Auswahl.',
+    noSaved: 'Noch nichts gemerkt. Tippe bei einem Angebot auf ♡, um das Produkt zu beobachten.',
+    savedOnOffer: (price, store) => `In der gewählten Woche im Angebot: ab ${price} bei ${store}`,
+    notOnOffer: 'In der gewählten Woche nicht im Angebot', remove: 'Entfernen',
     storage: 'Der Browser erlaubt keine dauerhafte Speicherung. Die Merkliste gilt bis zum Neuladen.'
   },
   'zh-TW': {
@@ -53,7 +57,9 @@ const translations = {
     source: '查看優惠來源', details: (name, store) => `查看 ${store} 的 ${name} 詳情`,
     favorite: name => `將 ${name} 加入收藏`, unfavorite: name => `從收藏移除 ${name}`,
     count: n => `${n} 項優惠`, empty: '沒有符合篩選條件的優惠。',
-    emptySaved: '沒有符合篩選條件的收藏。',
+    noSaved: '尚未收藏任何商品。點選優惠上的 ♡ 即可追蹤該商品。',
+    savedOnOffer: (price, store) => `所選週期特價中：${store} ${price} 起`,
+    notOnOffer: '所選週期沒有特價', remove: '移除',
     storage: '瀏覽器無法儲存收藏。重新載入頁面後，本次變更將會消失。'
   }
 };
@@ -151,7 +157,9 @@ function saveFavoriteProducts() {
   const kept = {};
   for (const id of favorites) {
     const offer = offersById.get(id);
-    const product = offer ? { name: offer.name, brand: offer.brand, category: offer.category } : favoriteProducts[id];
+    const product = offer
+      ? { name: offer.name, names: offer.names, brand: offer.brand, category: offer.category }
+      : favoriteProducts[id];
     if (product) kept[id] = product;
   }
   favoriteProducts = kept;
@@ -169,9 +177,19 @@ try {
   // The catalog can still run if browser storage is unavailable.
 }
 
+/**
+ * The saved products an offer counts as: itself, or (see favorites-match.js) the same kind of fresh
+ * food or the same brand and name from another store or week.
+ */
+function savedIdsFor(id) {
+  const offer = offersById.get(id);
+  return [...favorites].filter(saved => saved === id || (offer && favoriteProducts[saved]
+    && globalThis.favoriteMatching?.matches(offer, favoriteProducts[saved])));
+}
+
 function updateHeart(button) {
   const offer = button.dataset.name;
-  const active = favorites.has(button.dataset.favorite);
+  const active = savedIdsFor(button.dataset.favorite).length > 0;
   button.setAttribute('aria-pressed', String(active));
   button.setAttribute('aria-label', (active ? t.unfavorite : t.favorite)(offer));
   button.textContent = active ? '♥' : '♡';
@@ -181,10 +199,23 @@ function syncHearts() {
   document.querySelectorAll('[data-favorite]').forEach(updateHeart);
 }
 
+/** A filled heart removes every saved product the offer counts as; an empty one saves the offer. */
 function toggleFavorite(id) {
+  const saved = savedIdsFor(id);
+  if (saved.length) removeFavorites(saved);
+  else {
+    favorites.add(id);
+    storeFavorites();
+  }
+}
+
+function removeFavorites(ids) {
+  ids.forEach(id => favorites.delete(id));
+  storeFavorites();
+}
+
+function storeFavorites() {
   const activeButton = document.activeElement;
-  if (favorites.has(id)) favorites.delete(id);
-  else favorites.add(id);
   saveFavoriteProducts(); // before the ids: another tab reads both when the ids change
   let stored = true;
   try {

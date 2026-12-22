@@ -6,21 +6,27 @@ button, input, select { font: inherit; color: inherit; }
 button, select { cursor: pointer; }
 :focus-visible { outline: 3px solid #22577A; outline-offset: 3px; }
 .wrap { width: min(1240px, 100% - 48px); margin-inline: auto; }
-header { background: var(--sky); color: var(--navy); padding: 36px 0 39px; }
+header { background: var(--sky); color: var(--navy); padding: 14px 0; }
 header :focus-visible { outline-color: var(--navy); }
-header .wrap { display: flex; align-items: end; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
-h1 { margin: 0; font-size: clamp(2.35rem, 6vw, 4.5rem); font-weight: 750; letter-spacing: -.065em; line-height: 1; }
-header p { margin: 14px 0 0; color: #29465B; }
-header .selectors { display: flex; gap: 12px; flex-wrap: wrap; }
-header label { display: grid; gap: 7px; font-size: .875rem; }
-header select { border: 1px solid #729BAE; border-radius: 9px; background: #fff; color: var(--navy); padding: 10px 12px; }
+header .wrap { display: flex; align-items: end; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+h1 { margin: 0; font-size: clamp(1.6rem, 3.5vw, 2.1rem); font-weight: 750; letter-spacing: -.045em; line-height: 1.1; }
+header p { margin: 4px 0 0; color: #29465B; font-size: .875rem; }
+header .selectors { display: flex; gap: 8px; flex-wrap: wrap; }
+header label { display: grid; gap: 3px; font-size: .75rem; }
+.header-button { align-self: end; border: 1px solid #729BAE; border-radius: 9px; background: #fff; color: var(--navy); padding: 6px 10px; font-size: .875rem; min-height: 34px; }
+.saved-list { list-style: none; margin: 0; padding: 4px 20px 16px; background: white; }
+.saved-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+.saved-list li + li { border-top: 1px solid var(--line); }
+.saved-list div { display: grid; gap: 3px; overflow-wrap: anywhere; }
+.on-offer { font-size: .875rem; color: #1d6b43; font-weight: 650; }
+.dialog-top h2 { margin: 0; font-size: 1.3rem; }
+header select { border: 1px solid #729BAE; border-radius: 9px; background: #fff; color: var(--navy); padding: 6px 8px; font-size: .875rem; min-height: 34px; }
 main { padding: 26px 0 48px; }
 .controls { display: grid; gap: 16px; }
 .search { padding: 14px 16px; border: 1px solid #9CB7C7; border-radius: 10px; width: 100%; background: #fff; }
 .filters { display: flex; gap: 8px; flex-wrap: wrap; }
 .pill, .more, .close { border: 1px solid #9CB7C7; border-radius: 999px; background: white; padding: 9px 14px; font-size: .925rem; min-height: 42px; }
 .pill[aria-pressed="true"], .more { background: var(--navy); border-color: var(--navy); color: white; }
-#saved { margin-inline-start: auto; }
 .favorite-deals { margin-bottom: 26px; padding-bottom: 26px; border-bottom: 1px solid var(--line); }
 .favorite-deals > h2 { margin: 0 0 12px; font-size: 1.3rem; }
 #count { color: var(--muted); margin: 23px 0 12px; }
@@ -64,16 +70,22 @@ dialog::backdrop { background: #102C40B8; }
 .dialog-top .heart { position: static; }
 dialog .media { height: 220px; }
 dialog .copy { padding: 18px 20px 26px; }
-dialog h2 { font-size: 1.65rem; }
+dialog .copy h2 { font-size: 1.65rem; }
 .description { white-space: pre-line; line-height: 1.55; color: #29465B; overflow-wrap: anywhere; }
 .validity { color: var(--muted); margin-bottom: 0; }
 .source { color: var(--navy); text-underline-offset: 3px; }
 .sr { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 @media (max-width: 570px) {
   .wrap { width: calc(100% - 24px); }
-  header { padding: 26px 0; }
-  header .wrap { gap: 16px; }
-  #saved { margin-inline-start: 0; }
+  header { padding: 12px 0; }
+  header .wrap { gap: 10px; }
+  /* the dates and the language name say what they are; screen readers still get the labels */
+  header label > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  /* the favorites button sits beside the title, the two selects share the row below */
+  header .wrap:has(.header-button) { justify-content: flex-start; }
+  header .selectors:has(.header-button) { display: contents; }
+  header .selectors:has(.header-button) label { order: 1; }
+  .header-button { align-self: center; margin-left: auto; }
   dialog { width: 100%; max-width: 100%; height: 100%; max-height: 100%; margin: 0; border-radius: 0; }
 }
 .pill:not([aria-pressed="true"]):hover, .close:hover { background: var(--sky); }

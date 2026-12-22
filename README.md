@@ -32,6 +32,10 @@ so a saved "Chiquita Bananen" also finds Lidl's "Bananen"; everything else needs
 name. The matching compares words in the German names (`favorites-match.js`), so it can miss or
 mismatch. Search and the filter buttons don't change this section.
 
+A heart is filled on every offer that counts as something you saved, and tapping it removes that
+saved product. The "Favorites" button in the header lists what you saved, from any week, with a
+button to remove each one.
+
 `index.html` and `offer.html` share three files:
 
 - `catalog.js`: the offers, as `window.CATALOG = […]`
