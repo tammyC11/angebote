@@ -29,6 +29,9 @@ permissions:
 
 env:
   EDEKA_STORE_URL: https://www.edeka.de/maerkte/034462/angebote/
+  # lidl.de answers with ~16 KB of headers (cookies); Node's fetch refuses more than 16 KB by default
+  # ("fetch failed … UND_ERR_HEADERS_OVERFLOW").
+  NODE_OPTIONS: --max-http-header-size=65536
 
 jobs:
   get-edeka-offers:
