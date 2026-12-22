@@ -1,0 +1,4150 @@
+{
+  "source": {
+    "flyer_url": "https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier=aktionsprospekt-21-12-2026-26-12-2026-f8a97e&region_id=0&region_code=0",
+    "flyer_id": "01a274ce-36e9-7849-af69-8500b7300c5f",
+    "title": "21.12.2026 – 26.12.2026",
+    "offer_start": "2026-12-21",
+    "offer_end": "2026-12-26",
+    "image_key": "image"
+  },
+  "model": "claude-sonnet-5-5",
+  "prompt_sha256": "c2ea0bfc946dd3c4d77aa84278fd604988905dee64824377e242ec6589f37664",
+  "extracted_at": "2026-12-22T14:55:04.106Z",
+  "complete": true,
+  "failed_pages": [],
+  "usage": {
+    "input_tokens": 56550,
+    "output_tokens": 25863
+  },
+  "page_filter": {
+    "model": "claude-haiku-5-5",
+    "skipped": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      20,
+      26,
+      27,
+      28,
+      29,
+      31,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      58,
+      59,
+      60
+    ],
+    "input_tokens": 27582,
+    "output_tokens": 3216
+  },
+  "pages": [
+    {
+      "page": 1,
+      "image_url": "https://imgproxy.leaflets.schwarz/NLPWfpItmp0Gt5gqNTvAnwGZkAUuT5I1_m-uMiNKT7o/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMDFfNzljODdjZDBkN2Q3Y2FjMGU2OGQ1MzNmNTQyYjEyNWIucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 973,
+      "seconds": 7.2
+    },
+    {
+      "page": 2,
+      "image_url": "https://imgproxy.leaflets.schwarz/r0E1sBLJUF40fRqKJBxY2-69xQVyFdVIP0QO14bTfog/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMDJfNWFlOTA3NzgyYmM4MjlhMTU1NDliZjM4OTVhY2U0ODYucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 384,
+      "seconds": 4.2
+    },
+    {
+      "page": 3,
+      "image_url": "https://imgproxy.leaflets.schwarz/h9u2QAW82U6dGIlczfxsSLMX01bqPkOHzREu5mhcwE4/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMDNfZTE2ZjYyNWM3N2Q0MDcyZjJhY2Y1ZTJkZWJiZjAwNjkucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 1224,
+      "seconds": 8.2
+    },
+    {
+      "page": 4,
+      "image_url": "https://imgproxy.leaflets.schwarz/qBjzLf401wrfLjXpFyHqV713DVUoVQNlPWhiBOBq590/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMDRfNTJhNzhjOTEzMDk5OWNkZDk4ODQzYjVjNzFkMzFlMDkucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 751,
+      "seconds": 4.3
+    },
+    {
+      "page": 5,
+      "image_url": "https://imgproxy.leaflets.schwarz/umCbeXYpYUG_NuLKGzXVDEBClVZjhbLLx5mWVTZ9Zrc/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMDVfYmFkZWEzNTljZDg2OTdhZDQ0N2QzMmYwOTBhOWY1MzAucG5n.jpg",
+      "status": "skipped",
+      "reason": "Cat food and pet treats only"
+    },
+    {
+      "page": 6,
+      "image_url": "https://imgproxy.leaflets.schwarz/XZMuIoYbkk5OGvsPZG56tAjjzlxQNs0KMaG8BZAk-t0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMDZfZjQ4Zjk0MzRiOGQyYzg2ZDUyMjY3MjVhZTdjMGE5ZmEucG5n.jpg",
+      "status": "skipped",
+      "reason": "Bedding and pillows, non-food"
+    },
+    {
+      "page": 7,
+      "image_url": "https://imgproxy.leaflets.schwarz/2mlOShvXU7fugqnz9vpvHDLY1lBj6fBAGmyeRjwpCyc/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMDdfMzM3Y2UwM2QwNzIxNzA3NDgzODc5MjJlODRhZmEzMTUucG5n.jpg",
+      "status": "skipped",
+      "reason": "Mattresses, non-food"
+    },
+    {
+      "page": 8,
+      "image_url": "https://imgproxy.leaflets.schwarz/9-gGOnF8eCs5h4uwEidA3NolimAWVrm9QOa_AaMQiCU/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMDhfZmJmNTBlMmUzZjM4ZmM5MDNiM2Q1ZWMwNTRkMDgxMDkucG5n.jpg",
+      "status": "skipped",
+      "reason": "Furniture and accessories, non-food"
+    },
+    {
+      "page": 9,
+      "image_url": "https://imgproxy.leaflets.schwarz/SsImevonDBkRBirAHOwUq9jSJUQBN2fOVrD2lITXo0o/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMDlfOTBhNzVjMDczM2YwOTY1ODQ1M2I2OTkxY2E1NDJkOTIucG5n.jpg",
+      "status": "skipped",
+      "reason": "Winter sportswear and boots"
+    },
+    {
+      "page": 10,
+      "image_url": "https://imgproxy.leaflets.schwarz/y7OPblk-CB_KQfmQd2C0hyY3_KHOk5NJatq29RRABos/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMTBfOGFmZDkyYzIwMjBlYTUyMWMxOGUxODM5OGE0Yzg2MzAucG5n.jpg",
+      "status": "skipped",
+      "reason": "EV charging offer"
+    },
+    {
+      "page": 11,
+      "image_url": "https://imgproxy.leaflets.schwarz/BfqthgFdGLDPay4_QMiDo0qvzaeZUlNz0_Xxz8XHcfc/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMTFfZDM1ODNhMjgyZTUyNmVkODNlYTZjMmUyMjE5MzQ1YjAucG5n.jpg",
+      "status": "skipped",
+      "reason": "Travel experience voucher"
+    },
+    {
+      "page": 12,
+      "image_url": "https://imgproxy.leaflets.schwarz/nKkgu-ZCBErjfsa631EvHQAze66Gux7b4NjlyO_xsH0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMTJfM2U1NjM2YzRhODg4NTdkNTllMTU4Mjg2ZmM3MWQ4YmIucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 746,
+      "seconds": 4.3
+    },
+    {
+      "page": 13,
+      "image_url": "https://imgproxy.leaflets.schwarz/fkylKRoWbMSJXsIWCqmGeLXegPDzmxwySAy6HasCFA8/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMTNfM2Q1OTIxZWI0ZDEyZGY2OWVkZmQ3NDk0ODgwMGEzZDgucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 948,
+      "seconds": 5.3
+    },
+    {
+      "page": 14,
+      "image_url": "https://imgproxy.leaflets.schwarz/n5xMjEeLzQ6Ys6uf-ZqT08eZWTqpBOMEXtjII-wkCrU/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMTRfZGI4YTc1YzYzM2E4NTJhZWNjY2VmMjczOTJiYjI1MDIucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 630,
+      "seconds": 3.8
+    },
+    {
+      "page": 15,
+      "image_url": "https://imgproxy.leaflets.schwarz/akNWWgZytbQFF8ZtPKOOnFo6Ngq6W_lEsDl3h0HkrQU/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMTVfZTE5MzMyODRhMzIzMGNjY2IwNTAwNzdmYWRmZGZkMGEucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 1915,
+      "seconds": 9.9
+    },
+    {
+      "page": 16,
+      "image_url": "https://imgproxy.leaflets.schwarz/bFVPATKXFoVdh3MtLFFAbTnuTX4gyzI1p9MfYafFSqU/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMTZfYmUzNWIyMWRjZDFhMjdlNzgzNzgzMWMxZTkxMzdlN2MucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 621,
+      "seconds": 4
+    },
+    {
+      "page": 17,
+      "image_url": "https://imgproxy.leaflets.schwarz/-aLKHwvga7km7UCYd0ilNPjoXmzR1P1n10w30jivUvo/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMTdfZjcwZGE5M2ZkNGE2ZmM0ZDViZWQ2N2I1ZGFmM2E5Y2EucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 1492,
+      "seconds": 7.9
+    },
+    {
+      "page": 18,
+      "image_url": "https://imgproxy.leaflets.schwarz/Euc4OGHepQvEH01R6I-exn6fRSzpr2WuzV_L-dEm9XE/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMThfYzgxZDdkZDRmZmQ1OWRiODMzODc0NjRkNDVkMWJiMzgucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 1480,
+      "seconds": 7.9
+    },
+    {
+      "page": 19,
+      "image_url": "https://imgproxy.leaflets.schwarz/eKkznPWf7dw9tbK3PuyVBVJKcrJWkXlQuoHPgITj_DU/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMTlfYzQ4YTMyNzc4YWZkZDI0MDZmYmY3ZTliMDgwZDRmNjkucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 1138,
+      "seconds": 6.6
+    },
+    {
+      "page": 20,
+      "image_url": "https://imgproxy.leaflets.schwarz/hXKS6l6w_kf1AAhOLbJRKzDFgQZg2tZNRkYETs6swEE/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMjBfMjQ2NjM4MTRkMTI0NGY0MjEyNTk0ZTczZDU1N2FhYzcucG5n.jpg",
+      "status": "skipped",
+      "reason": "Giveaway promotion; appliances and vouchers"
+    },
+    {
+      "page": 21,
+      "image_url": "https://imgproxy.leaflets.schwarz/QV4PbLI2g8mw9yhybEYhi0knrr595McJ1X_cFHKAfxM/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMjFfNDU3NTc0NGE2MWQ3NDUyNDcxMGQxMTVjNDhhZjYyYjcucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 751,
+      "seconds": 4.6
+    },
+    {
+      "page": 22,
+      "image_url": "https://imgproxy.leaflets.schwarz/rz-5XqgGWjzceHp1iBBE9enSOTgwrHVg_Fnre61D0ys/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMjJfYTkxNDQ1ZjE3YjEwYzZiNjQwODc2MDhiZWFkNTk2N2YucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 777,
+      "seconds": 4.6
+    },
+    {
+      "page": 23,
+      "image_url": "https://imgproxy.leaflets.schwarz/25uX0nxhxA8ijgiWbkNmIfwd7JSAi82uhcxFzGN19NQ/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMjNfNDE0ZGVjZGIzMDZiZDFkMDgxZDhlZjQ3ODAyMTg5MGUucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 1289,
+      "seconds": 7.3
+    },
+    {
+      "page": 24,
+      "image_url": "https://imgproxy.leaflets.schwarz/DUX6a2QlTAqD0YlK_IoXLHdNStuIyK6D-Iv44Zap3gM/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMjRfMGI5ZTUyZGVmNjBmODNiZTlhZmNlNjA1Mzc0YjBjNjgucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 657,
+      "seconds": 4
+    },
+    {
+      "page": 25,
+      "image_url": "https://imgproxy.leaflets.schwarz/rp2Qho9Rhayfwiv9yDuHgakyiHpCGoM1r_PpgE_fPDI/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMjVfZTEzMzY0N2Q0ZTJlNDYzZjE3YTg5OGUxNTg1MDQxMDQucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 1196,
+      "seconds": 6.4
+    },
+    {
+      "page": 26,
+      "image_url": "https://imgproxy.leaflets.schwarz/E-3VIv6zq6UC9LWCx3gZNeq8s0kNy_p48_eCOIfdUwA/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMjZfZDQ5YzA5YzZkNzE5OGQzOGFjZTZiZDQxZjUwOTZkZTQucG5n.jpg",
+      "status": "skipped",
+      "reason": "Gin and liqueur only, alcohol"
+    },
+    {
+      "page": 27,
+      "image_url": "https://imgproxy.leaflets.schwarz/DqnbMj3jxVT1apDDkCMAUOgT_LK6LKTX1STsE_P52-o/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMjdfM2EzOTY2ZjE5NzQ4ZjE5NzM2N2U4MzE2NGE1MzNhZDgucG5n.jpg",
+      "status": "skipped",
+      "reason": "Liqueur, champagne, rum, whisky, vodka"
+    },
+    {
+      "page": 28,
+      "image_url": "https://imgproxy.leaflets.schwarz/N36YJ1sNog_TYX3uerW2Yn6SMd5jO78OZQGQPPCTx_g/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMjhfOTJhMjM0ZjJkYWNjNWNjMTdmM2YyMGNmMjU0NjcxODUucG5n.jpg",
+      "status": "skipped",
+      "reason": "Wine, champagne and liqueur, alcohol"
+    },
+    {
+      "page": 29,
+      "image_url": "https://imgproxy.leaflets.schwarz/Eq5SnnROqMJGXqU_N6jDvya7cjtrywTEHdjvK1aRuuk/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMjlfYmNiNzY3NmMwOGM2NTM5OWNlYjdkNmIxMDhkMTQ0MDkucG5n.jpg",
+      "status": "skipped",
+      "reason": "Whisky and wine, alcohol"
+    },
+    {
+      "page": 30,
+      "image_url": "https://imgproxy.leaflets.schwarz/CpTa_Buv1Za9Oxxf8LfMcYk1nwNN3U3J37mYLUkIIc8/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMzBfOWU3YWRiNTA4ZmZkNjg2YmNmYmM3YWQ3ODUwODQ0Y2UucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 399,
+      "seconds": 2.8
+    },
+    {
+      "page": 31,
+      "image_url": "https://imgproxy.leaflets.schwarz/1B91nCsiZ4H1eFmcKQ3bqLsEUuDgazd-vDZVkqN8R64/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMzFfMmIxY2Q0MzlmNTMyMzIwZjAzYjI4NzU3OTdiNzY3NTUucG5n.jpg",
+      "status": "skipped",
+      "reason": "Children's book announcement"
+    },
+    {
+      "page": 32,
+      "image_url": "https://imgproxy.leaflets.schwarz/gtGE2CLNCmDcWDcjWSqC_6FbeHK-woQs4OCr-WFN6bE/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMzJfNzAxMWFmNDFhNjY0NmMzNTY4YTQzYzcxMGE3MmRkMzUucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 914,
+      "seconds": 5.1
+    },
+    {
+      "page": 33,
+      "image_url": "https://imgproxy.leaflets.schwarz/mysuqBaEKkK2Z0RNSRXOj9tPj6Y7liNDc7Du-jLWIzI/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMzNfNWY3N2ZkYTM4MWJkMjExM2YxMWJmZGE4NjM2NDI0YzYucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 981,
+      "seconds": 5.2
+    },
+    {
+      "page": 34,
+      "image_url": "https://imgproxy.leaflets.schwarz/UYOxPmhNIefFwRLNbFcE098ydX7brYDQ0SNUNOdgcsU/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMzRfMzBmNWM3N2E5Nzg0YTc0OGNjMjExODc2ZDliNzllOWMucG5n.jpg",
+      "status": "skipped",
+      "reason": "Fuel discount at Shell stations"
+    },
+    {
+      "page": 35,
+      "image_url": "https://imgproxy.leaflets.schwarz/la9JlzE3S2WsBFrEELWg_SZP8ZktULF4mFUGp2qR7HM/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMzVfMTY2NzcxMzNhMDA4ZWYxMTNjYmU1ZTQ1ZGY1YmM5ZDMucG5n.jpg",
+      "status": "skipped",
+      "reason": "Mobile phone plan starter pack"
+    },
+    {
+      "page": 36,
+      "image_url": "https://imgproxy.leaflets.schwarz/jP8NkJrAANHojRKoSoypvTXmFMEe8Z9o8VQD5iFkWK0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMzZfOWExMjJjNGYxOWJhZTBkNTZmMTliOWZjMDU2NzBmMDIucG5n.jpg",
+      "status": "skipped",
+      "reason": "Games, cushions, bedding, toys"
+    },
+    {
+      "page": 37,
+      "image_url": "https://imgproxy.leaflets.schwarz/fbhGVDA0E9uSEcKITBmaHPqSteqp4YaT30lK70BqrM8/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMzdfMmVlZGJjMGI4ZjgyODA3ZjJiNTIxMmZkYTBkYzhjMmEucG5n.jpg",
+      "status": "skipped",
+      "reason": "Tools, robot vacuum, tablet"
+    },
+    {
+      "page": 38,
+      "image_url": "https://imgproxy.leaflets.schwarz/LUCcrKeEhHLnpoby1e_b3oVn-7bxN-QyK4lr362N1ws/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMzhfMDI2MTIzN2EwOWU0NWNkMTRkNzUzY2NjY2M2ZjMxNDEucG5n.jpg",
+      "status": "skipped",
+      "reason": "Kitchen appliances, coffee machines, toasters"
+    },
+    {
+      "page": 39,
+      "image_url": "https://imgproxy.leaflets.schwarz/qNYw5rSBzlnlOEaaH5EBLIiq3j0ds-Ue3KDJxU9Xtf8/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtMzlfZTVkMGQ0YWU2YTMxMjczMWYxOTliM2ViYjI3YzhhM2YucG5n.jpg",
+      "status": "skipped",
+      "reason": "Kitchen appliances and utensils"
+    },
+    {
+      "page": 40,
+      "image_url": "https://imgproxy.leaflets.schwarz/aKmHTQDlU6TCwPQ_toQhsweAl3DfCJDODPErVs5hgJI/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNDBfN2UwOTJkNzBkZDQwNGIyNWJjMmIzZjdiODNjNjhjMzIucG5n.jpg",
+      "status": "skipped",
+      "reason": "Cookware and kitchen utensils"
+    },
+    {
+      "page": 41,
+      "image_url": "https://imgproxy.leaflets.schwarz/mjFGwtMBTR3ETIKMobgDGliASLGh3uUuW8_UC5elFzI/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNDFfZTJkYzUyYmVjN2Y2MGM4NzMxM2MzYjJmOTEyMmE4NDUucG5n.jpg",
+      "status": "skipped",
+      "reason": "Kitchen helpers and containers"
+    },
+    {
+      "page": 42,
+      "image_url": "https://imgproxy.leaflets.schwarz/m-7dzKwXwKGaYrpTxv-vqOu6ltueLL_QDOhroyYIl9k/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNDJfYWZlZTczZjFiMzlhYTExNjUzOWFhYzRjMGYwNDRlYTUucG5n.jpg",
+      "status": "skipped",
+      "reason": "Knives, grills, fondue appliances"
+    },
+    {
+      "page": 43,
+      "image_url": "https://imgproxy.leaflets.schwarz/w6yQWkGjcZ2pexWSD7yZGVcBILMzpcYjE_Yoj9sUyto/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNDNfN2IwZDQyMGZmNDRiOTNjNWE2ZGRhOTlmYjdjZTMxOGUucG5n.jpg",
+      "status": "skipped",
+      "reason": "Sportswear clothing"
+    },
+    {
+      "page": 44,
+      "image_url": "https://imgproxy.leaflets.schwarz/iPVeNZTnL3jJoPHkt7fEGityA5BlEryjJIY8dx0bqqE/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNDRfNWM5ZDUyZTc2YjUyNTE0YTBmNzVmODhjZWMyYmM2MmQucG5n.jpg",
+      "status": "skipped",
+      "reason": "Cookware and raclette grill"
+    },
+    {
+      "page": 45,
+      "image_url": "https://imgproxy.leaflets.schwarz/7qOsietAomkzqyJJl-W_saVb5jO5aGepof0_Wvx874Y/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNDVfMmViMzAzNDcxNjUzYTM4Y2M5ODgwMjFkNjY5ZjMxMzcucG5n.jpg",
+      "status": "skipped",
+      "reason": "Kitchen appliances"
+    },
+    {
+      "page": 46,
+      "image_url": "https://imgproxy.leaflets.schwarz/WUneWT7cQX1eIHIJI6nF78dVuym9WGkPPkP9oDBGZq0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNDZfN2IxYzRmYjQwMDIwNWQ0ZDJlZmYwMTQ0YjFkOWFlNzgucG5n.jpg",
+      "status": "skipped",
+      "reason": "Home textiles and furniture"
+    },
+    {
+      "page": 47,
+      "image_url": "https://imgproxy.leaflets.schwarz/W8EdBCIqq37feoLx9vR6P5DckR-4Nm_jZQoAv4FBN1M/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNDdfOTc5M2MxOTJlOGQ4YmRkNzUyNjNmNjdiZDhiNzJhZGYucG5n.jpg",
+      "status": "skipped",
+      "reason": "Decor, lighting and TV"
+    },
+    {
+      "page": 48,
+      "image_url": "https://imgproxy.leaflets.schwarz/iCtKvdshzNBKPhKQ94eY3O0AYzZiY8TyTUPrk25zaZ8/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNDhfOWM2NGJjMjUyNGZiN2MxNDQ2YjBlYTgxMzNmZjAwZjMucG5n.jpg",
+      "status": "skipped",
+      "reason": "Bathroom accessories"
+    },
+    {
+      "page": 49,
+      "image_url": "https://imgproxy.leaflets.schwarz/-ZRnk77l3Evs3Re5cteQQB9NbVCmDibnE7bjhi2AMYk/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNDlfYjkxM2E4M2UwNDhhZTZhZjc0Y2NlOTE3NGZiNWM1ZGMucG5n.jpg",
+      "status": "skipped",
+      "reason": "Personal care and styling devices"
+    },
+    {
+      "page": 50,
+      "image_url": "https://imgproxy.leaflets.schwarz/tFBQ6OYf1ZHk0ev9K6lz7R6jwaN91g-JvgaxmKomNas/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNTBfYzMzYzkzYzNhNTdhNjllNWVjODI5YjlmNGQ3Y2UzZTQucG5n.jpg",
+      "status": "skipped",
+      "reason": "Bedding and furniture"
+    },
+    {
+      "page": 51,
+      "image_url": "https://imgproxy.leaflets.schwarz/Whyw15dX5oHXDiIqjryCl59dOcIwBI86OTFGTA3lC38/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNTFfODUxYzgzYjgyMGIzODNlNTE1MWNlMzM4NDcyNzlhYzkucG5n.jpg",
+      "status": "skipped",
+      "reason": "Bathroom furniture and bedding"
+    },
+    {
+      "page": 52,
+      "image_url": "https://imgproxy.leaflets.schwarz/d78zBBdEKFu0sT1UZNhC0aK7vKkL1HRUTiwPFkLppLY/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNTJfZmQwNDg3ZjAyYzRjYmJiMGEwZWI1YTZhNjVkNTI2YjEucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 640,
+      "seconds": 3.7
+    },
+    {
+      "page": 53,
+      "image_url": "https://imgproxy.leaflets.schwarz/0M867CTQdXY2D7KWtuOitrhbQWn0llI8G8Obd_hu_zg/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNTNfN2M3YWQ1ODY0YTY0MWI1NjE3MjlmZDcxODY2NTkzY2IucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 1011,
+      "seconds": 5.6
+    },
+    {
+      "page": 54,
+      "image_url": "https://imgproxy.leaflets.schwarz/pPZ2TeIgBbNsLASk5AYdqRdv7YAKg_FFijPF6UR0HNY/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNTRfYTQ4NTFiNTJkYTY1YzUyM2E5NTI0ZDQzNGUyM2Q3ZTkucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 1410,
+      "seconds": 7.5
+    },
+    {
+      "page": 55,
+      "image_url": "https://imgproxy.leaflets.schwarz/l_TIWl_yqBfE4X3Vxplo6m86YO0FbpYcQUggVII6HDY/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNTVfZDAyNzM5ZWMxOGU1OTM3MzcyZDc3ZTE2ZDc5OTBiODIucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 1519,
+      "seconds": 8.7
+    },
+    {
+      "page": 56,
+      "image_url": "https://imgproxy.leaflets.schwarz/hbjO6XZykfYfkgZOZuPLHdIYgHyFqhRp771aNvi_YF8/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNTZfYmM0OTM5YjZlOTFlNmZlZGQ5ZDA0OWE4MGRmNWY3NTIucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 766,
+      "seconds": 4.7
+    },
+    {
+      "page": 57,
+      "image_url": "https://imgproxy.leaflets.schwarz/aHuEtyXvziBBcB0uv1dS1r0rVemJw_dQ-Vc1VQZx2wo/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNTdfNzA3NDQ4NjZkZDc1N2Q1N2QyN2YwOTI4MjE3ZDYyODgucG5n.jpg",
+      "width": 708,
+      "height": 1200,
+      "model_sees": [
+        708,
+        1200
+      ],
+      "visual_tokens": 1118,
+      "status": "ok",
+      "input_tokens": 2175,
+      "output_tokens": 1251,
+      "seconds": 6.7
+    },
+    {
+      "page": 58,
+      "image_url": "https://imgproxy.leaflets.schwarz/3OBbRgnq7tm9nR9NPSz75YlpL35yMfkJQeroXHR0HIw/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNThfOTM3NzEwZjExYTNjZDdlZWM5OGI3ZTc2NWFkMTFmZTAucG5n.jpg",
+      "status": "skipped",
+      "reason": "Household goods and paint products"
+    },
+    {
+      "page": 59,
+      "image_url": "https://imgproxy.leaflets.schwarz/qdf1gd959W239Itv_6syNyqu9ZkzUVs7je6BFw2YCW0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNTlfZTljODRmZTMzM2JmZGY2ZmE2ZjRmZTdkYjMxYTMxOWEucG5n.jpg",
+      "status": "skipped",
+      "reason": "Household gadgets and kitchen tools"
+    },
+    {
+      "page": 60,
+      "image_url": "https://imgproxy.leaflets.schwarz/qB5Z3Aec58fiW-ZsW8WZ6XKn93iSFQobRAN-K_vofww/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjc0Y2UtMzZlOS03ODQ5LWFmNjktODUwMGI3MzAwYzVmL3BhZ2UtNjBfOTE1ZGFmNThkNzBmNjRmMzEwMmU5MzdiZTZhMGIzYTMucG5n.jpg",
+      "status": "skipped",
+      "reason": "Travel and wellness trip offers"
+    }
+  ],
+  "products": [
+    {
+      "product": "Kobe-Steak Frisches Kobe Steak",
+      "brand": "Sansibar Deluxe",
+      "price": 19.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Vom japanischen Kobe-Wagyu-Rind. Ca. 100 g, kg-Preis = 199.89",
+      "image_bbox": [
+        0,
+        0.2708,
+        0.3362,
+        0.6167
+      ],
+      "page": 1,
+      "category": "meat",
+      "product_en": "Kobe Steak Fresh Kobe Steak",
+      "product_zh_tw": "Kobe 牛排 新鮮 Kobe 牛排"
+    },
+    {
+      "product": "Pepsi Koffeinhaltig",
+      "brand": "Pepsi",
+      "price": 0.59,
+      "original_price": 1.49,
+      "discount": "-60%",
+      "detail": "Je 1,25 l zzgl. 0.25 Pfand, 1 l = 0.47",
+      "image_bbox": [
+        0.6525,
+        0.19,
+        0.8277,
+        0.4133
+      ],
+      "page": 1,
+      "category": "drinks",
+      "product_en": "Pepsi Caffeinated",
+      "product_zh_tw": "Pepsi 含咖啡因"
+    },
+    {
+      "product": "Tafelschokolade Großtafel",
+      "brand": "Milka",
+      "price": 2.49,
+      "original_price": 2.59,
+      "discount": "-50% mit Lidl Plus (-48% UVP)",
+      "detail": "Je 250/275/276/300 g, 1 kg = 10.36/9.42/9.38/8.63; mit Lidl Plus 1 kg = 9.96/9.05/9.02/8.30",
+      "image_bbox": [
+        0.3503,
+        0.2942,
+        0.6328,
+        0.5542
+      ],
+      "page": 1,
+      "category": "sweets_snacks",
+      "product_en": "Chocolate Large Bar",
+      "product_zh_tw": "巧克力大板"
+    },
+    {
+      "product": "Eis Bourbon Vanille",
+      "brand": "Mövenpick",
+      "price": 1.49,
+      "original_price": 3.99,
+      "discount": "-62%",
+      "detail": "Je 800/850/900 ml, 1 l = 1.86/1.75/1.66",
+      "image_bbox": [
+        0.6186,
+        0.4667,
+        0.9746,
+        0.6267
+      ],
+      "page": 1,
+      "category": "sweets_snacks",
+      "product_en": "Ice Cream Bourbon Vanilla",
+      "product_zh_tw": "冰淇淋 Bourbon 香草"
+    },
+    {
+      "product": "Schottischer Räucherlachs, Austern-Trilogie, Schweizer Raclette Platte",
+      "brand": "Deluxe",
+      "price": 3.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "ab 3.49",
+      "image_bbox": [
+        0.0254,
+        0.7483,
+        0.3503,
+        0.9317
+      ],
+      "page": 1,
+      "category": "other",
+      "product_en": "Scottish Smoked Salmon, Oyster Trilogy, Swiss Raclette Platter",
+      "product_zh_tw": "蘇格蘭煙燻鮭魚、牡蠣三重奏、瑞士 Raclette 拼盤"
+    },
+    {
+      "product": "Käsescheiben XXL",
+      "brand": "Leerdammer",
+      "price": 2.39,
+      "original_price": 4.99,
+      "discount": "-52% mit Lidl Plus (-44%)",
+      "detail": "Je 260/225 g; 1 kg = 10.73/12.40; mit Lidl Plus 1 kg = 9.19/10.62. Tiefpreis Garantie",
+      "image_bbox": [
+        0.5056,
+        0.7975,
+        0.6356,
+        0.8667
+      ],
+      "page": 1,
+      "category": "dairy",
+      "product_en": "Cheese slices XXL",
+      "product_zh_tw": "起司片 XXL"
+    },
+    {
+      "product": "Crema d'Oro",
+      "brand": "Dallmayr",
+      "price": 11.99,
+      "original_price": 19.99,
+      "discount": "-40%",
+      "detail": "Je 1 kg. Tiefpreis Garantie",
+      "image_bbox": [
+        0.7203,
+        0.7708,
+        0.935,
+        0.9183
+      ],
+      "page": 1,
+      "category": "drinks",
+      "product_en": "Crema d'Oro",
+      "product_zh_tw": "Crema d'Oro"
+    },
+    {
+      "product": "Dattelcherrytomaten",
+      "brand": null,
+      "price": 1.35,
+      "original_price": 1.89,
+      "discount": "-28%",
+      "detail": "Ursprung: Spanien/Marokko/Türkei, Klasse I, Je 500 g, 1 kg = 2.70",
+      "image_bbox": [
+        0.0198,
+        0.5458,
+        0.4718,
+        0.7642
+      ],
+      "page": 2,
+      "category": "vegetables",
+      "product_en": "Date cherry tomatoes",
+      "product_zh_tw": "椰棗櫻桃番茄"
+    },
+    {
+      "product": "Nektarinen",
+      "brand": null,
+      "price": 2.29,
+      "original_price": 2.99,
+      "discount": "-23%",
+      "detail": "Ursprung: Chile/Südafrika, Klasse I, Je 500 g, 1 kg = 4.58",
+      "image_bbox": [
+        0.5056,
+        0.39,
+        0.9492,
+        0.555
+      ],
+      "page": 2,
+      "category": "fruits",
+      "product_en": "Nectarines",
+      "product_zh_tw": "油桃"
+    },
+    {
+      "product": "Himbeeren",
+      "brand": null,
+      "price": 1.79,
+      "original_price": null,
+      "discount": "Aktion",
+      "detail": "Ursprung: Marokko/Portugal, Klasse I, Je 125 g, 1 kg = 14.32",
+      "image_bbox": [
+        0.5198,
+        0.6767,
+        0.9774,
+        0.83
+      ],
+      "page": 2,
+      "category": "fruits",
+      "product_en": "Raspberries",
+      "product_zh_tw": "覆盆子"
+    },
+    {
+      "product": "Datteln",
+      "brand": null,
+      "price": 9.99,
+      "original_price": 12.99,
+      "discount": "-23%",
+      "detail": "Sorte: Medjoul; Ursprung: Marokko/Ägypten/Jordanien; Klasse I; Je 1 kg",
+      "image_bbox": [
+        0.0508,
+        0.09,
+        0.339,
+        0.25
+      ],
+      "page": 3,
+      "category": "fruits",
+      "product_en": "Dates",
+      "product_zh_tw": "椰棗"
+    },
+    {
+      "product": "Litschi, lose",
+      "brand": null,
+      "price": 0.49,
+      "original_price": 0.99,
+      "discount": "-50%",
+      "detail": "100-g-Preis; Ursprung: Madagaskar",
+      "image_bbox": [
+        0.3559,
+        0.1,
+        0.6638,
+        0.2433
+      ],
+      "page": 3,
+      "category": "fruits",
+      "product_en": "Lychees, loose",
+      "product_zh_tw": "荔枝，散裝"
+    },
+    {
+      "product": "Rote Honigpomelo",
+      "brand": null,
+      "price": 1.79,
+      "original_price": 1.99,
+      "discount": "Mit Lidl Plus Aktion",
+      "detail": "Ursprung: China; Klasse I; Aktion 1.99; Lidl Plus Preis 1.79 (kg-Preis)",
+      "image_bbox": [
+        0.0311,
+        0.3983,
+        0.3192,
+        0.5458
+      ],
+      "page": 3,
+      "category": "fruits",
+      "product_en": "Red Honey Pomelo",
+      "product_zh_tw": "紅色蜂蜜柚"
+    },
+    {
+      "product": "Zitronen",
+      "brand": null,
+      "price": 0.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Ursprung: Spanien/Italien; Klasse I; Je 500 g; 1 kg = 1.98",
+      "image_bbox": [
+        0.3672,
+        0.3875,
+        0.6667,
+        0.5458
+      ],
+      "page": 3,
+      "category": "fruits",
+      "product_en": "Lemons",
+      "product_zh_tw": "檸檬"
+    },
+    {
+      "product": "Feldsalat",
+      "brand": null,
+      "price": 0.95,
+      "original_price": 1.19,
+      "discount": "-20%",
+      "detail": "Mit Lidl Plus; Ursprung: Italien/Frankreich; Klasse I; Je 150 g; 1 kg = 6.33; Normalpreis: 1.19; 1 kg = 7.93",
+      "image_bbox": [
+        0.2119,
+        0.7208,
+        0.6667,
+        0.9417
+      ],
+      "page": 3,
+      "category": "vegetables",
+      "product_en": "Lamb's lettuce",
+      "product_zh_tw": "羊耳菜"
+    },
+    {
+      "product": "Weihnachtsstrauß",
+      "brand": null,
+      "price": 8.99,
+      "original_price": 9.99,
+      "discount": "-10%",
+      "detail": "Versch. Varianten; Je Strauß; Mit Lidl Plus; Erhältlich ab Mi. 23.12.",
+      "image_bbox": [
+        0.7698,
+        0.0733,
+        0.9718,
+        0.2
+      ],
+      "page": 3,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Glücksfeder",
+      "brand": null,
+      "price": 3.99,
+      "original_price": 4.99,
+      "discount": "-20%",
+      "detail": "Höhe (inkl. Topf): ca. 42–46 cm; Ø = 12 cm; Je Topf; Mit Lidl Plus; Für drinnen",
+      "image_bbox": [
+        0.7853,
+        0.285,
+        0.9718,
+        0.4375
+      ],
+      "page": 3,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Grünpflanze in Schwarz-Weiß-Keramik",
+      "brand": null,
+      "price": 7.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten; Gesamthöhe: ca. 40–52 cm; Ø = 12 cm; Je Stück; Für drinnen",
+      "image_bbox": [
+        0.6638,
+        0.5117,
+        0.8616,
+        0.715
+      ],
+      "page": 3,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Schmetterlingsorchidee",
+      "brand": null,
+      "price": 6.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Farben; 2-Trieber; Höhe (inkl. Topf): ca. 65 cm; Ø = 12 cm; Je Topf; Für drinnen",
+      "image_bbox": [
+        0.661,
+        0.7183,
+        0.8588,
+        0.9208
+      ],
+      "page": 3,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Ananas, lose",
+      "brand": null,
+      "price": 1.29,
+      "original_price": 1.49,
+      "discount": "-13%",
+      "detail": "Mit Lidl Plus; Ursprung: Costa Rica/Ecuador; Klasse I; Normalpreis: 1.49",
+      "image_bbox": [
+        0.3573,
+        0.0567,
+        0.6441,
+        0.2767
+      ],
+      "page": 4,
+      "category": "fruits",
+      "product_en": "Pineapple, loose",
+      "product_zh_tw": "鳳梨，散裝"
+    },
+    {
+      "product": "Galiamelone",
+      "brand": null,
+      "price": 1.99,
+      "original_price": null,
+      "discount": "Aktion",
+      "detail": "Ursprung: Brasilien/Costa Rica; Klasse I; kg-Preis",
+      "image_bbox": [
+        0.6596,
+        0.0667,
+        1,
+        0.2933
+      ],
+      "page": 4,
+      "category": "fruits",
+      "product_en": "Galia melon",
+      "product_zh_tw": "Galia 甜瓜"
+    },
+    {
+      "product": "Grenoble Walnüsse, lose",
+      "brand": null,
+      "price": 0.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "100-g-Preis; Ursprung: Frankreich; Klasse I",
+      "image_bbox": [
+        0.3644,
+        0.4133,
+        0.6525,
+        0.5683
+      ],
+      "page": 4,
+      "category": "sweets_snacks",
+      "product_en": "Grenoble walnuts, loose",
+      "product_zh_tw": "Grenoble 核桃，散裝"
+    },
+    {
+      "product": "Dunkle, kernlose Trauben",
+      "brand": null,
+      "price": 2.19,
+      "original_price": null,
+      "discount": null,
+      "detail": "500 g; Ursprung: Südafrika/Brasilien/Peru; Klasse I; Je 500 g; 1 kg = 4.38",
+      "image_bbox": [
+        0.6808,
+        0.405,
+        1,
+        0.575
+      ],
+      "page": 4,
+      "category": "fruits",
+      "product_en": "Dark, seedless grapes",
+      "product_zh_tw": "深色無籽葡萄"
+    },
+    {
+      "product": "Romatomaten",
+      "brand": null,
+      "price": 0.99,
+      "original_price": 1.39,
+      "discount": "-28%",
+      "detail": "500 g; Ursprung: Spanien/Belgien; Klasse I; Je 500 g; 1 kg = 1.98",
+      "image_bbox": [
+        0.3475,
+        0.6983,
+        0.6723,
+        0.8217
+      ],
+      "page": 4,
+      "category": "vegetables",
+      "product_en": "Roma tomatoes",
+      "product_zh_tw": "羅馬番茄"
+    },
+    {
+      "product": "Bauerngurken",
+      "brand": null,
+      "price": 2.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "750 g; Ursprung: Spanien/Marokko; Klasse I; Je 750 g; 1 kg = 3.32",
+      "image_bbox": [
+        0.6751,
+        0.715,
+        1,
+        0.85
+      ],
+      "page": 4,
+      "category": "vegetables",
+      "product_en": "Farm Cucumbers",
+      "product_zh_tw": "農家黃瓜"
+    },
+    {
+      "product": "Bicolor Brioche Croissant",
+      "brand": "Deluxe",
+      "price": 0.99,
+      "original_price": null,
+      "discount": "Aktion",
+      "detail": "Mit Himbeerfüllung. Je Stück",
+      "image_bbox": [
+        0.209,
+        0.08,
+        0.7627,
+        0.3233
+      ],
+      "page": 12,
+      "category": "bread",
+      "product_en": "Bicolor Brioche Croissant",
+      "product_zh_tw": "雙色 Brioche 可頌"
+    },
+    {
+      "product": "Weihnachtssterne",
+      "brand": null,
+      "price": 2.99,
+      "original_price": null,
+      "discount": "4er-Pack",
+      "detail": "Berliner mit Füllung. Je 4x 78 g; 1 kg = 9.58",
+      "image_bbox": [
+        0.0311,
+        0.3417,
+        0.4661,
+        0.4917
+      ],
+      "page": 12,
+      "category": "bread",
+      "product_en": "Christmas Stars",
+      "product_zh_tw": "聖誕星星"
+    },
+    {
+      "product": "Apfeltasche",
+      "brand": null,
+      "price": 1.38,
+      "original_price": 2.07,
+      "discount": "3 für 2 mit Lidl Plus",
+      "detail": "Je 3 Stück; Entspricht -.46/Stk. beim Kauf von 3 Stk.; Normalpreis: 2.07",
+      "image_bbox": [
+        0.5692,
+        0.3642,
+        0.8729,
+        0.4917
+      ],
+      "page": 12,
+      "category": "bread",
+      "product_en": "Apple turnover",
+      "product_zh_tw": "蘋果酥餅"
+    },
+    {
+      "product": "Partykranz",
+      "brand": null,
+      "price": 1.49,
+      "original_price": null,
+      "discount": "Aktion",
+      "detail": "Mit Körnern. Je 375 g; 1 kg = 3.97",
+      "image_bbox": [
+        0.0734,
+        0.56,
+        0.4068,
+        0.6933
+      ],
+      "page": 12,
+      "category": "bread",
+      "product_en": "Party Wreath",
+      "product_zh_tw": "派對花環"
+    },
+    {
+      "product": "Käselaugenstange",
+      "brand": null,
+      "price": 1.18,
+      "original_price": 1.77,
+      "discount": "3 für 2",
+      "detail": "Je 3 Stück. Entspricht -.40/Stk. beim Kauf von 3 Stk.",
+      "image_bbox": [
+        0.5847,
+        0.5567,
+        0.8927,
+        0.6733
+      ],
+      "page": 12,
+      "category": "bread",
+      "product_en": "Cheese pretzel stick",
+      "product_zh_tw": "起司鹼水條"
+    },
+    {
+      "product": "Bauernbaguette",
+      "brand": null,
+      "price": 0.59,
+      "original_price": 0.79,
+      "discount": "-25% mit Lidl Plus",
+      "detail": "Je 300 g; 1 kg = 1.97. Normalpreis: 0.79; 1 kg = 2.63",
+      "image_bbox": [
+        0.0311,
+        0.76,
+        0.8955,
+        0.9167
+      ],
+      "page": 12,
+      "category": "bread",
+      "product_en": "Farm Baguette",
+      "product_zh_tw": "農家長棍麵包"
+    },
+    {
+      "product": "Frisches Kobe Steak",
+      "brand": "Sansibar Deluxe",
+      "price": 19.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Vom japanischen Kobe-Wagyu-Rind. Ca. 100 g; kg-Preis = 199.89; Qualitätsstufe A5",
+      "image_bbox": [
+        0.2895,
+        0.1167,
+        0.8475,
+        0.3333
+      ],
+      "page": 13,
+      "category": "meat",
+      "product_en": "Fresh Kobe Steak",
+      "product_zh_tw": "新鮮 Kobe 牛排"
+    },
+    {
+      "product": "Lammlachse",
+      "brand": "Deluxe",
+      "price": 8.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Vom australischen Merino-Lamm. Ca. 243 g; kg-Preis = 36.99",
+      "image_bbox": [
+        0.1102,
+        0.365,
+        0.4181,
+        0.4667
+      ],
+      "page": 13,
+      "category": "meat",
+      "product_en": "Lamb Loins",
+      "product_zh_tw": "羊里肌"
+    },
+    {
+      "product": "Frische Hähnchenoberkeulen",
+      "brand": "Metzgerfrisch",
+      "price": 2.22,
+      "original_price": 3.49,
+      "discount": "-36% mit Lidl Plus",
+      "detail": "HKL A. Je 600 g; 1 kg = 3.70; Normalpreis: 3.49; 1 kg = 5.82",
+      "image_bbox": [
+        0.5904,
+        0.365,
+        0.8814,
+        0.4767
+      ],
+      "page": 13,
+      "category": "meat",
+      "product_en": "Fresh chicken upper legs",
+      "product_zh_tw": "新鮮雞腿上段"
+    },
+    {
+      "product": "Frische Hähnchen-Brustfilets",
+      "brand": "Metzgerfrisch",
+      "price": 4.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "Teilstücke. Je 600 g; 1 kg = 7.98",
+      "image_bbox": [
+        0.113,
+        0.5608,
+        0.3842,
+        0.6542
+      ],
+      "page": 13,
+      "category": "meat",
+      "product_en": "Fresh chicken breast fillets",
+      "product_zh_tw": "新鮮雞胸肉排"
+    },
+    {
+      "product": "Frische Festtags-Pute",
+      "brand": "Metzgerfrisch",
+      "price": 6.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "HKL A. Ca. 3-4 kg",
+      "image_bbox": [
+        0.5932,
+        0.5542,
+        0.8842,
+        0.675
+      ],
+      "page": 13,
+      "category": "meat",
+      "product_en": "Fresh Festive Turkey",
+      "product_zh_tw": "新鮮節慶火雞"
+    },
+    {
+      "product": "Norwegische Lachsseite",
+      "brand": null,
+      "price": 12.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Mit Haut. Aufgetaut. Ca. 1 kg; Tiefpreis Garantie",
+      "image_bbox": [
+        0.3362,
+        0.7583,
+        0.6638,
+        0.835
+      ],
+      "page": 13,
+      "category": "seafood",
+      "product_en": "Norwegian Salmon Side",
+      "product_zh_tw": "挪威鮭魚側切"
+    },
+    {
+      "product": "Ganze Lachsforelle",
+      "brand": "Fischerstolz",
+      "price": 4.99,
+      "original_price": 7.7,
+      "discount": "-35% mit Lidl Plus",
+      "detail": "Ausgenommen, küchenfertig. Ca. 642 g; kg-Preis = 7.77; Normalpreis: 11.99/kg; Frischer Fisch, nie gefroren",
+      "image_bbox": [
+        0.798,
+        0.7542,
+        1,
+        0.8517
+      ],
+      "page": 13,
+      "category": "seafood",
+      "product_en": "Whole Salmon Trout",
+      "product_zh_tw": "整條鮭鱒魚"
+    },
+    {
+      "product": "Gold",
+      "brand": "Nescafé",
+      "price": 5.79,
+      "original_price": 11.99,
+      "discount": "-51%",
+      "detail": "Versch. Sorten. Je 200 g. 1 kg = 28.95. Im Aufsteller. Tiefpreis Garantie",
+      "image_bbox": [
+        0.1412,
+        0.3358,
+        0.5113,
+        0.5842
+      ],
+      "page": 14,
+      "category": "drinks",
+      "product_en": "Gold",
+      "product_zh_tw": "金"
+    },
+    {
+      "product": "Naturelle",
+      "brand": "Volvic",
+      "price": 0.49,
+      "original_price": 1.35,
+      "discount": "-63%",
+      "detail": "Je 1,5 l, zzgl. 0.25 Pfand. 1 l = 0.39. 1,5 Liter. Mit Lidl Plus -63% 0.49. Regulär -56% 0.59. Tiefpreis Garantie",
+      "image_bbox": [
+        0.7246,
+        0.31,
+        0.9153,
+        0.575
+      ],
+      "page": 14,
+      "category": "drinks",
+      "product_en": "Natural",
+      "product_zh_tw": "天然"
+    },
+    {
+      "product": "Carré Gourmet/Snack",
+      "brand": "Président",
+      "price": 1.99,
+      "original_price": 3.29,
+      "discount": "-39%",
+      "detail": "Versch. Sorten. Gekühlt. Je 180/200 g. 1 kg = 11.06/9.95. UVP 3.29. Tiefpreis Garantie",
+      "image_bbox": [
+        0.1879,
+        0.6417,
+        0.4774,
+        0.8583
+      ],
+      "page": 14,
+      "category": "dairy",
+      "product_en": "Carré Gourmet/Snack",
+      "product_zh_tw": "Carré 美食/點心"
+    },
+    {
+      "product": "Collezione",
+      "brand": "Barilla",
+      "price": 1.11,
+      "original_price": 2.49,
+      "discount": "-55%",
+      "detail": "Versch. Sorten. Je 500 g. 1 kg = 2.58. UVP 2.49. Mit Lidl Plus -55% 1.11. Regulär -48% 1.29. 1 kg = 2.22. Tiefpreis Garantie",
+      "image_bbox": [
+        0.6653,
+        0.6375,
+        0.8616,
+        0.8208
+      ],
+      "page": 14,
+      "category": "pantry",
+      "product_en": "Collezione",
+      "product_zh_tw": "Collezione"
+    },
+    {
+      "product": "Choc Berries Balls",
+      "brand": "Boujee",
+      "price": 2.99,
+      "original_price": null,
+      "discount": "Aktion",
+      "detail": "Versch. Sorten. Tiefgefroren. Je 140 g; 1 kg = 21.36",
+      "image_bbox": [
+        0.0311,
+        0.07,
+        0.3644,
+        0.1983
+      ],
+      "page": 15,
+      "category": "sweets_snacks",
+      "product_en": "Chocolate Berries Balls",
+      "product_zh_tw": "巧克力莓果球"
+    },
+    {
+      "product": "Meistertorte",
+      "brand": "Conditorei Coppenrath & Wiese",
+      "price": 6.49,
+      "original_price": 8.99,
+      "discount": "-27%",
+      "detail": "Versch. Sorten. Tiefgefroren. Je 600/605/620/640/650/800/1100/1200 g; 1 kg = 10.82/10.73/10.47/10.14/9.98/8.11/5.90/5.41",
+      "image_bbox": [
+        0.459,
+        0.07,
+        0.6808,
+        0.1933
+      ],
+      "page": 15,
+      "category": "bread",
+      "product_en": "Master Cake",
+      "product_zh_tw": "大師蛋糕"
+    },
+    {
+      "product": "Bistro Baguette",
+      "brand": "Dr. Oetker",
+      "price": 2.79,
+      "original_price": 4.38,
+      "discount": "-36%",
+      "detail": "4 Stück. Versch. Sorten. Tiefgefroren. Je 500 g; 1 kg = 5.58. Normalpreis: 4.38; 1 kg = 8.76. Mit Lidl Plus",
+      "image_bbox": [
+        0.7175,
+        0.0733,
+        0.9746,
+        0.1667
+      ],
+      "page": 15,
+      "category": "instant_food",
+      "product_en": "Bistro Baguette",
+      "product_zh_tw": "Bistro 法棍"
+    },
+    {
+      "product": "Original 1-2-3 Frites",
+      "brand": "McCain",
+      "price": 2.99,
+      "original_price": 4.89,
+      "discount": "-38%",
+      "detail": "Tiefgefroren. Je 1,5 kg; 1 kg = 1.99",
+      "image_bbox": [
+        0.0678,
+        0.2708,
+        0.2726,
+        0.4167
+      ],
+      "page": 15,
+      "category": "instant_food",
+      "product_en": "Original 1-2-3 Fries",
+      "product_zh_tw": "Original 1-2-3 薯條"
+    },
+    {
+      "product": "Energy Drink",
+      "brand": "Rockstar",
+      "price": 0.88,
+      "original_price": 1.49,
+      "discount": "-40%",
+      "detail": "Im Aufsteller. Versch. Sorten. Taurin- und koffeinhaltig. Je 0,5 l zzgl. 0.25 Pfand; 1 l = 1.76",
+      "image_bbox": [
+        0.3531,
+        0.2917,
+        0.5198,
+        0.4875
+      ],
+      "page": 15,
+      "category": "drinks",
+      "product_en": "Energy Drink",
+      "product_zh_tw": "能量飲料"
+    },
+    {
+      "product": "Maultaschen",
+      "brand": "Bürger",
+      "price": 1.69,
+      "original_price": 2.29,
+      "discount": "-26%",
+      "detail": "Versch. Sorten. Gekühlt. Je 300/360 g; 1 kg = 5.63/4.69. Normalpreis: 2.29; 1 kg = 7.63/6.36. Mit Lidl Plus",
+      "image_bbox": [
+        0.7627,
+        0.2767,
+        0.9718,
+        0.3833
+      ],
+      "page": 15,
+      "category": "instant_food",
+      "product_en": "Maultaschen",
+      "product_zh_tw": "Maultaschen"
+    },
+    {
+      "product": "Red Label Blended Scotch Whisky",
+      "brand": "Johnnie Walker",
+      "price": 10.99,
+      "original_price": 15.99,
+      "discount": "-31%",
+      "detail": "Im Aufsteller. 40 % vol. Je 0,7 l; 1 l = 15.70",
+      "image_bbox": [
+        0.0424,
+        0.5108,
+        0.1582,
+        0.6475
+      ],
+      "page": 15,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Tennessee Whiskey/Liqueur",
+      "brand": "Jack Daniel's",
+      "price": 15.99,
+      "original_price": 19.99,
+      "discount": "-20%",
+      "detail": "Im Aufsteller. 40/35 % vol. Versch. Sorten. Je 0,7 l; 1 l = 22.84",
+      "image_bbox": [
+        0.3531,
+        0.5108,
+        0.541,
+        0.6875
+      ],
+      "page": 15,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Walter Popps Beilagensalat",
+      "brand": "Popp",
+      "price": 1.49,
+      "original_price": 2.49,
+      "discount": "-40%",
+      "detail": "Versch. Sorten. Gekühlt. Je 400 g; 1 kg = 3.73. Normalpreis: 2.49; 1 kg = 6.23. Mit Lidl Plus",
+      "image_bbox": [
+        0.7302,
+        0.5108,
+        0.9746,
+        0.6042
+      ],
+      "page": 15,
+      "category": "vegetables",
+      "product_en": "Walter Popps side salad",
+      "product_zh_tw": "Walter Popps 配菜沙拉"
+    },
+    {
+      "product": "Bailey's",
+      "brand": "Bailey's",
+      "price": 9.99,
+      "original_price": 13.99,
+      "discount": "-28%",
+      "detail": "Im Aufsteller. 17 % vol. Je 0,7/0,5 l; 1 l = 14.27/19.98",
+      "image_bbox": [
+        0.0537,
+        0.7333,
+        0.2684,
+        0.8917
+      ],
+      "page": 15,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Ouzo 12",
+      "brand": "Ouzo 12",
+      "price": 9.99,
+      "original_price": 11.99,
+      "discount": "-16%",
+      "detail": "36/38 % vol. Versch. Sorten. Je 0,7 l; 1 l = 14.27",
+      "image_bbox": [
+        0.5085,
+        0.7292,
+        0.6299,
+        0.85
+      ],
+      "page": 15,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Ouzo 12 (Mit Lidl Plus)",
+      "brand": "Ouzo 12",
+      "price": 8.99,
+      "original_price": 9.99,
+      "discount": "-25%",
+      "detail": "Mit Lidl Plus; 1 l = 12.84",
+      "image_bbox": [
+        0.5085,
+        0.7292,
+        0.6299,
+        0.85
+      ],
+      "page": 15,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Veganes/Vegetarisches Sortiment",
+      "brand": "Rügenwalder",
+      "price": 2.49,
+      "original_price": 3.29,
+      "discount": "-24%",
+      "detail": "Versch. Sorten. Gekühlt. Je 180/190/200 g; 1 kg = 13.83/13.11/12.45; Normalpreis: 3.29; 1 kg = 18.28/17.32/16.45. Mit Lidl Plus",
+      "image_bbox": [
+        0.8051,
+        0.7333,
+        0.9774,
+        0.8625
+      ],
+      "page": 15,
+      "category": "meat",
+      "product_en": "Vegan/Vegetarian Assortment",
+      "product_zh_tw": "純素/素食 系列"
+    },
+    {
+      "product": "Sekt",
+      "brand": "Rotkäppchen",
+      "price": 2.39,
+      "original_price": 4.99,
+      "discount": "-52%",
+      "detail": "Versch. Sorten. Je 0,75 l. 1 l = 3.19. Tiefpreis Garantie",
+      "image_bbox": [
+        0.202,
+        0.3133,
+        0.4605,
+        0.58
+      ],
+      "page": 16,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Der Große Joghurt",
+      "brand": "Bauer",
+      "price": 0.35,
+      "original_price": 0.99,
+      "discount": "-64%",
+      "detail": "Versch. Sorten. Gekühlt. Je 250/225 g. 1 kg = 1.40/1.56. Tiefpreis Garantie",
+      "image_bbox": [
+        0.5904,
+        0.355,
+        0.9718,
+        0.6083
+      ],
+      "page": 16,
+      "category": "dairy",
+      "product_en": "The Large Yogurt",
+      "product_zh_tw": "大型優格"
+    },
+    {
+      "product": "Coffee Pads XXL",
+      "brand": "Senseo",
+      "price": 5.55,
+      "original_price": 9.19,
+      "discount": "-39%",
+      "detail": "Versch. Sorten. Je 333 g. 1 kg = 16.67. Im Aufsteller. Tiefpreis Garantie",
+      "image_bbox": [
+        0.1624,
+        0.6533,
+        0.4816,
+        0.8617
+      ],
+      "page": 16,
+      "category": "drinks",
+      "product_en": "Coffee Pads XXL",
+      "product_zh_tw": "咖啡 Pads XXL"
+    },
+    {
+      "product": "Waschmittel",
+      "brand": "Ariel",
+      "price": 18.88,
+      "original_price": 29.99,
+      "discount": "-37%",
+      "detail": "Pods, Pulver oder Flüssig. Je 54/82/100/111 Waschladungen; 1 WL = 0.35/0.24/0.19/0.18. Kaufe 2 und spare 4€ (2 Ariel-Artikel für 33.76 statt 37.76, Einzelpreis: 16.88). Tiefpreis Garantie",
+      "image_bbox": [
+        0.5339,
+        0.6767,
+        0.8475,
+        0.7983
+      ],
+      "page": 16,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Viennetta Eis",
+      "brand": "Langnese",
+      "price": 1.69,
+      "original_price": 2.99,
+      "discount": "-43%",
+      "detail": "Versch. Sorten. Tiefgefroren. Je 650 ml; 1 l = 2.60",
+      "image_bbox": [
+        0.0311,
+        0.0475,
+        0.322,
+        0.195
+      ],
+      "page": 17,
+      "category": "sweets_snacks",
+      "product_en": "Viennetta Ice Cream",
+      "product_zh_tw": "Viennetta 冰淇淋"
+    },
+    {
+      "product": "Mini Cake",
+      "brand": "Boujee",
+      "price": 3.99,
+      "original_price": null,
+      "discount": "Aktion",
+      "detail": "Versch. Sorten. Tiefgefroren. Je 110 g; 1 kg = 36.27",
+      "image_bbox": [
+        0.3559,
+        0.0458,
+        0.6794,
+        0.19
+      ],
+      "page": 17,
+      "category": "sweets_snacks",
+      "product_en": "Mini Cake",
+      "product_zh_tw": "迷你蛋糕"
+    },
+    {
+      "product": "Fertiggericht",
+      "brand": "Iglo",
+      "price": 2.99,
+      "original_price": 3.99,
+      "discount": "-25%",
+      "detail": "Versch. Sorten. Tiefgefroren. Je 425/450 g; 1 kg = 7.04/6.64",
+      "image_bbox": [
+        0.6822,
+        0.0708,
+        0.9746,
+        0.1933
+      ],
+      "page": 17,
+      "category": "instant_food",
+      "product_en": "Ready Meal",
+      "product_zh_tw": "即食餐點"
+    },
+    {
+      "product": "Schafkäse/Ziegenkäse",
+      "brand": "Gazi",
+      "price": 4.99,
+      "original_price": 9.79,
+      "discount": "-49%",
+      "detail": "Mind. 50 % Fett i.Tr. In Salzlake. Gekühlt. Je 750 g; Abtropfgewicht: 400 g; 1 kg = 12.48",
+      "image_bbox": [
+        0.1243,
+        0.2908,
+        0.3432,
+        0.4208
+      ],
+      "page": 17,
+      "category": "dairy",
+      "product_en": "Sheep Cheese/Goat Cheese",
+      "product_zh_tw": "羊起司/山羊起司"
+    },
+    {
+      "product": "Schokolade/Yogurette",
+      "brand": "Kinder",
+      "price": 1.29,
+      "original_price": 1.69,
+      "discount": "-23%",
+      "detail": "Je 100 g; 1 kg = 12.90",
+      "image_bbox": [
+        0.3588,
+        0.2908,
+        0.6808,
+        0.4208
+      ],
+      "page": 17,
+      "category": "sweets_snacks",
+      "product_en": "Chocolate/Yogurette",
+      "product_zh_tw": "巧克力/Yogurette"
+    },
+    {
+      "product": "Happy Hippo",
+      "brand": "Kinder",
+      "price": 1.99,
+      "original_price": 2.39,
+      "discount": "-16%",
+      "detail": "Versch. Sorten. Je 103,5 g; 1 kg = 19.23; 5 Stück",
+      "image_bbox": [
+        0.7161,
+        0.2908,
+        0.9718,
+        0.4183
+      ],
+      "page": 17,
+      "category": "sweets_snacks",
+      "product_en": "Happy Hippo",
+      "product_zh_tw": "Happy Hippo"
+    },
+    {
+      "product": "Schoko-Bons",
+      "brand": "Kinder",
+      "price": 3.29,
+      "original_price": 3.99,
+      "discount": "-17%",
+      "detail": "Je 200 g; 1 kg = 16.45",
+      "image_bbox": [
+        0.0664,
+        0.5133,
+        0.3475,
+        0.655
+      ],
+      "page": 17,
+      "category": "sweets_snacks",
+      "product_en": "Chocolate Bons",
+      "product_zh_tw": "巧克力 Bons"
+    },
+    {
+      "product": "Crispy",
+      "brand": "Kinder",
+      "price": 2.99,
+      "original_price": 3.49,
+      "discount": "-14%",
+      "detail": "Je 170 g; 1 kg = 17.59; 5er-Pack",
+      "image_bbox": [
+        0.3559,
+        0.5267,
+        0.6808,
+        0.6375
+      ],
+      "page": 17,
+      "category": "sweets_snacks",
+      "product_en": "Crispy",
+      "product_zh_tw": "Crispy"
+    },
+    {
+      "product": "MMMAX",
+      "brand": "Milka",
+      "price": 1.99,
+      "original_price": null,
+      "discount": "Aktion",
+      "detail": "Versch. Sorten. Je 135/138 g; 1 kg = 14.74/14.42; Im Aufsteller",
+      "image_bbox": [
+        0.6808,
+        0.5333,
+        0.9746,
+        0.65
+      ],
+      "page": 17,
+      "category": "sweets_snacks",
+      "product_en": "MMMAX",
+      "product_zh_tw": "MMMAX"
+    },
+    {
+      "product": "Müllermilch",
+      "brand": "Müller",
+      "price": 0.79,
+      "original_price": 1.49,
+      "discount": "-46%",
+      "detail": "Versch. Sorten. Gekühlt. Je 400 ml zzgl. 0.25 Pfand; 1 l = 1.98. Mit Lidl Plus: 0.69 (-53%)",
+      "image_bbox": [
+        0.1469,
+        0.735,
+        0.3362,
+        0.8667
+      ],
+      "page": 17,
+      "category": "dairy",
+      "product_en": "Müllermilch",
+      "product_zh_tw": "Müllermilch"
+    },
+    {
+      "product": "Trinkgenuss",
+      "brand": "Granini",
+      "price": 1.69,
+      "original_price": 2.69,
+      "discount": "-37%",
+      "detail": "Versch. Sorten. Je 1 l zzgl. 0.25 Pfand",
+      "image_bbox": [
+        0.3531,
+        0.7367,
+        0.4774,
+        0.9267
+      ],
+      "page": 17,
+      "category": "drinks",
+      "product_en": "Trinkgenuss",
+      "product_zh_tw": "Trinkgenuss"
+    },
+    {
+      "product": "Soft Toilettenpapier",
+      "brand": "Floralys",
+      "price": 7.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "3-lagig. Je 20x 220 Blatt; 20 Rollen",
+      "image_bbox": [
+        0.7175,
+        0.76,
+        0.9718,
+        0.8717
+      ],
+      "page": 17,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Fischstäbchen XXL",
+      "brand": "Nordsee",
+      "price": 4.99,
+      "original_price": 5.99,
+      "discount": "-16%",
+      "detail": "900 g, Tiefgefroren. Je 900 g, 1 kg = 5.54",
+      "image_bbox": [
+        0.3545,
+        0.0725,
+        0.6455,
+        0.1667
+      ],
+      "page": 18,
+      "category": "instant_food",
+      "product_en": "Fish Sticks XXL",
+      "product_zh_tw": "魚條 XXL"
+    },
+    {
+      "product": "Knusper Kroketten",
+      "brand": "Harvest Basket",
+      "price": 2.49,
+      "original_price": null,
+      "discount": "-21%",
+      "detail": "Tiefgefroren. Je 1.5 kg; 1 kg = 1.66. Standardpackung: 750 g",
+      "image_bbox": [
+        0.7698,
+        0.0683,
+        0.9322,
+        0.1958
+      ],
+      "page": 18,
+      "category": "instant_food",
+      "product_en": "Crunchy Croquettes",
+      "product_zh_tw": "酥脆可樂餅"
+    },
+    {
+      "product": "Brotaufstrich",
+      "brand": "Popp",
+      "price": 1.89,
+      "original_price": null,
+      "discount": "-40%",
+      "detail": "250 g, Versch. Sorten. Gekühlt. Je 250 g, 1 kg = 7.56. Standardpackung: 150 g",
+      "image_bbox": [
+        0.0311,
+        0.2967,
+        0.3333,
+        0.4267
+      ],
+      "page": 18,
+      "category": "pantry",
+      "product_en": "Bread Spread",
+      "product_zh_tw": "麵包抹醬"
+    },
+    {
+      "product": "Frischkäse XXL",
+      "brand": "Exquisa",
+      "price": 1.59,
+      "original_price": null,
+      "discount": "-43%",
+      "detail": "300 g, Versch. Sorten. Gekühlt. Je 300 g, 1 kg = 5.30. Standardpackung: 200 g",
+      "image_bbox": [
+        0.3545,
+        0.3058,
+        0.637,
+        0.4267
+      ],
+      "page": 18,
+      "category": "dairy",
+      "product_en": "Cream Cheese XXL",
+      "product_zh_tw": "奶油起司 XXL"
+    },
+    {
+      "product": "Mascarpone",
+      "brand": "Milbona",
+      "price": 2.79,
+      "original_price": null,
+      "discount": "-22%",
+      "detail": "Gekühlt. Je 500 g; 1 kg = 5.58. Standardpackung: 250 g",
+      "image_bbox": [
+        0.7218,
+        0.28,
+        0.9393,
+        0.4183
+      ],
+      "page": 18,
+      "category": "dairy",
+      "product_en": "Mascarpone",
+      "product_zh_tw": "馬斯卡彭起司"
+    },
+    {
+      "product": "Milchschnitte/Pingui",
+      "brand": "Kinder",
+      "price": 2.39,
+      "original_price": null,
+      "discount": null,
+      "detail": "7/6er-Pack. Gekühlt. Je 180/196 g; 1 kg = 13.28/12.19",
+      "image_bbox": [
+        0.0282,
+        0.5108,
+        0.3418,
+        0.64
+      ],
+      "page": 18,
+      "category": "sweets_snacks",
+      "product_en": "Milchschnitte/Pingui",
+      "product_zh_tw": "Milchschnitte/Pingui"
+    },
+    {
+      "product": "Country",
+      "brand": "Kinder",
+      "price": 4.89,
+      "original_price": null,
+      "discount": "-16%",
+      "detail": "16er-Pack. Je 376 g; 1 kg = 13.01. Standardpackung: 211,5 g",
+      "image_bbox": [
+        0.3545,
+        0.5167,
+        0.6667,
+        0.6458
+      ],
+      "page": 18,
+      "category": "sweets_snacks",
+      "product_en": "Country",
+      "product_zh_tw": "Country"
+    },
+    {
+      "product": "Peanut",
+      "brand": "M&M'S",
+      "price": 3.99,
+      "original_price": 4.99,
+      "discount": "-20%",
+      "detail": "363 g. Je 363 g, 1 kg = 10.99",
+      "image_bbox": [
+        0.6992,
+        0.5308,
+        0.9718,
+        0.6583
+      ],
+      "page": 18,
+      "category": "sweets_snacks",
+      "product_en": "Peanut",
+      "product_zh_tw": "花生"
+    },
+    {
+      "product": "Twix",
+      "brand": "Twix",
+      "price": 4.44,
+      "original_price": 6.49,
+      "discount": "-31%",
+      "detail": "Versch. Sorten. Je 500/460 g; 1 kg = 8.88/9.65. Mit Lidl Plus 3.99 (-38%), 10er-Pack, 1 kg = 8.87/8.67",
+      "image_bbox": [
+        0.0311,
+        0.7275,
+        0.339,
+        0.7958
+      ],
+      "page": 18,
+      "category": "sweets_snacks",
+      "product_en": "Twix",
+      "product_zh_tw": "Twix"
+    },
+    {
+      "product": "Haltbare fettarme Milch",
+      "brand": "Milbona",
+      "price": 8,
+      "original_price": 10.2,
+      "discount": null,
+      "detail": "12 für 8.00. 1,5 % Fett. Je 12x 1 l; 1 l = -.67. Entspricht -.67/Stk. beim Kauf von 12 Stk.",
+      "image_bbox": [
+        0.4661,
+        0.7442,
+        0.661,
+        0.8667
+      ],
+      "page": 18,
+      "category": "dairy",
+      "product_en": "Long-life low-fat milk",
+      "product_zh_tw": "長效保存低脂牛奶"
+    },
+    {
+      "product": "Coca-Cola",
+      "brand": "Coca-Cola",
+      "price": 9.99,
+      "original_price": null,
+      "discount": "-39%",
+      "detail": "12er-Pack. Koffeinhaltig. Versch. Sorten. Je 12x 0,5 l zzgl. 3.00 Pfand; 1 l = 1.67. Standardpackung: 0,5 l",
+      "image_bbox": [
+        0.685,
+        0.7667,
+        0.9774,
+        0.8667
+      ],
+      "page": 18,
+      "category": "drinks",
+      "product_en": "Coca-Cola",
+      "product_zh_tw": "可口可樂"
+    },
+    {
+      "product": "Air Fryer Pizza",
+      "brand": "Fryzza",
+      "price": 2.99,
+      "original_price": 3.99,
+      "discount": "-25%",
+      "detail": "Versch. Sorten. Tiefgefroren. Je 260/320/340 g. 1 kg = 11.50/9.34/8.79",
+      "image_bbox": [
+        0.5621,
+        0.0683,
+        0.904,
+        0.2583
+      ],
+      "page": 19,
+      "category": "instant_food",
+      "product_en": "Air Fryer Pizza",
+      "product_zh_tw": "氣炸鍋披薩"
+    },
+    {
+      "product": "Schoko-Vanille Hörnchen XXL",
+      "brand": "Bon Gelati",
+      "price": 2.29,
+      "original_price": null,
+      "discount": "1 Eis gratis",
+      "detail": "Tiefgefroren. Je 8x 120 ml. 1 l = 2.39. Entspricht -.29/Stk.",
+      "image_bbox": [
+        0.0395,
+        0.2983,
+        0.339,
+        0.3983
+      ],
+      "page": 19,
+      "category": "sweets_snacks",
+      "product_en": "Chocolate-Vanilla Horns XXL",
+      "product_zh_tw": "巧克力香草甜筒 XXL"
+    },
+    {
+      "product": "Eis-Croissant",
+      "brand": "Bon Gelati",
+      "price": 2.99,
+      "original_price": null,
+      "discount": "Aktion",
+      "detail": "Versch. Sorten. Tiefgefroren. Je 2x 100 g. 1 kg = 14.95",
+      "image_bbox": [
+        0.3814,
+        0.29,
+        0.8305,
+        0.5067
+      ],
+      "page": 19,
+      "category": "sweets_snacks",
+      "product_en": "Ice Cream Croissant",
+      "product_zh_tw": "冰淇淋可頌"
+    },
+    {
+      "product": "Momente Mousse",
+      "brand": "Dr. Oetker",
+      "price": 0.69,
+      "original_price": 0.89,
+      "discount": "-22%",
+      "detail": "Versch. Sorten. Gekühlt. Je 100 g. 1 kg = 6.90",
+      "image_bbox": [
+        0.0537,
+        0.5133,
+        0.2825,
+        0.6375
+      ],
+      "page": 19,
+      "category": "dairy",
+      "product_en": "Momente Mousse",
+      "product_zh_tw": "Momente 慕斯"
+    },
+    {
+      "product": "Gebäck",
+      "brand": "Mulino Bianco",
+      "price": 2.22,
+      "original_price": null,
+      "discount": "Aktion",
+      "detail": "Versch. Sorten. Je 200/250 g. 1 kg = 11.10/8.88",
+      "image_bbox": [
+        0.3644,
+        0.5117,
+        0.6441,
+        0.6458
+      ],
+      "page": 19,
+      "category": "sweets_snacks",
+      "product_en": "Biscuits",
+      "product_zh_tw": "餅乾"
+    },
+    {
+      "product": "Gewürzketchup",
+      "brand": "Hela",
+      "price": 1.49,
+      "original_price": 2.39,
+      "discount": "-37%",
+      "detail": "Versch. Sorten. Je 300 ml. 1 l = 4.97",
+      "image_bbox": [
+        0.7528,
+        0.5117,
+        0.9322,
+        0.6375
+      ],
+      "page": 19,
+      "category": "pantry",
+      "product_en": "Spice Ketchup",
+      "product_zh_tw": "辛香番茄醬"
+    },
+    {
+      "product": "Rapsöl",
+      "brand": "Rapso",
+      "price": 3.49,
+      "original_price": 4.99,
+      "discount": "-30%",
+      "detail": "Je 750 ml. 1 l = 4.65",
+      "image_bbox": [
+        0.0311,
+        0.7317,
+        0.1525,
+        0.9292
+      ],
+      "page": 19,
+      "category": "pantry",
+      "product_en": "Rapeseed Oil",
+      "product_zh_tw": "菜籽油"
+    },
+    {
+      "product": "Fernet-Branca",
+      "brand": "Fernet-Branca",
+      "price": 11.99,
+      "original_price": 18.99,
+      "discount": "-36%",
+      "detail": "35 % vol. Je 0,7 l. 1 l = 17.13",
+      "image_bbox": [
+        0.3644,
+        0.7317,
+        0.4774,
+        0.9292
+      ],
+      "page": 19,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "5 Stars",
+      "brand": "Metaxa",
+      "price": 10.99,
+      "original_price": 18.98,
+      "discount": "-42%",
+      "detail": "38 % vol. Je 0,7 l. zzgl. 0.25 Pfand. 1 l = 15.70. +Peach Spritz gratis",
+      "image_bbox": [
+        0.6949,
+        0.76,
+        0.8644,
+        0.9267
+      ],
+      "page": 19,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Elektrisches Fondue",
+      "brand": "SILVERCREST",
+      "price": 14.99,
+      "original_price": 24.99,
+      "discount": "-40%",
+      "detail": "Typ SFE 1500 E4. Je Stück. Weitere Informationen auf Seite 22",
+      "image_bbox": [
+        0.5706,
+        0,
+        1,
+        0.4067
+      ],
+      "page": 21,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Frisches Puten-Fonduefleisch",
+      "brand": "METZGERFRISCH",
+      "price": 4.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "Gekühlt. Je 500 g; 1 kg = 8.98",
+      "image_bbox": [
+        0.0381,
+        0.5125,
+        0.315,
+        0.6208
+      ],
+      "page": 21,
+      "category": "meat",
+      "product_en": "Fresh Turkey Fondue Meat",
+      "product_zh_tw": "新鮮火雞鍋物肉"
+    },
+    {
+      "product": "Rinder-Fonduefleisch",
+      "brand": "METZGERFRISCH",
+      "price": 6.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "Küchenfertig. Gekühlt. Je 500 g; 1 kg = 12.98",
+      "image_bbox": [
+        0.3686,
+        0.5125,
+        0.6299,
+        0.6208
+      ],
+      "page": 21,
+      "category": "meat",
+      "product_en": "Beef fondue meat",
+      "product_zh_tw": "牛肉火鍋用肉"
+    },
+    {
+      "product": "Frisches Hähnchen-Raclette",
+      "brand": "METZGERFRISCH",
+      "price": 7.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "Gekühlt. Je 800 g; 1 kg = 9.36",
+      "image_bbox": [
+        0.6836,
+        0.5125,
+        0.9718,
+        0.6208
+      ],
+      "page": 21,
+      "category": "meat",
+      "product_en": "Fresh chicken raclette",
+      "product_zh_tw": "新鮮雞肉 Raclette"
+    },
+    {
+      "product": "Brot XXL",
+      "brand": "BLOCK HOUSE",
+      "price": 1.99,
+      "original_price": 2.79,
+      "discount": "-28%",
+      "detail": "Versch. Sorten. Gekühlt. Je 250/254g; 1 kg = 7.96/7.83",
+      "image_bbox": [
+        0.0311,
+        0.7683,
+        0.4774,
+        0.89
+      ],
+      "page": 21,
+      "category": "bread",
+      "product_en": "Bread XXL",
+      "product_zh_tw": "麵包 XXL"
+    },
+    {
+      "product": "Kräuterbutter Original",
+      "brand": "MEGGLE",
+      "price": 1.49,
+      "original_price": 2.19,
+      "discount": "-31%",
+      "detail": "Gekühlt. Je 100 g; 1 kg = 14.90",
+      "image_bbox": [
+        0.7133,
+        0.75,
+        0.8164,
+        0.9083
+      ],
+      "page": 21,
+      "category": "dairy",
+      "product_en": "Herb butter Original",
+      "product_zh_tw": "香草奶油 Original"
+    },
+    {
+      "product": "Raclette-Grill",
+      "brand": "SILVERCREST",
+      "price": 29.99,
+      "original_price": 34.99,
+      "discount": "-14%",
+      "detail": "Typ \"SRGM 1500 C1\". Je Stück. Auch online",
+      "image_bbox": [
+        0,
+        0,
+        0.8531,
+        0.2875
+      ],
+      "page": 22,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Raclette Scheiben",
+      "brand": "EMMI",
+      "price": 2.99,
+      "original_price": 3.99,
+      "discount": "-25%",
+      "detail": "Versch. Sorten. Je 150 g. 1 kg = 19.93",
+      "image_bbox": [
+        0.0904,
+        0.5033,
+        0.322,
+        0.6383
+      ],
+      "page": 22,
+      "category": "dairy",
+      "product_en": "Raclette slices",
+      "product_zh_tw": "Raclette 起司片"
+    },
+    {
+      "product": "Raclette Käse",
+      "brand": "LE RUSTIQUE",
+      "price": 3.99,
+      "original_price": null,
+      "discount": "-10%",
+      "detail": "Versch. Sorten. In Scheiben. Gekühlt. Je 400/360 g. 1 kg = 11.10/12.33. Aktion 4.44. Mit Lidl Plus",
+      "image_bbox": [
+        0.5226,
+        0.515,
+        0.6441,
+        0.6433
+      ],
+      "page": 22,
+      "category": "dairy",
+      "product_en": "Raclette cheese",
+      "product_zh_tw": "Raclette 起司"
+    },
+    {
+      "product": "Raclette Käse Classic",
+      "brand": "MILBONA",
+      "price": 3.49,
+      "original_price": 3.99,
+      "discount": "-12%",
+      "detail": "In Scheiben. Gekühlt. Je 400 g. 1 kg = 8.73",
+      "image_bbox": [
+        0.6836,
+        0.5133,
+        0.8559,
+        0.66
+      ],
+      "page": 22,
+      "category": "dairy",
+      "product_en": "Raclette cheese Classic",
+      "product_zh_tw": "Raclette 起司 Classic"
+    },
+    {
+      "product": "Schinken/Hähnchenschinken",
+      "brand": "HERTA",
+      "price": 1.99,
+      "original_price": 2.99,
+      "discount": "-33%",
+      "detail": "Versch. Sorten. Gekühlt. Je 140g. 1 kg = 14.21",
+      "image_bbox": [
+        0.0311,
+        0.7317,
+        0.4774,
+        0.9317
+      ],
+      "page": 22,
+      "category": "meat",
+      "product_en": "Ham/chicken ham",
+      "product_zh_tw": "火腿/雞肉火腿"
+    },
+    {
+      "product": "Sonnenmais",
+      "brand": "FRESHONA",
+      "price": 0.79,
+      "original_price": 0.89,
+      "discount": "-11%",
+      "detail": "Natursüß. Je 425 ml; Abtropfgewicht: 285 g. 1 kg = 2.77",
+      "image_bbox": [
+        0.7401,
+        0.7333,
+        0.9124,
+        0.8733
+      ],
+      "page": 22,
+      "category": "pantry",
+      "product_en": "Sun corn",
+      "product_zh_tw": "陽光玉米"
+    },
+    {
+      "product": "Prosecco DOC, extratrocken",
+      "brand": "Allini",
+      "price": 8.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Magnum-Flasche; Venetien/Italien; Je 1.5 l; 1 l = 5.99",
+      "image_bbox": [
+        0.1356,
+        0.0467,
+        0.339,
+        0.51
+      ],
+      "page": 23,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Gewürzmühlen",
+      "brand": "Kotanyi",
+      "price": 1.79,
+      "original_price": 3.49,
+      "discount": "-48%",
+      "detail": "Im Aufsteller; Versch. Sorten. Je 20/33/35/36/45/48/50/88/92 g; 1 kg = 89.50/54.24/51.14/49.72/39.78/37.29/35.80/20.34/19.46",
+      "image_bbox": [
+        0.4605,
+        0.0583,
+        0.6441,
+        0.1867
+      ],
+      "page": 23,
+      "category": "pantry",
+      "product_en": "Spice mills",
+      "product_zh_tw": "香料研磨罐"
+    },
+    {
+      "product": "Oliven",
+      "brand": "Baresa",
+      "price": 0.99,
+      "original_price": 1.29,
+      "discount": "-23%",
+      "detail": "Ohne Stein. Versch. Sorten. Je 340 g; Abtropfgewicht: 160/170 g; 1 kg = 6.19/5.82",
+      "image_bbox": [
+        0.7429,
+        0.0633,
+        0.9407,
+        0.1883
+      ],
+      "page": 23,
+      "category": "pantry",
+      "product_en": "Olives",
+      "product_zh_tw": "橄欖"
+    },
+    {
+      "product": "BBQ Sauce",
+      "brand": "Bull's Eye",
+      "price": 1.99,
+      "original_price": 3.99,
+      "discount": "-50%",
+      "detail": "Im Aufsteller; Versch. Sorten. Je 300 ml; 1 l = 6.63",
+      "image_bbox": [
+        0.3814,
+        0.2917,
+        0.6299,
+        0.4167
+      ],
+      "page": 23,
+      "category": "pantry",
+      "product_en": "BBQ sauce",
+      "product_zh_tw": "BBQ 醬"
+    },
+    {
+      "product": "Zaziki",
+      "brand": "Apostels",
+      "price": 1.88,
+      "original_price": 2.89,
+      "discount": "-34%",
+      "detail": "500 g; Gekühlt. Je 500 g; 1 kg = 3.76",
+      "image_bbox": [
+        0.7316,
+        0.2867,
+        0.9379,
+        0.45
+      ],
+      "page": 23,
+      "category": "pantry",
+      "product_en": "Zaziki",
+      "product_zh_tw": "Zaziki"
+    },
+    {
+      "product": "Maiskölbchen",
+      "brand": "Let's have a Party!",
+      "price": 0.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Je 370 ml; 1 kg = 5.21",
+      "image_bbox": [
+        0.1384,
+        0.5133,
+        0.3164,
+        0.6433
+      ],
+      "page": 23,
+      "category": "pantry",
+      "product_en": "Baby corn",
+      "product_zh_tw": "玉米筍"
+    },
+    {
+      "product": "Silberzwiebeln/Mixed Pickles",
+      "brand": "Let's have a Party!",
+      "price": 1.29,
+      "original_price": null,
+      "discount": null,
+      "detail": "Je 300 g; 1 kg = 4.30",
+      "image_bbox": [
+        0.3701,
+        0.51,
+        0.6384,
+        0.6633
+      ],
+      "page": 23,
+      "category": "pantry",
+      "product_en": "Silver onions/Mixed Pickles",
+      "product_zh_tw": "銀洋蔥/Mixed Pickles"
+    },
+    {
+      "product": "Gewürzgurken Auslese",
+      "brand": "Freshona",
+      "price": 0.99,
+      "original_price": 1.19,
+      "discount": "-16%",
+      "detail": "Je 720 ml; Abtropfgewicht: 360 g; 1 kg = 2.75",
+      "image_bbox": [
+        0.7853,
+        0.5133,
+        0.9435,
+        0.6383
+      ],
+      "page": 23,
+      "category": "pantry",
+      "product_en": "Pickled gherkins Auslese",
+      "product_zh_tw": "醃黃瓜 Auslese"
+    },
+    {
+      "product": "Kidney Bohnen",
+      "brand": "Freshona",
+      "price": 0.55,
+      "original_price": 0.69,
+      "discount": "-20%",
+      "detail": "Je 425 ml; Abtropfgewicht: 360 g; 1 kg = 2.16",
+      "image_bbox": [
+        0.1356,
+        0.7317,
+        0.2853,
+        0.8583
+      ],
+      "page": 23,
+      "category": "pantry",
+      "product_en": "Kidney beans",
+      "product_zh_tw": "紅腰豆"
+    },
+    {
+      "product": "Ananas Scheiben",
+      "brand": "Freshona",
+      "price": 1.59,
+      "original_price": 2.55,
+      "discount": "-37%",
+      "detail": "Im eigenen Saft. Je 850 ml; Abtropfgewicht: 490 g; 1 kg = 3.24",
+      "image_bbox": [
+        0.4605,
+        0.7367,
+        0.6384,
+        0.8667
+      ],
+      "page": 23,
+      "category": "pantry",
+      "product_en": "Pineapple slices",
+      "product_zh_tw": "鳳梨片"
+    },
+    {
+      "product": "Austern-Trilogie",
+      "brand": "Deluxe",
+      "price": 16.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Herkunft: Irland, Frankreich, Niederlande. Gekühlt. 12 Stück. Mit Austernmesser",
+      "image_bbox": [
+        0.0523,
+        0.5358,
+        0.2952,
+        0.635
+      ],
+      "page": 24,
+      "category": "seafood",
+      "product_en": "Oyster trilogy",
+      "product_zh_tw": "生蠔三重奏"
+    },
+    {
+      "product": "Frische junge Ente",
+      "brand": null,
+      "price": 3.99,
+      "original_price": 5.49,
+      "discount": "-27%",
+      "detail": "HKL A. Ohne Innereien. Gekühlt. Ca. 1,7-2,6 kg. Mit Lidl Plus. kg-Preis",
+      "image_bbox": [
+        0.3573,
+        0.5125,
+        0.5297,
+        0.665
+      ],
+      "page": 24,
+      "category": "meat",
+      "product_en": "Fresh young duck",
+      "product_zh_tw": "新鮮年輕鴨"
+    },
+    {
+      "product": "Frische Hafermastgans",
+      "brand": null,
+      "price": 9.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "HKL A. Mit Innereien. Gekühlt. Ca. 3,6-6 kg. kg-Preis",
+      "image_bbox": [
+        0.6822,
+        0.5092,
+        0.8432,
+        0.6875
+      ],
+      "page": 24,
+      "category": "meat",
+      "product_en": "Fresh oat-fattened goose",
+      "product_zh_tw": "新鮮燕麥肥育鵝"
+    },
+    {
+      "product": "Australische Lammkeule",
+      "brand": "Deluxe",
+      "price": 12.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Vom Merino Lamm, mit Knochen. Gekühlt. Ca. 1,8-2,5 kg. kg-Preis",
+      "image_bbox": [
+        0.1766,
+        0.7317,
+        0.3927,
+        0.8858
+      ],
+      "page": 24,
+      "category": "meat",
+      "product_en": "Australian Lamb Leg",
+      "product_zh_tw": "澳洲羊腿"
+    },
+    {
+      "product": "Schottischer Räucherlachs",
+      "brand": "Deluxe",
+      "price": 7.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "In Scheiben. Gekühlt. Je 300 g. 1 kg = 26.63",
+      "image_bbox": [
+        0.5763,
+        0.7525,
+        0.928,
+        0.8475
+      ],
+      "page": 24,
+      "category": "seafood",
+      "product_en": "Scottish smoked salmon",
+      "product_zh_tw": "蘇格蘭煙燻鮭魚"
+    },
+    {
+      "product": "Gourmet-Salami",
+      "brand": "Deluxe",
+      "price": 1.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten. Gekühlt. Je 80 g; 1 kg = 22.38",
+      "image_bbox": [
+        0.0819,
+        0.035,
+        0.3475,
+        0.215
+      ],
+      "page": 25,
+      "category": "meat",
+      "product_en": "Gourmet Salami",
+      "product_zh_tw": "美食 Salami"
+    },
+    {
+      "product": "Krusten-Schinkenbraten",
+      "brand": "Deluxe",
+      "price": 1.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten. Gekühlt. Je 120 g; 1 kg = 16.58",
+      "image_bbox": [
+        0.3672,
+        0.035,
+        0.6921,
+        0.2383
+      ],
+      "page": 25,
+      "category": "meat",
+      "product_en": "Crusted Ham Roast",
+      "product_zh_tw": "脆皮火腿烤肉"
+    },
+    {
+      "product": "Raclette-/Tiroler Speck",
+      "brand": "Dulano Selection",
+      "price": 2.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "Gekühlt. Je 140 g; 1 kg = 19.93",
+      "image_bbox": [
+        0.0819,
+        0.2917,
+        0.3192,
+        0.4367
+      ],
+      "page": 25,
+      "category": "meat",
+      "product_en": "Raclette/Tyrolean Speck",
+      "product_zh_tw": "Raclette/提洛爾 Speck"
+    },
+    {
+      "product": "Profiteroles",
+      "brand": "Milbona",
+      "price": 2.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten. Enthält Alkohol. Gekühlt. Je 450 g; 1 kg = 6.64",
+      "image_bbox": [
+        0.3559,
+        0.2917,
+        0.6695,
+        0.4267
+      ],
+      "page": 25,
+      "category": "sweets_snacks",
+      "product_en": "Profiteroles",
+      "product_zh_tw": "泡芙"
+    },
+    {
+      "product": "Pastis",
+      "brand": "Lidanis",
+      "price": 9.99,
+      "original_price": 14.99,
+      "discount": "-33%",
+      "detail": "40 % vol. Je 1 l. Ab So. 13.12. bis Sa. 26.12. Nur online. 4.8/5",
+      "image_bbox": [
+        0.8164,
+        0.1667,
+        0.9887,
+        0.4083
+      ],
+      "page": 25,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Original Französische Käseplatte",
+      "brand": "Deluxe",
+      "price": 5.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Gekühlt. Je 300 g; 1 kg = 19.97",
+      "image_bbox": [
+        0.0932,
+        0.51,
+        0.3023,
+        0.6433
+      ],
+      "page": 25,
+      "category": "dairy",
+      "product_en": "Original French Cheese Platter",
+      "product_zh_tw": "原版法式起司拼盤"
+    },
+    {
+      "product": "Ofen Raclette",
+      "brand": "Milbona",
+      "price": 4.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten. Gekühlt. Je 280 g; 1 kg = 16.04",
+      "image_bbox": [
+        0.3531,
+        0.51,
+        0.6469,
+        0.6517
+      ],
+      "page": 25,
+      "category": "dairy",
+      "product_en": "Oven raclette",
+      "product_zh_tw": "烤箱 Raclette"
+    },
+    {
+      "product": "Weinpaket Weißburgunder/Sauvignon Blanc QbA Premium, Weißwein, trocken",
+      "brand": null,
+      "price": 34.99,
+      "original_price": 59.94,
+      "discount": "-41%",
+      "detail": "Rheinhessen/Deutschland. Je 6x 0,75 l; 1 l = 7.78. Entspricht 5.83/Stk. beim Kauf von 6 Stk. Ab So. 13.12. bis Sa. 26.12. Nur online. 4.8/5",
+      "image_bbox": [
+        0.8164,
+        0.5517,
+        0.9915,
+        0.8417
+      ],
+      "page": 25,
+      "category": "alcohol",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Schweizer Raclette Platte",
+      "brand": "Deluxe",
+      "price": 3.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "Pfeffer, Paprika und Natur. Gekühlt. Je 300 g; 1 kg = 11.63",
+      "image_bbox": [
+        0.1469,
+        0.7267,
+        0.6525,
+        0.945
+      ],
+      "page": 25,
+      "category": "dairy",
+      "product_en": "Swiss raclette platter",
+      "product_zh_tw": "瑞士拉克雷特起司拼盤"
+    },
+    {
+      "product": "Gratis Schokoladenfigur (Abb. ähnlich) ab 10 € Einkauf",
+      "brand": null,
+      "price": null,
+      "original_price": null,
+      "discount": "Gratis ab 10 € Einkauf",
+      "detail": "Gratis ab 10 € Einkauf; Aktion in der Lidl Plus App",
+      "image_bbox": [
+        0.3701,
+        0.3958,
+        0.4887,
+        0.5517
+      ],
+      "page": 30,
+      "category": "sweets_snacks",
+      "product_en": "Free chocolate figure (image similar) from 10 € purchase",
+      "product_zh_tw": "免費巧克力造型 (圖片相似) 滿 10 € 購物"
+    },
+    {
+      "product": "Weihnachtsstern (Poinsettie)",
+      "brand": null,
+      "price": null,
+      "original_price": null,
+      "discount": "Gratis ab 10 € Einkauf",
+      "detail": "Gratis ab 10 € Einkauf; Abb. ähnlich",
+      "image_bbox": [
+        0.5678,
+        0.5067,
+        0.7556,
+        0.6433
+      ],
+      "page": 30,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "5€ Coupon",
+      "brand": "Lidl Plus",
+      "price": null,
+      "original_price": null,
+      "discount": "5€ Coupon ab 75€",
+      "detail": "Lidl Plus Adventskalender Coupon",
+      "image_bbox": [
+        0.2302,
+        0.7292,
+        0.4661,
+        0.8458
+      ],
+      "page": 30,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Delikatess Wiener Würstchen",
+      "brand": "Dulano",
+      "price": 2.29,
+      "original_price": 2.89,
+      "discount": "-20%",
+      "detail": "Gekühlt. Je 400 g. 1 kg = 5.73. Normalpreis: 2.89, 1 kg = 7.23. Mit Lidl Plus",
+      "image_bbox": [
+        0.137,
+        0.2808,
+        0.3489,
+        0.4275
+      ],
+      "page": 32,
+      "category": "meat",
+      "product_en": "Delicacy Wiener sausages",
+      "product_zh_tw": "精選 Wiener 香腸"
+    },
+    {
+      "product": "Delikatess Geflügel-Wiener",
+      "brand": "Dulano",
+      "price": 2.19,
+      "original_price": 2.49,
+      "discount": "-12%",
+      "detail": "5 Stück. Versch. Sorten. Gekühlt. Je 300 g. 1 kg = 7.30. Normalpreis: 2.49, 1 kg = 8.30. Mit Lidl Plus",
+      "image_bbox": [
+        0.1766,
+        0.5117,
+        0.3051,
+        0.6358
+      ],
+      "page": 32,
+      "category": "meat",
+      "product_en": "Delicacy poultry Wiener",
+      "product_zh_tw": "精選禽肉 Wiener 香腸"
+    },
+    {
+      "product": "Krakauer/Knacker",
+      "brand": "Dulano",
+      "price": 4.99,
+      "original_price": 6.49,
+      "discount": "-23%",
+      "detail": "10er-Pack. Gekühlt. Je 1 kg. Normalpreis: 6.49. Mit Lidl Plus",
+      "image_bbox": [
+        0.3616,
+        0.52,
+        0.6681,
+        0.6125
+      ],
+      "page": 32,
+      "category": "meat",
+      "product_en": "Krakauer/Knacker",
+      "product_zh_tw": "克拉科夫香腸/Knacker"
+    },
+    {
+      "product": "Bockwurst",
+      "brand": "Dulano",
+      "price": 2.79,
+      "original_price": 3.49,
+      "discount": "-20%",
+      "detail": "Versch. Sorten. Gekühlt. Je 500 g; 1 kg = 5.58; Normalpreis: 3.49, 1 kg = 6.98. Mit Lidl Plus",
+      "image_bbox": [
+        0.6808,
+        0.5117,
+        0.9718,
+        0.6183
+      ],
+      "page": 32,
+      "category": "meat",
+      "product_en": "Bockwurst",
+      "product_zh_tw": "博克香腸"
+    },
+    {
+      "product": "Delikatess Wiener Würstchen",
+      "brand": "Dulano",
+      "price": 5.29,
+      "original_price": 6.49,
+      "discount": "-18%",
+      "detail": "20 Stück. Gekühlt. Je 1 kg. Normalpreis: 6.49. Mit Lidl Plus",
+      "image_bbox": [
+        0.1314,
+        0.7408,
+        0.4449,
+        0.8692
+      ],
+      "page": 32,
+      "category": "meat",
+      "product_en": "Delicacy Wiener sausages",
+      "product_zh_tw": "精選 Wiener 香腸"
+    },
+    {
+      "product": "Delikatess Mini Wiener",
+      "brand": "Dulano",
+      "price": 1.89,
+      "original_price": 2.39,
+      "discount": "-20%",
+      "detail": "12 Stück. Versch. Sorten. Gekühlt. Je 320 g = 5.91. Normalpreis: 2.39, 1 kg = 7.47. Mit Lidl Plus",
+      "image_bbox": [
+        0.6822,
+        0.7333,
+        0.9718,
+        0.8333
+      ],
+      "page": 32,
+      "category": "meat",
+      "product_en": "Delicacy mini Wiener",
+      "product_zh_tw": "精選迷你 Wiener 香腸"
+    },
+    {
+      "product": "Herzhafte Salate",
+      "brand": "Chef Select",
+      "price": 1.79,
+      "original_price": 2.29,
+      "discount": "-21%",
+      "detail": "Versch. Sorten. Gekühlt. Je 1 kg/900 g. 1 kg = 1.79/1.99. Normalpreis: 2.29/2.54. Mit Lidl Plus",
+      "image_bbox": [
+        0.0282,
+        0.0708,
+        0.4492,
+        0.3208
+      ],
+      "page": 33,
+      "category": "vegetables",
+      "product_en": "Savoury salads",
+      "product_zh_tw": "鹹味沙拉"
+    },
+    {
+      "product": "Olivenvariationen",
+      "brand": "Deluxe",
+      "price": 1.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten. Gekühlt. Je 150 g. 1 kg = 11.93",
+      "image_bbox": [
+        0.6836,
+        0.1125,
+        0.9718,
+        0.2567
+      ],
+      "page": 33,
+      "category": "pantry",
+      "product_en": "Olive variations",
+      "product_zh_tw": "橄欖綜合"
+    },
+    {
+      "product": "Gemüsesalat",
+      "brand": "Chef Select",
+      "price": 1.59,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten. Gekühlt. Je 400 g. 1 kg = 3.98",
+      "image_bbox": [
+        0.0311,
+        0.375,
+        0.3178,
+        0.5467
+      ],
+      "page": 33,
+      "category": "vegetables",
+      "product_en": "Vegetable salad",
+      "product_zh_tw": "蔬菜沙拉"
+    },
+    {
+      "product": "Rohkostsalat",
+      "brand": "Chef Select",
+      "price": 1.49,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten. Gekühlt. Je 300/400 g. 1 kg = 4.97/3.73",
+      "image_bbox": [
+        0.3588,
+        0.4058,
+        0.6427,
+        0.5458
+      ],
+      "page": 33,
+      "category": "vegetables",
+      "product_en": "Raw vegetable salad",
+      "product_zh_tw": "生食蔬菜沙拉"
+    },
+    {
+      "product": "Antipasti",
+      "brand": "Chef Select",
+      "price": 1.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten. Gekühlt. Je 150 g. 1 kg = 13.27",
+      "image_bbox": [
+        0.685,
+        0.3642,
+        0.9746,
+        0.5642
+      ],
+      "page": 33,
+      "category": "pantry",
+      "product_en": "Antipasti",
+      "product_zh_tw": "義式開胃菜"
+    },
+    {
+      "product": "Guacamole",
+      "brand": "Deluxe",
+      "price": 1.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten. Gekühlt. Je 150 g. 1 kg = 13.27",
+      "image_bbox": [
+        0.0282,
+        0.66,
+        0.3178,
+        0.8417
+      ],
+      "page": 33,
+      "category": "pantry",
+      "product_en": "Guacamole",
+      "product_zh_tw": "酪梨醬"
+    },
+    {
+      "product": "Dips",
+      "brand": "Chef Select",
+      "price": 1.59,
+      "original_price": null,
+      "discount": null,
+      "detail": "Gekühlt. Je 150g. 1 kg = 10.60",
+      "image_bbox": [
+        0.3715,
+        0.6875,
+        0.6441,
+        0.8417
+      ],
+      "page": 33,
+      "category": "other",
+      "product_en": "Dips",
+      "product_zh_tw": "蘸醬"
+    },
+    {
+      "product": "Antipasticreme",
+      "brand": "Chef Select",
+      "price": 2.09,
+      "original_price": null,
+      "discount": null,
+      "detail": "Versch. Sorten. Gekühlt. Je 150 g. 1 kg = 13.93",
+      "image_bbox": [
+        0.685,
+        0.6642,
+        0.9718,
+        0.8417
+      ],
+      "page": 33,
+      "category": "pantry",
+      "product_en": "Antipasti cream",
+      "product_zh_tw": "Antipasti 抹醬"
+    },
+    {
+      "product": "Orangen",
+      "brand": null,
+      "price": 1.88,
+      "original_price": null,
+      "discount": null,
+      "detail": "Ursprung: Spanien/Italien, Klasse I, Je 2 kg; 1 kg = 0.94",
+      "image_bbox": [
+        0.5339,
+        0.1158,
+        0.9068,
+        0.405
+      ],
+      "page": 52,
+      "category": "fruits",
+      "product_en": "Oranges",
+      "product_zh_tw": "柳橙"
+    },
+    {
+      "product": "Petersilie",
+      "brand": null,
+      "price": 1.29,
+      "original_price": 1.49,
+      "discount": "-13%",
+      "detail": "Ursprung: Deutschland/Niederlande, Klasse I, Je Bund",
+      "image_bbox": [
+        0.2232,
+        0.4092,
+        0.7797,
+        0.59
+      ],
+      "page": 52,
+      "category": "vegetables",
+      "product_en": "Parsley",
+      "product_zh_tw": "巴西利"
+    },
+    {
+      "product": "Petersilie (Mit Lidl Plus)",
+      "brand": "Lidl Plus",
+      "price": 1.19,
+      "original_price": 1.29,
+      "discount": "-20%",
+      "detail": "Ursprung: Deutschland/Niederlande, Klasse I, Je Bund; Angebot ausschließlich für Nutzer der Lidl Plus App",
+      "image_bbox": [
+        0.2232,
+        0.4092,
+        0.7797,
+        0.59
+      ],
+      "page": 52,
+      "category": "vegetables",
+      "product_en": "Parsley (With Lidl Plus)",
+      "product_zh_tw": "巴西利（Lidl Plus 專享）"
+    },
+    {
+      "product": "Esskastanien/Maronen, lose",
+      "brand": null,
+      "price": 0.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "Ursprung: Portugal/Griechenland/Italien, Klasse I, 100-g-Preis",
+      "image_bbox": [
+        0.0537,
+        0.6608,
+        0.4181,
+        0.8533
+      ],
+      "page": 52,
+      "category": "sweets_snacks",
+      "product_en": "Edible chestnuts/Chestnuts, loose",
+      "product_zh_tw": "食用栗子/栗子，散裝"
+    },
+    {
+      "product": "Erdbeeren",
+      "brand": null,
+      "price": 1.99,
+      "original_price": 2.99,
+      "discount": "-33%",
+      "detail": "Ursprung: Ägypten/Griechenland, Klasse I, Je 250 g, 1 kg = 7.96",
+      "image_bbox": [
+        0.4929,
+        0.6583,
+        0.9619,
+        0.8517
+      ],
+      "page": 52,
+      "category": "fruits",
+      "product_en": "Strawberries",
+      "product_zh_tw": "草莓"
+    },
+    {
+      "product": "Barbarie Entenbrustfilet",
+      "brand": "Deluxe",
+      "price": 3.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Ca. 266-450 g; kg-Preis = 14.99; Aktion; z.B. 266 g",
+      "image_bbox": [
+        0.1836,
+        0.0608,
+        0.6441,
+        0.235
+      ],
+      "page": 53,
+      "category": "meat",
+      "product_en": "Barbarie duck breast fillet",
+      "product_zh_tw": "Barbarie 鴨胸肉排"
+    },
+    {
+      "product": "Frische Kalbs-Leber",
+      "brand": "Deluxe",
+      "price": 6.79,
+      "original_price": null,
+      "discount": null,
+      "detail": "Je 400 g; 1 kg = 16.98; Aktion",
+      "image_bbox": [
+        0.1836,
+        0.2808,
+        0.6441,
+        0.4717
+      ],
+      "page": 53,
+      "category": "meat",
+      "product_en": "Fresh veal liver",
+      "product_zh_tw": "新鮮小牛肝"
+    },
+    {
+      "product": "ASC White Tiger Garnelen",
+      "brand": "Fischerstolz",
+      "price": 7.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Je 600 g; 1 kg = 13.32; XXL",
+      "image_bbox": [
+        0.685,
+        0.0733,
+        0.9788,
+        0.1933
+      ],
+      "page": 53,
+      "category": "seafood",
+      "product_en": "ASC White Tiger shrimp",
+      "product_zh_tw": "ASC White Tiger 大蝦"
+    },
+    {
+      "product": "Frisches Puten-Brustfilet",
+      "brand": "Metzgerfrisch",
+      "price": 7.99,
+      "original_price": 9.69,
+      "discount": "-17%",
+      "detail": "Teilstück. Je 1 kg",
+      "image_bbox": [
+        0.678,
+        0.2917,
+        0.9774,
+        0.3975
+      ],
+      "page": 53,
+      "category": "meat",
+      "product_en": "Fresh turkey breast fillet",
+      "product_zh_tw": "新鮮火雞胸肉"
+    },
+    {
+      "product": "Frische Hähnchenschenkel",
+      "brand": "Metzgerfrisch",
+      "price": 8.49,
+      "original_price": null,
+      "discount": "-29%",
+      "detail": "Mit Rückenstück. HKL A. Je 2,5 kg; 1 kg = 3.40; Standardpackung: 1,1 kg; XXL",
+      "image_bbox": [
+        0.0932,
+        0.5142,
+        0.4322,
+        0.6167
+      ],
+      "page": 53,
+      "category": "meat",
+      "product_en": "Fresh chicken drumsticks",
+      "product_zh_tw": "新鮮雞腿"
+    },
+    {
+      "product": "Hähnchen-Schnitte",
+      "brand": "Metzgerfrisch",
+      "price": 4.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Cordon Bleu Art. Je 750 g; 1 kg = 6.65; XXL",
+      "image_bbox": [
+        0.572,
+        0.5025,
+        0.9294,
+        0.6392
+      ],
+      "page": 53,
+      "category": "meat",
+      "product_en": "Chicken slices",
+      "product_zh_tw": "雞肉片"
+    },
+    {
+      "product": "Frische Hamburger vom Rind",
+      "brand": "Metzgerfrisch",
+      "price": 8.49,
+      "original_price": null,
+      "discount": "-22%",
+      "detail": "Gewürzt. Je 800 g; 1 kg = 10.61; Standardpackung: 500 g; XXL",
+      "image_bbox": [
+        0.3559,
+        0.7383,
+        0.6427,
+        0.8317
+      ],
+      "page": 53,
+      "category": "meat",
+      "product_en": "Fresh hamburgers from beef",
+      "product_zh_tw": "新鮮牛肉漢堡"
+    },
+    {
+      "product": "Frische Schweineschnitzel",
+      "brand": "Metzgerfrisch",
+      "price": 4.99,
+      "original_price": null,
+      "discount": "-30%",
+      "detail": "Je 800 g; 1 kg = 6.24; Standardpackung: 600 g; XXL",
+      "image_bbox": [
+        0.685,
+        0.7383,
+        0.9718,
+        0.8317
+      ],
+      "page": 53,
+      "category": "meat",
+      "product_en": "Fresh pork schnitzel",
+      "product_zh_tw": "新鮮豬肉排"
+    },
+    {
+      "product": "Milchreis",
+      "brand": "Müller",
+      "price": 0.44,
+      "original_price": 0.99,
+      "discount": "-55%",
+      "detail": "Versch. Sorten. Gekühlt. Je 200 g; 1 kg = 2.20",
+      "image_bbox": [
+        0.4619,
+        0,
+        0.8828,
+        0.25
+      ],
+      "page": 54,
+      "category": "dairy",
+      "product_en": "Milk rice",
+      "product_zh_tw": "牛奶米飯"
+    },
+    {
+      "product": "Ristorante Pizza",
+      "brand": "Dr. Oetker",
+      "price": 3.99,
+      "original_price": 6.78,
+      "discount": "-41%",
+      "detail": "2er-Pack. Versch. Sorten. Tiefgefroren. Je 640/820/530 g; 1 kg = 6.23/4.87/7.53",
+      "image_bbox": [
+        0.1441,
+        0.35,
+        0.3531,
+        0.45
+      ],
+      "page": 54,
+      "category": "instant_food",
+      "product_en": "Ristorante Pizza",
+      "product_zh_tw": "Ristorante 披薩"
+    },
+    {
+      "product": "Ristorante Pizza (Lidl Plus)",
+      "brand": "Dr. Oetker",
+      "price": 3.79,
+      "original_price": null,
+      "discount": "-44%",
+      "detail": "Mit Lidl Plus. 1 kg = 5.92/4.62/7.15",
+      "image_bbox": [
+        0.1441,
+        0.35,
+        0.3531,
+        0.45
+      ],
+      "page": 54,
+      "category": "instant_food",
+      "product_en": "Ristorante Pizza (With Lidl Plus)",
+      "product_zh_tw": "Ristorante 披薩（Lidl Plus 專享）"
+    },
+    {
+      "product": "Knusper-Garnelen",
+      "brand": "Nordsee",
+      "price": 3.59,
+      "original_price": null,
+      "discount": "Aktion",
+      "detail": "Tiefgefroren. Je 200 g; 1 kg = 17.95",
+      "image_bbox": [
+        0.4181,
+        0.2892,
+        0.6003,
+        0.4208
+      ],
+      "page": 54,
+      "category": "seafood",
+      "product_en": "Crunchy shrimp",
+      "product_zh_tw": "脆皮蝦"
+    },
+    {
+      "product": "Backfisch/Matjesfilets XXL",
+      "brand": "Nordsee",
+      "price": 3.49,
+      "original_price": 5.19,
+      "discount": "-32%",
+      "detail": "Gekühlt. Je 280/310 g; 1 kg = 12.46/11.26",
+      "image_bbox": [
+        0.6822,
+        0.29,
+        0.9661,
+        0.425
+      ],
+      "page": 54,
+      "category": "seafood",
+      "product_en": "Fried fish/Matjes fillets XXL",
+      "product_zh_tw": "炸魚/醃鯡魚排 XXL"
+    },
+    {
+      "product": "Streichzart",
+      "brand": "Meggle",
+      "price": 2.29,
+      "original_price": null,
+      "discount": "Aktion",
+      "detail": "Versch. Sorten. Gekühlt. Je 400 g; 1 kg = 5.73",
+      "image_bbox": [
+        0.0466,
+        0.5142,
+        0.2966,
+        0.6417
+      ],
+      "page": 54,
+      "category": "dairy",
+      "product_en": "Streichzart",
+      "product_zh_tw": "Streichzart"
+    },
+    {
+      "product": "Frischkäse",
+      "brand": "Almette",
+      "price": 1.11,
+      "original_price": null,
+      "discount": "Aktion",
+      "detail": "Versch. Sorten. Gekühlt. Je 150 g; 1 kg = 7.40",
+      "image_bbox": [
+        0.3616,
+        0.5125,
+        0.6638,
+        0.6417
+      ],
+      "page": 54,
+      "category": "dairy",
+      "product_en": "Cream cheese",
+      "product_zh_tw": "奶油起司"
+    },
+    {
+      "product": "Schlagsahne",
+      "brand": "Milbona",
+      "price": 0.69,
+      "original_price": 0.89,
+      "discount": "-22%",
+      "detail": "Mit Lidl Plus. Mind. 30 % Fett. Gekühlt. Je 200 g; 1 kg = 3.45. Normalpreis: 0.89, 1 kg = 4.45",
+      "image_bbox": [
+        0.7867,
+        0.4917,
+        0.9562,
+        0.6292
+      ],
+      "page": 54,
+      "category": "dairy",
+      "product_en": "Whipping cream",
+      "product_zh_tw": "動物性鮮奶油"
+    },
+    {
+      "product": "Scheiben",
+      "brand": "Géramont",
+      "price": 4.44,
+      "original_price": 6.99,
+      "discount": "-36%",
+      "detail": "350 g. Gekühlt. Je 350 g; 1 kg = 12.69",
+      "image_bbox": [
+        0.0777,
+        0.7458,
+        0.2966,
+        0.8667
+      ],
+      "page": 54,
+      "category": "dairy",
+      "product_en": "Slices",
+      "product_zh_tw": "切片"
+    },
+    {
+      "product": "Bake Rolls",
+      "brand": "TUC",
+      "price": 1.49,
+      "original_price": 2.19,
+      "discount": "-31%",
+      "detail": "Versch. Sorten. Je 150 g; 1 kg = 9.93",
+      "image_bbox": [
+        0.3531,
+        0.7292,
+        0.6568,
+        0.8667
+      ],
+      "page": 54,
+      "category": "sweets_snacks",
+      "product_en": "Bake Rolls",
+      "product_zh_tw": "Bake Rolls"
+    },
+    {
+      "product": "Wintertee",
+      "brand": "Meßmer",
+      "price": 1.49,
+      "original_price": 2.99,
+      "discount": "-50%",
+      "detail": "Im Aufsteller. Versch. Sorten. Je 20x 2,75/20x 2,25/20x 2 g; 1 kg = 27.09/33.11/37.25",
+      "image_bbox": [
+        0.6822,
+        0.7792,
+        0.9605,
+        0.875
+      ],
+      "page": 54,
+      "category": "drinks",
+      "product_en": "Wintertee",
+      "product_zh_tw": "Wintertee"
+    },
+    {
+      "product": "Original",
+      "brand": "Lätta",
+      "price": 1.29,
+      "original_price": 2.29,
+      "discount": "-43%",
+      "detail": "Versch. Sorten. Je 450 g, 1 kg = 2.87, Normalpreis: 2.29, 1 kg = 5.09. Mit Lidl Plus",
+      "image_bbox": [
+        0.0282,
+        0.0683,
+        0.3531,
+        0.1933
+      ],
+      "page": 55,
+      "category": "dairy",
+      "product_en": "Original",
+      "product_zh_tw": "原味"
+    },
+    {
+      "product": "Thunfisch Filets",
+      "brand": "Nixe",
+      "price": 0.99,
+      "original_price": 1.29,
+      "discount": "-23%",
+      "detail": "Versch. Sorten. Je 185/195 g Abtropfgewicht (Sorte Thunfischfilets im eigenen Saft): 150 g, 1 kg = 5.35/6.60, Normalpreis: 1.29, 1 kg = 6.97/8.60. Mit Lidl Plus. Im Aufsteller",
+      "image_bbox": [
+        0.3884,
+        0.0708,
+        0.6497,
+        0.1933
+      ],
+      "page": 55,
+      "category": "pantry",
+      "product_en": "Tuna fillets",
+      "product_zh_tw": "鮪魚排"
+    },
+    {
+      "product": "Brezli/Sticks",
+      "brand": "Funny-Frisch",
+      "price": 1.11,
+      "original_price": null,
+      "discount": "Aktion",
+      "detail": "Je 200/160 g, 1 kg = 5.55/6.94. Im Aufsteller",
+      "image_bbox": [
+        0.7133,
+        0.0875,
+        0.9605,
+        0.2083
+      ],
+      "page": 55,
+      "category": "sweets_snacks",
+      "product_en": "Pretzel/Sticks",
+      "product_zh_tw": "椒鹽脆餅/棒"
+    },
+    {
+      "product": "Riegel/Duplo",
+      "brand": "Kinder",
+      "price": 5.39,
+      "original_price": null,
+      "discount": "-18%",
+      "detail": "Je 420/364 g, 1 kg = 12.83/14.81, Standardpackung: 210/182 g. Im Aufsteller",
+      "image_bbox": [
+        0.0282,
+        0.29,
+        0.346,
+        0.4542
+      ],
+      "page": 55,
+      "category": "sweets_snacks",
+      "product_en": "Bar/Duplo",
+      "product_zh_tw": "巧克力條/Duplo"
+    },
+    {
+      "product": "Nuss-/Kakaoklasse",
+      "brand": "Ritter Sport",
+      "price": 1.69,
+      "original_price": 2.29,
+      "discount": "-26%",
+      "detail": "Versch. Sorten. Je 100 g, 1 kg = 16.90, Normalpreis: 2.29, 1 kg = 22.90. Mit Lidl Plus",
+      "image_bbox": [
+        0.3573,
+        0.2683,
+        0.6638,
+        0.3875
+      ],
+      "page": 55,
+      "category": "sweets_snacks",
+      "product_en": "Nut/Cocoa class",
+      "product_zh_tw": "堅果/可可系列"
+    },
+    {
+      "product": "Milchcreme",
+      "brand": "Amicelli",
+      "price": 2.99,
+      "original_price": 4.29,
+      "discount": "-30%",
+      "detail": "Je 200 g, 1 kg = 14.95. UVP 4.29",
+      "image_bbox": [
+        0.6992,
+        0.3,
+        0.9746,
+        0.4
+      ],
+      "page": 55,
+      "category": "sweets_snacks",
+      "product_en": "Milk cream",
+      "product_zh_tw": "牛奶奶餡"
+    },
+    {
+      "product": "Elektrische Zahnbürste Pro",
+      "brand": "Oral-B",
+      "price": 29.99,
+      "original_price": 34.99,
+      "discount": "-14%",
+      "detail": "Je Stück. UVP 34.99. Im Aufsteller",
+      "image_bbox": [
+        0.3531,
+        0.5208,
+        0.4802,
+        0.675
+      ],
+      "page": 55,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Vitality Pro Elektrische Zahnbürste",
+      "brand": "Oral-B",
+      "price": 19.99,
+      "original_price": 39.99,
+      "discount": "-50%",
+      "detail": "Versch. Sorten. Je Stück. UVP 39.99. Im Aufsteller",
+      "image_bbox": [
+        0.6822,
+        0.5208,
+        0.8051,
+        0.675
+      ],
+      "page": 55,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Duschbad",
+      "brand": "Duschdas",
+      "price": 2.79,
+      "original_price": 4.19,
+      "discount": "-33%",
+      "detail": "Versch. Sorten. Je 3x 225 ml, 1 l = 4.13. 3er-Pack. UVP 4.19",
+      "image_bbox": [
+        0.0282,
+        0.6375,
+        0.346,
+        0.8292
+      ],
+      "page": 55,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Longlife Power Batterien",
+      "brand": "Varta",
+      "price": 3.79,
+      "original_price": 9.99,
+      "discount": "-62%",
+      "detail": "Versch. Sorten. Je 12 Stück. 12er-Pack. UVP 9.99",
+      "image_bbox": [
+        0.4237,
+        0.7333,
+        0.6427,
+        0.8583
+      ],
+      "page": 55,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Wäscheparfüm XXL",
+      "brand": "Lenor",
+      "price": 11.99,
+      "original_price": 16.49,
+      "discount": "-27%",
+      "detail": "Versch. Sorten. Je 735 g, 1 kg = 16.31. UVP 16.49. Im Aufsteller",
+      "image_bbox": [
+        0.6992,
+        0.7708,
+        0.8263,
+        0.9167
+      ],
+      "page": 55,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Cien Pflegecreme, Duschgel, Deodorant, Körperpflege (Cien-Sortiment)",
+      "brand": "Cien",
+      "price": null,
+      "original_price": null,
+      "discount": "-15%",
+      "detail": "Alle Artikel von Cien mit Lidl Plus -15%; mit Lidl Plus bis zu 84.38€ sparen",
+      "image_bbox": [
+        0.0678,
+        0.0625,
+        0.6751,
+        0.25
+      ],
+      "page": 56,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "Coca-Cola / Fanta / Sprite / Mezzo Mix",
+      "brand": "Coca-Cola",
+      "price": 0.79,
+      "original_price": 1.69,
+      "discount": "-53%",
+      "detail": "Versch. Sorten. Teilweise koffeinhaltig. Je 1,25 l zzgl. 0.25 Pfand, 1 l = 0.63. Tiefpreis Garantie, seit 14.12.",
+      "image_bbox": [
+        0.2119,
+        0.2917,
+        0.5014,
+        0.6583
+      ],
+      "page": 56,
+      "category": "drinks",
+      "product_en": "Coca-Cola / Fanta / Sprite / Mezzo Mix",
+      "product_zh_tw": "Coca-Cola / Fanta / Sprite / Mezzo Mix"
+    },
+    {
+      "product": "Celebrations",
+      "brand": "Celebrations",
+      "price": 2.22,
+      "original_price": 2.49,
+      "discount": "-50% mit Lidl Plus",
+      "detail": "Je 173 g, 1 kg = 14.39 (Lidl Plus 1 kg = 12.83); UVP 4.49, -44%",
+      "image_bbox": [
+        0.6073,
+        0.2858,
+        0.7768,
+        0.375
+      ],
+      "page": 56,
+      "category": "sweets_snacks",
+      "product_en": "Celebrations",
+      "product_zh_tw": "Celebrations"
+    },
+    {
+      "product": "Lay's Chips",
+      "brand": "Lay's",
+      "price": 0.88,
+      "original_price": 1.99,
+      "discount": "-55%",
+      "detail": "Versch. Sorten. Je 150/110 g; 1 kg = 5.87/8.00",
+      "image_bbox": [
+        0.541,
+        0.4317,
+        0.8079,
+        0.565
+      ],
+      "page": 56,
+      "category": "sweets_snacks",
+      "product_en": "Lay's Chips",
+      "product_zh_tw": "Lay's 洋芋片"
+    },
+    {
+      "product": "Butter",
+      "brand": "Weihenstephan",
+      "price": 0.88,
+      "original_price": 0.95,
+      "discount": "-69% mit Lidl Plus",
+      "detail": "Gekühlt. Je 250 g; 1 kg = 3.80 (Lidl Plus 1 kg = 3.52); UVP 2.89, -67%",
+      "image_bbox": [
+        0.5537,
+        0.5742,
+        0.7952,
+        0.6642
+      ],
+      "page": 56,
+      "category": "dairy",
+      "product_en": "Butter",
+      "product_zh_tw": "奶油"
+    },
+    {
+      "product": "CR2032 Batterien",
+      "brand": "Varta",
+      "price": 2.39,
+      "original_price": 12.99,
+      "discount": "-81%",
+      "detail": "Je 4 Stück",
+      "image_bbox": [
+        0.6045,
+        0.07,
+        0.8503,
+        0.2683
+      ],
+      "page": 57,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    },
+    {
+      "product": "MSC Fish & Chips XXL",
+      "brand": "Nordsee",
+      "price": 5.99,
+      "original_price": null,
+      "discount": null,
+      "detail": "Tiefgefroren. Je 800 g; 1 kg = 7.49",
+      "image_bbox": [
+        0.0537,
+        0.2983,
+        0.291,
+        0.4175
+      ],
+      "page": 57,
+      "category": "instant_food",
+      "product_en": "MSC Fish & Chips XXL",
+      "product_zh_tw": "MSC 炸魚薯條 XXL"
+    },
+    {
+      "product": "Sahneheringsfilets",
+      "brand": "Nadler",
+      "price": 2.79,
+      "original_price": 4.79,
+      "discount": "-41%",
+      "detail": "Versch. Sorten. Gekühlt. Je 500 g; 1 kg = 5.58",
+      "image_bbox": [
+        0.3573,
+        0.2858,
+        0.6285,
+        0.4067
+      ],
+      "page": 57,
+      "category": "seafood",
+      "product_en": "Cream Herring Filets",
+      "product_zh_tw": "奶油鯡魚排"
+    },
+    {
+      "product": "Pfannen Gnocchi",
+      "brand": "Giovanni Rana",
+      "price": 1.99,
+      "original_price": 2.99,
+      "discount": "-33%",
+      "detail": "Versch. Sorten. Gekühlt. Je 280/300 g; 1 kg = 7.11/6.63",
+      "image_bbox": [
+        0.7754,
+        0.2908,
+        0.9322,
+        0.4175
+      ],
+      "page": 57,
+      "category": "instant_food",
+      "product_en": "Pan Gnocchi",
+      "product_zh_tw": "平底鍋 義式麵疙瘩"
+    },
+    {
+      "product": "Ziegenkäse",
+      "brand": "Der Grüne Altenburger",
+      "price": 2.39,
+      "original_price": 2.99,
+      "discount": "-20%",
+      "detail": "Versch. Sorten. Gekühlt. Je 90/100/150 g; 1 kg = 26.56/23.90/15.93",
+      "image_bbox": [
+        0.0664,
+        0.51,
+        0.2768,
+        0.6183
+      ],
+      "page": 57,
+      "category": "dairy",
+      "product_en": "Goat cheese",
+      "product_zh_tw": "山羊起司"
+    },
+    {
+      "product": "Irische Käsescheiben",
+      "brand": "Kerrygold",
+      "price": 1.59,
+      "original_price": 2.99,
+      "discount": "-46%",
+      "detail": "Versch. Sorten. Gekühlt. Je 120/130 g; 1 kg = 13.25/12.23",
+      "image_bbox": [
+        0.4251,
+        0.51,
+        0.661,
+        0.6375
+      ],
+      "page": 57,
+      "category": "dairy",
+      "product_en": "Irish cheese slices",
+      "product_zh_tw": "愛爾蘭起司片"
+    },
+    {
+      "product": "Wackelpudding/Doppel-Decker",
+      "brand": "Müller",
+      "price": 0.99,
+      "original_price": 1.59,
+      "discount": "-37%",
+      "detail": "Versch. Sorten. Gekühlt. Je 500 g; 1 kg = 1.98",
+      "image_bbox": [
+        0.7726,
+        0.5117,
+        0.9492,
+        0.6183
+      ],
+      "page": 57,
+      "category": "dairy",
+      "product_en": "Jelly pudding/Doppel-Decker",
+      "product_zh_tw": "果凍布丁/Doppel-Decker"
+    },
+    {
+      "product": "Bueno",
+      "brand": "Kinder",
+      "price": 4.59,
+      "original_price": null,
+      "discount": "-30%",
+      "detail": "Je 258 g; 1 kg = 17.79; Standardpackung: 129 g; 12er-Pack",
+      "image_bbox": [
+        0.1045,
+        0.735,
+        0.291,
+        0.8667
+      ],
+      "page": 57,
+      "category": "sweets_snacks",
+      "product_en": "Bueno",
+      "product_zh_tw": "Bueno"
+    },
+    {
+      "product": "Smoothie",
+      "brand": "True Fruits",
+      "price": 3.49,
+      "original_price": 4.49,
+      "discount": "-22%",
+      "detail": "Versch. Sorten. Gekühlt. Je 0,75 l; 1 l = 4.65",
+      "image_bbox": [
+        0.3616,
+        0.7317,
+        0.5226,
+        0.8708
+      ],
+      "page": 57,
+      "category": "drinks",
+      "product_en": "Smoothie",
+      "product_zh_tw": "思慕雪"
+    },
+    {
+      "product": "Kraft Aktiv Lemon Duftspüler XXL",
+      "brand": "WC Frisch",
+      "price": 6.99,
+      "original_price": 8.89,
+      "discount": "-21%",
+      "detail": "Je 6x 50 g; 1 kg = 23.30; 6er-Pack",
+      "image_bbox": [
+        0.7881,
+        0.7333,
+        0.9463,
+        0.8608
+      ],
+      "page": 57,
+      "category": "non_food",
+      "product_en": null,
+      "product_zh_tw": null
+    }
+  ]
+}

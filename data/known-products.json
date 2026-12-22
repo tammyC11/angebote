@@ -56,6 +56,30 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "2025 Bonito Gusto Valencia DOP": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "2025 Ca’ dei Brittj Friulano Friuli DOC": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "2025 Côtes Catalanes Rosé IGP": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "2025 Côtes du Roussillon Villages AOP by Michel Chapoutier": {
       "category": "alcohol",
       "en": null,
@@ -80,6 +104,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "2025 Markus Schneider – Rotwein-Cuvée": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "2025 Primitivo di Manduria DOC | EXQUISITE COLLECTION": {
       "category": "alcohol",
       "en": null,
@@ -87,6 +119,30 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "2025 Robert Schätzle – Grauer Burgunder QbA": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "2025 Stefan Bietighöfer – Bio-Weißburgunder Réserve": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "2025 Toscana Vermentino IGT | COSTELLORE": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "3 in 1 Duschgel | Axe": {
       "category": "non_food",
@@ -111,6 +167,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "5 Stars | Metaxa": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "5€ Coupon | Lidl": {
       "category": "non_food",
@@ -288,6 +352,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Air Fryer Pizza | Fryzza": {
+      "category": "instant_food",
+      "en": "Air Fryer Pizza",
+      "zh": "氣炸鍋披薩",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Akazienhonig | Deluxe": {
       "category": "pantry",
       "en": "Acacia honey",
@@ -344,6 +416,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Alkaline-Batterien | ACTIV ENERGY": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Alkaline-Batterien | ENERGIZER": {
       "category": "non_food",
       "en": null,
@@ -376,6 +456,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Almighurt | EHRMANN": {
+      "category": "dairy",
+      "en": "Almighurt",
+      "zh": "Almighurt",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Aloe Vera Getränk XXL | Solevita": {
       "category": "drinks",
       "en": "Aloe Vera drink XXL",
@@ -392,6 +480,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Alpen-Frischkäse | ALMETTE": {
+      "category": "dairy",
+      "en": "Alpen fresh cheese",
+      "zh": "Alpen 新鮮起司",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Alpenhain Back-Käse": {
       "category": "dairy",
       "en": "Alpenhain Baking Cheese",
@@ -399,6 +495,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Alpenhain Obazda oder Camembert-Creme": {
+      "category": "dairy",
+      "en": "Alpenhain Obazda or Camembert cream",
+      "zh": "Alpenhain Obazda 或 Camembert 奶霜",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "alpro Drink": {
       "category": "dairy",
@@ -488,6 +592,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Amaryllis-Strauß": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Amecke Fruchtsaft,": {
       "category": "drinks",
       "en": "Amecke Fruit juice",
@@ -511,6 +623,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Ananas Scheiben | Freshona": {
+      "category": "pantry",
+      "en": "Pineapple slices",
+      "zh": "鳳梨片",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Ananas, lose": {
       "category": "fruits",
@@ -568,6 +688,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Antipasti | Chef Select": {
+      "category": "pantry",
+      "en": "Antipasti",
+      "zh": "義式開胃菜",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Antipasti | KING’S CROWN": {
       "category": "pantry",
       "en": "Antipasti",
@@ -591,6 +719,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Antipasticreme | Chef Select": {
+      "category": "pantry",
+      "en": "Antipasti cream",
+      "zh": "Antipasti 抹醬",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Antipasto Salumi Piacentini DOP | DELUXE": {
       "category": "meat",
@@ -631,6 +767,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Aperol® | APEROL": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Äpfel ALDIamo, lose": {
       "category": "fruits",
@@ -832,6 +976,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "ASC White Tiger Garnelen | Fischerstolz": {
+      "category": "seafood",
+      "en": "ASC White Tiger shrimp",
+      "zh": "ASC White Tiger 大蝦",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "ASC White Tiger Garnelenring | DELUXE": {
       "category": "seafood",
       "en": "ASC White Tiger shrimp ring",
@@ -920,6 +1072,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Austern-Trilogie | Deluxe": {
+      "category": "seafood",
+      "en": "Oyster trilogy",
+      "zh": "生蠔三重奏",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Australische Lammfilets | Deluxe": {
       "category": "meat",
       "en": "Australian Lamb Fillets",
@@ -983,6 +1143,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Bacardi Carta Blanca Superior White Rum": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Back-Camembert | ALPENHAIN": {
+      "category": "dairy",
+      "en": "Bake Camembert",
+      "zh": "烘烤卡門貝爾",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Back-Camembert | MILSANI": {
       "category": "dairy",
@@ -1096,6 +1272,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Bacon | GUT DREI EICHEN": {
+      "category": "meat",
+      "en": "Bacon",
+      "zh": "培根",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Bad-Reiniger Kraft & Glanz | W5": {
       "category": "non_food",
       "en": null,
@@ -1120,6 +1304,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Bailey's | Bailey's": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Baileys Irish Cream Liqueur": {
       "category": "alcohol",
       "en": null,
@@ -1127,6 +1319,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Bake Rolls | TUC": {
+      "category": "sweets_snacks",
+      "en": "Bake Rolls",
+      "zh": "Bake Rolls",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Baklava Mischung | Confiserie Firenze": {
       "category": "sweets_snacks",
@@ -1208,6 +1408,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Barilla Collezione, Al Bronzo, Protein+ Pasta-Spezialität aus Hartweizengrieß oder Integrale": {
+      "category": "pantry",
+      "en": "Barilla Collezione, Al Bronzo, Protein+ Pasta Specialty from Durum Wheat Semolina or Wholemeal",
+      "zh": "Barilla Collezione, Al Bronzo, Protein+ 義大利麵 硬質小麥粗粒粉或全麥",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Barilla Italienische Pasta": {
       "category": "pantry",
       "en": "Barilla Italian Pasta",
@@ -1231,6 +1439,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Barista | MELITTA": {
+      "category": "drinks",
+      "en": "Barista",
+      "zh": "Barista",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Bärlauch- oder Farmland-Schinken": {
       "category": "meat",
@@ -1271,6 +1487,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Bauernbaguette": {
+      "category": "bread",
+      "en": "Farm Baguette",
+      "zh": "農家長棍麵包",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Bauerngurken": {
+      "category": "vegetables",
+      "en": "Farm Cucumbers",
+      "zh": "農家黃瓜",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Bauli oder Maxsport Protein Bar Riegel": {
       "category": "sweets_snacks",
@@ -1328,6 +1560,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Bayreuther Hell,": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Bayrische Bestreut": {
       "category": "bread",
       "en": "Bavarian Bestreut",
@@ -1335,6 +1575,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "BBQ Sauce | Bull's Eye": {
+      "category": "pantry",
+      "en": "BBQ sauce",
+      "zh": "BBQ 醬",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "BBQUE Bayerische Barbecue-Sauce": {
       "category": "pantry",
@@ -1367,6 +1615,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Beck‘s Pils oder Jever Pilsener": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Beeck Riesengarnelen": {
       "category": "seafood",
@@ -1471,6 +1727,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Berchtesgadener Land Haltbare Berg- und Alpen-Milch,": {
+      "category": "dairy",
+      "en": "Berchtesgadener Land long-life mountain and alpine milk",
+      "zh": "Berchtesgadener Land 長效保存 山地與高山牛奶",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Berchtesgadener Land Haltbare Milch,": {
       "category": "dairy",
@@ -1615,6 +1879,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Bicolor Brioche Croissant | Deluxe": {
+      "category": "bread",
+      "en": "Bicolor Brioche Croissant",
+      "zh": "雙色 Brioche 可頌",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Bicolor Croissant | Deluxe": {
       "category": "bread",
@@ -1952,6 +2224,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Bio-Knusperriegel": {
+      "category": "sweets_snacks",
+      "en": "Organic crunchy bars",
+      "zh": "有機脆口棒",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Bio-Kräuterseitlinge": {
+      "category": "vegetables",
+      "en": "Organic king oyster mushrooms",
+      "zh": "有機杏鮑菇",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Bio-Landhähnchen-Flügel | NUR NUR NATUR": {
       "category": "meat",
       "en": "Organic country chicken wings",
@@ -1991,6 +2279,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Bio-Möhren": {
+      "category": "vegetables",
+      "en": "Organic carrots",
+      "zh": "有機胡蘿蔔",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Bio-Mozzarella | BIO": {
       "category": "dairy",
@@ -2208,6 +2504,30 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Biskin": {
+      "category": "pantry",
+      "en": "Biskin",
+      "zh": "Biskin",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Bistro Baguette | Dr. Oetker": {
+      "category": "instant_food",
+      "en": "Bistro Baguette",
+      "zh": "Bistro 法棍",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Bistro Baguette | DR. OETKER": {
+      "category": "instant_food",
+      "en": "Bistro Baguette",
+      "zh": "Bistro 法棍",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Black Ruby Blended Scotch Whisky | Johnnie Walker": {
       "category": "alcohol",
       "en": null,
@@ -2288,6 +2608,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Bockwurst | Dulano": {
+      "category": "meat",
+      "en": "Bockwurst",
+      "zh": "博克香腸",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Bohrlochfüller | VERSCHLUSSFIX": {
       "category": "non_food",
       "en": null,
@@ -2319,6 +2647,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Booster Energydrink,": {
+      "category": "drinks",
+      "en": "Booster Energy drink",
+      "zh": "Booster 能量飲料",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Boots | Esmara": {
       "category": "non_food",
@@ -2359,6 +2695,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Bourbon Whiskey | CLARKE’S": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Brandy de Jerez Solera Gran Reserva | CARLOS I": {
       "category": "alcohol",
@@ -2408,6 +2752,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Brezli/Sticks | Funny-Frisch": {
+      "category": "sweets_snacks",
+      "en": "Pretzel/Sticks",
+      "zh": "椒鹽脆餅/棒",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Brioche-Croissant mit Cremefüllung": {
       "category": "bread",
       "en": "Brioche Croissant with Cream Filling",
@@ -2431,6 +2783,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Brot XXL | BLOCK HOUSE": {
+      "category": "bread",
+      "en": "Bread XXL",
+      "zh": "麵包 XXL",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Brotaufstrich | Brunch": {
       "category": "pantry",
@@ -2616,6 +2976,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Butter | Weihenstephan": {
+      "category": "dairy",
+      "en": "Butter",
+      "zh": "奶油",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Butter-Mandel-Stollen | WINTERTRAUM": {
       "category": "sweets_snacks",
       "en": "Butter almond stollen",
@@ -2631,6 +2999,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Butterkeks-Sahnelikör": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Butterkekse | LEIBNIZ": {
       "category": "sweets_snacks",
@@ -2800,6 +3176,30 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Carré Gourmet/Snack | Président": {
+      "category": "dairy",
+      "en": "Carré Gourmet/Snack",
+      "zh": "Carré 美食/點心",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Casa Modena Italienischer Parma Schinken „Pelatello“": {
+      "category": "meat",
+      "en": "Casa Modena Italian Parma Ham „Pelatello“",
+      "zh": "Casa Modena 義大利帕瑪火腿 „Pelatello“",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Casa Modena Salame Gran Magro": {
+      "category": "meat",
+      "en": "Casa Modena Salame Gran Magro",
+      "zh": "Casa Modena 薩拉米 Gran Magro",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Cashewkerne | ALDI": {
       "category": "sweets_snacks",
       "en": "Cashew Kernels",
@@ -2848,6 +3248,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Celebrations": {
+      "category": "sweets_snacks",
+      "en": "Celebrations",
+      "zh": "Celebrations",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Celebrations | Celebrations": {
       "category": "sweets_snacks",
       "en": "Celebrations",
@@ -2888,6 +3296,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Champagne | VEUVE MONSIGNY": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Champagne Brut Premier Cru Cuvée Prestige | VEUVE MONSIGNY": {
       "category": "alcohol",
       "en": null,
@@ -2919,6 +3335,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Champagne Pommery": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Champagner | COMTE DE SENNEVAL": {
       "category": "alcohol",
@@ -2976,6 +3400,46 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Champignons, braun": {
+      "category": "vegetables",
+      "en": "Mushrooms, brown",
+      "zh": "棕色洋菇",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Chantré Weinbrand": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Charcuterie-Brett mit Deckel | CROFTON": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Chardonnay | FRANÇOIS NOBLECOUR": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Chardonnay alkoholfrei": {
+      "category": "drinks",
+      "en": "Chardonnay alcohol-free",
+      "zh": "Chardonnay 無酒精",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Chardonnay Methode Traditionnelle Brut | FRANÇOIS NOBLECOUR": {
       "category": "alcohol",
       "en": null,
@@ -2999,6 +3463,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Cheesecake | MONDELEZ": {
+      "category": "sweets_snacks",
+      "en": "Cheesecake",
+      "zh": "起司蛋糕",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Cheestrings® | CHEESTRINGS": {
       "category": "dairy",
@@ -3031,6 +3503,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Chicken Nuggets | MEINE METZGEREI": {
+      "category": "meat",
+      "en": "Chicken Nuggets",
+      "zh": "雞塊",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Chicken Stripes | JACK’S FARM": {
       "category": "meat",
@@ -3104,6 +3584,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Choc Berries Balls | Boujee": {
+      "category": "sweets_snacks",
+      "en": "Chocolate Berries Balls",
+      "zh": "巧克力莓果球",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Choco | LEIBNIZ": {
       "category": "sweets_snacks",
       "en": "Choco",
@@ -3176,6 +3664,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Cien Pflegecreme, Duschgel, Deodorant, Körperpflege (Cien-Sortiment) | Cien": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Classic | Nescafé": {
       "category": "drinks",
       "en": "Classic",
@@ -3199,6 +3695,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Coca-Cola / Fanta / Sprite / Mezzo Mix | Coca-Cola": {
+      "category": "drinks",
+      "en": "Coca-Cola / Fanta / Sprite / Mezzo Mix",
+      "zh": "Coca-Cola / Fanta / Sprite / Mezzo Mix",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Coca-Cola | Coca-Cola": {
+      "category": "drinks",
+      "en": "Coca-Cola",
+      "zh": "可口可樂",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Coca-Cola*, Fanta, Sprite oder mezzo mix*": {
       "category": "drinks",
@@ -3264,6 +3776,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Cocktail „Marseille“": {
+      "category": "seafood",
+      "en": "Cocktail „Marseille“",
+      "zh": "雞尾酒「Marseille」",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Cocktail-Shaker oder Barzubehör | CROFTON": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Cocktailstrauchtomaten": {
       "category": "vegetables",
       "en": "Cocktail Vine Tomatoes",
@@ -3280,6 +3808,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Coffee Pads XXL | Senseo": {
+      "category": "drinks",
+      "en": "Coffee Pads XXL",
+      "zh": "咖啡 Pads XXL",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Cognac V.S. | GRAND RAYON": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Cola oder Limonade": {
       "category": "drinks",
       "en": "Cola or lemonade",
@@ -3288,6 +3832,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Cola* oder Limonade": {
+      "category": "drinks",
+      "en": "Cola* or lemonade",
+      "zh": "Cola* 或 檸檬汽水",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Collezione | Barilla": {
       "category": "pantry",
       "en": "Collezione",
@@ -3295,6 +3847,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Comic-Taschenbuch | LUSTIGES ENTENHAUSEN": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Cookies | BISCOTTO": {
       "category": "sweets_snacks",
@@ -3400,6 +3960,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Country | Kinder": {
+      "category": "sweets_snacks",
+      "en": "Country",
+      "zh": "Country",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "CR2032 Batterien | Varta": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Cracker | TUC": {
       "category": "sweets_snacks",
       "en": "Crackers",
@@ -3415,6 +3991,30 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Crema d'Oro | Dallmayr": {
+      "category": "drinks",
+      "en": "Crema d'Oro",
+      "zh": "Crema d'Oro",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Crema di Pistacchio | RAVINI": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Crémant de Bordeaux / Loire | MARQUIS DE BEAUCEL": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Crème à la Cuisine | MILSANI": {
       "category": "dairy",
@@ -3440,6 +4040,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Crème fraîche oder leicht | MILSANI": {
+      "category": "dairy",
+      "en": "Crème fraîche or light",
+      "zh": "法式酸奶油或低脂",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Cremefine | Rama": {
       "category": "dairy",
       "en": "Cremefine",
@@ -3456,6 +4064,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Cremiger Genuss | BLACKSTONE": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Cremissimo | LANGNESE": {
       "category": "sweets_snacks",
       "en": "Cremissimo",
@@ -3471,6 +4087,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Crispy | Kinder": {
+      "category": "sweets_snacks",
+      "en": "Crispy",
+      "zh": "Crispy",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Croissant mit Biscoff*": {
       "category": "bread",
@@ -3495,6 +4119,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Crunchips | LORENZ": {
+      "category": "sweets_snacks",
+      "en": "Crunchips",
+      "zh": "Crunchips",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Crunchy High Protein Bar Double Brownie-Almond Crisp | IronMaxx": {
       "category": "sweets_snacks",
@@ -3552,6 +4184,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Dahlhoff Feinkost Kartoffel-Salat": {
+      "category": "instant_food",
+      "en": "Dahlhoff Deli Potato Salad",
+      "zh": "Dahlhoff 熟食 馬鈴薯沙拉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Dallmayr Crema d‘Oro": {
       "category": "drinks",
       "en": "Dallmayr Crema d‘Oro",
@@ -3576,6 +4216,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Danone Actimel Drink": {
+      "category": "dairy",
+      "en": "Danone Actimel drink",
+      "zh": "Danone Actimel 飲品",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Danone Activia Joghurt oder Kefir Big Pot": {
+      "category": "dairy",
+      "en": "Danone Activia yogurt or kefir Big Pot",
+      "zh": "Danone Activia 優格 或 克非爾 Big Pot",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Das Original Butterschmalz | Butaris": {
       "category": "dairy",
       "en": "The Original Clarified Butter",
@@ -3591,6 +4247,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Datteln": {
+      "category": "fruits",
+      "en": "Dates",
+      "zh": "椰棗",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Datteltomaten": {
       "category": "vegetables",
@@ -3640,6 +4304,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Delikatess Geflügel-Wiener | Dulano": {
+      "category": "meat",
+      "en": "Delicacy poultry Wiener",
+      "zh": "精選禽肉 Wiener 香腸",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Delikatess Lachsschinken | GUT DREI EICHEN": {
       "category": "meat",
       "en": "Delicacy salmon ham",
@@ -3656,6 +4328,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Delikatess Mini Wiener | Dulano": {
+      "category": "meat",
+      "en": "Delicacy mini Wiener",
+      "zh": "精選迷你 Wiener 香腸",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Delikatess Schinkenwürstchen | LANDBECK": {
       "category": "meat",
       "en": "Delicacy ham sausages",
@@ -3663,6 +4343,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Delikatess Wiener Würstchen | Dulano": {
+      "category": "meat",
+      "en": "Delicacy Wiener sausages",
+      "zh": "精選 Wiener 香腸",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Deluxe-Woche Räucherlachs, Gnocchi, Hirschbraten | Deluxe": {
       "category": "other",
@@ -3712,6 +4400,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Der Große Joghurt | Bauer": {
+      "category": "dairy",
+      "en": "The Large Yogurt",
+      "zh": "大型優格",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Der Himmlische | Mövenpick": {
       "category": "drinks",
       "en": "The Heavenly One",
@@ -3719,6 +4415,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Der kleine Runde oder Bavaria blu | BERGADER": {
+      "category": "dairy",
+      "en": "The little round or Bavaria blu",
+      "zh": "小圓 或 Bavaria blu",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Der scharfe oder freche Maxx": {
       "category": "dairy",
@@ -3792,6 +4496,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Deutsche Kalbs-Oberschalen-Schnitzel": {
+      "category": "meat",
+      "en": "German Veal Top Round Schnitzel",
+      "zh": "德國小牛上腿肉排",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Deutsche Speisekartoffeln, vorwiegend festkochend": {
       "category": "vegetables",
       "en": "German Table Potatoes, mainly firm-cooking",
@@ -3856,6 +4568,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Develey Senf": {
+      "category": "pantry",
+      "en": "Develey Mustard",
+      "zh": "Develey 芥末醬",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Die Besten Geschenk | FERRERO": {
       "category": "sweets_snacks",
       "en": "Die Besten Geschenk",
@@ -3863,6 +4583,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Die Bio-Heumilch Bauern aus Bayern Bio-Joghurt mild": {
+      "category": "dairy",
+      "en": "Die Bio-Heumilch Bauern aus Bayern organic yogurt mild",
+      "zh": "Die Bio-Heumilch Bauern aus Bayern 有機優格 溫和",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Die Bio-Heumilch-Bauern aus Bayern Bio-Käse": {
+      "category": "dairy",
+      "en": "Die Bio-Heumilch-Bauern aus Bayern organic cheese",
+      "zh": "Die Bio-Heumilch-Bauern aus Bayern 有機起司",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Die Käse-Manufaktur Allgäu Jahrhundert- oder Blüten Weichei-Käse": {
       "category": "dairy",
@@ -3951,6 +4687,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Dips | Chef Select": {
+      "category": "other",
+      "en": "Dips",
+      "zh": "蘸醬",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Discreet Hygieneeinlagen | Always": {
       "category": "non_food",
@@ -4064,6 +4808,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Dr. Oetker Crème fraîche": {
+      "category": "dairy",
+      "en": "Dr. Oetker crème fraîche",
+      "zh": "Dr. Oetker 法式酸奶油",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Dr. Oetker Dessert": {
       "category": "dairy",
       "en": "Dr. Oetker Dessert",
@@ -4168,6 +4920,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Driscoll's Himbeeren": {
+      "category": "fruits",
+      "en": "Driscoll's raspberries",
+      "zh": "Driscoll's 覆盆子",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Driscoll‘s Himbeeren": {
       "category": "fruits",
       "en": "Driscoll‘s Raspberries",
@@ -4191,6 +4951,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Dunkle, kernlose Trauben": {
+      "category": "fruits",
+      "en": "Dark, seedless grapes",
+      "zh": "深色無籽葡萄",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Duplo | Duplo": {
       "category": "sweets_snacks",
@@ -4223,6 +4991,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Duschbad | Duschdas": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Eau de Parfum | JAWHARA": {
       "category": "non_food",
@@ -4288,6 +5064,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "EDEKA Bio Bio-Räucherlachs": {
+      "category": "seafood",
+      "en": "EDEKA Bio Smoked Salmon",
+      "zh": "EDEKA 有機煙燻鮭魚",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "EDEKA Bio Bio-Tofu": {
       "category": "meat",
       "en": "EDEKA Organic Tofu",
@@ -4296,6 +5080,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "EDEKA Bio Kokosnuss-Milch": {
+      "category": "dairy",
+      "en": "EDEKA Organic Coconut Milk",
+      "zh": "EDEKA 有機 椰奶",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "EDEKA Bio Mozzarella": {
+      "category": "dairy",
+      "en": "EDEKA organic mozzarella",
+      "zh": "EDEKA 有機莫札瑞拉起司",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "EDEKA Genussmomente Appenzeller": {
       "category": "dairy",
       "en": "EDEKA Genussmomente Appenzeller",
@@ -4303,6 +5103,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "EDEKA Genussmomente Barbarie-Entenschenkel oder -brustfilet": {
+      "category": "meat",
+      "en": "EDEKA Genussmomente Barbary Duck Leg or Breast Fillet",
+      "zh": "EDEKA Genussmomente 巴貝里鴨腿或鴨胸片",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "EDEKA Genussmomente Bratapfel-, Zimtsterne- oder Tannenbäume-Eis": {
       "category": "sweets_snacks",
@@ -4327,6 +5135,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "EDEKA Genussmomente Burrata, Burrata di Bufala oder Stracciatella di Burrata": {
+      "category": "dairy",
+      "en": "EDEKA Genussmomente Burrata, Burrata di Bufala or Stracciatella di Burrata",
+      "zh": "EDEKA Genussmomente Burrata、Burrata di Bufala 或 Stracciatella di Burrata",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "EDEKA Genussmomente Dessert": {
       "category": "dairy",
@@ -4368,6 +5184,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "EDEKA Genussmomente Französische Racletteplatte": {
+      "category": "dairy",
+      "en": "EDEKA Genussmomente French raclette platter",
+      "zh": "EDEKA Genussmomente 法式 Raclette 起司拼盤",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "EDEKA Genussmomente Herzogin Kartoffeln": {
       "category": "instant_food",
       "en": "EDEKA Genussmomente Duchess Potatoes",
@@ -4383,6 +5207,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "EDEKA Genussmomente oder SanLucar Mandarinen": {
+      "category": "fruits",
+      "en": "EDEKA Genussmomente or SanLucar mandarins",
+      "zh": "EDEKA Genussmomente 或 SanLucar 橘子",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "EDEKA Genussmomente oder SanLucar Orangen „Navelina“": {
+      "category": "fruits",
+      "en": "EDEKA Genussmomente or SanLucar oranges „Navelina“",
+      "zh": "EDEKA Genussmomente 或 SanLucar 柳橙 „Navelina“",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "EDEKA Genussmomente Parma Schinken": {
       "category": "meat",
@@ -4407,6 +5247,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "EDEKA Genussmomente Trüffel-Salami Scheiben": {
+      "category": "meat",
+      "en": "EDEKA Genussmomente Truffle Salami Slices",
+      "zh": "EDEKA Genussmomente 松露薩拉米片",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "EDEKA Genussmomente Trüffelbutter": {
       "category": "dairy",
@@ -4440,6 +5288,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "EDEKA Herzstücke Antipasti": {
+      "category": "pantry",
+      "en": "EDEKA Herzstücke Antipasti",
+      "zh": "EDEKA Herzstücke 義式前菜",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "EDEKA Herzstücke Avocado „Hass“": {
+      "category": "fruits",
+      "en": "EDEKA Herzstücke avocado „Hass“",
+      "zh": "EDEKA Herzstücke 酪梨 „Hass“",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "EDEKA Herzstücke Chocoluv, Tafel- oder schweizer Schokolade": {
       "category": "sweets_snacks",
       "en": "EDEKA Herzstücke Chocoluv, Bar or Swiss Chocolate",
@@ -4455,6 +5319,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "EDEKA Herzstücke Eistee": {
+      "category": "drinks",
+      "en": "EDEKA Herzstücke Iced Tea",
+      "zh": "EDEKA Herzstücke 冰茶",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "EDEKA Herzstücke Feinkost-Salat": {
       "category": "instant_food",
@@ -4480,6 +5352,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "EDEKA Herzstücke Grana Padano": {
+      "category": "dairy",
+      "en": "EDEKA Herzstücke Grana Padano",
+      "zh": "EDEKA Herzstücke Grana Padano",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "EDEKA Herzstücke Hähnchenkeulen": {
       "category": "meat",
       "en": "EDEKA Herzstücke Chicken Drumsticks",
@@ -4495,6 +5375,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "EDEKA Herzstücke Jamón Serrano": {
+      "category": "meat",
+      "en": "EDEKA Herzstücke Jamón Serrano",
+      "zh": "EDEKA Herzstücke 塞拉諾火腿",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "EDEKA Herzstücke Knusper-Müsli": {
       "category": "pantry",
@@ -4519,6 +5407,38 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "EDEKA Herzstücke Laugen- oder Butter-Croissants": {
+      "category": "bread",
+      "en": "EDEKA Herzstücke Lye or Butter Croissants",
+      "zh": "EDEKA Herzstücke 鹼水或奶油可頌",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "EDEKA Herzstücke Mandarinen": {
+      "category": "fruits",
+      "en": "EDEKA Herzstücke mandarins",
+      "zh": "EDEKA Herzstücke 橘子",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "EDEKA Herzstücke Mango „Kent/Keitt“": {
+      "category": "fruits",
+      "en": "EDEKA Herzstücke mango „Kent/Keitt“",
+      "zh": "EDEKA Herzstücke 芒果 „Kent/Keitt“",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "EDEKA Herzstücke Mini-Pflaumentomaten": {
+      "category": "vegetables",
+      "en": "EDEKA Herzstücke Mini plum tomatoes",
+      "zh": "EDEKA Herzstücke 迷你李子番茄",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "EDEKA Herzstücke Mini-Romanasalat": {
       "category": "vegetables",
@@ -4640,6 +5560,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "EDEKA Herzstücke Speisekartoffeln „Drillinge“ aus Frankreich oder Zwiebel-Mix": {
+      "category": "vegetables",
+      "en": "EDEKA Herzstücke table potatoes „Drillinge“ from France or onion mix",
+      "zh": "EDEKA Herzstücke 食用馬鈴薯 „Drillinge“ 來自法國 或 洋蔥綜合",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "EDEKA Herzstücke Tafeläpfel „Magic Star“": {
       "category": "fruits",
       "en": "EDEKA Herzstücke table apples „Magic Star“",
@@ -4655,6 +5583,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "EDEKA Herzstücke Weihnachts-Strauß": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "EDEKA Herzstücke Weihnachtsmann": {
       "category": "sweets_snacks",
@@ -4727,6 +5663,30 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "EDEKA Regional Knödelteig": {
+      "category": "pantry",
+      "en": "EDEKA Regional Dumpling Dough",
+      "zh": "EDEKA Regional 丸子麵團",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "EDEKA Regional Kochsalami": {
+      "category": "meat",
+      "en": "EDEKA Regional Cooking Salami",
+      "zh": "EDEKA Regional 烹煮薩拉米",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "EDEKA Regional Rohpolnische": {
+      "category": "meat",
+      "en": "EDEKA Regional Rohpolnische",
+      "zh": "EDEKA Regional Rohpolnische",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "EDEKA Regional Speisekartoffeln": {
       "category": "vegetables",
@@ -4904,6 +5864,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Eierlikör Advocaat | BASTEI": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Eilles oder Idee Kaffee": {
       "category": "drinks",
       "en": "Eilles or Idee Coffee",
@@ -4935,6 +5903,30 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Eis Bourbon Vanille | Mövenpick": {
+      "category": "sweets_snacks",
+      "en": "Ice Cream Bourbon Vanilla",
+      "zh": "冰淇淋 Bourbon 香草",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Eis-Croissant | Bon Gelati": {
+      "category": "sweets_snacks",
+      "en": "Ice Cream Croissant",
+      "zh": "冰淇淋可頌",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Eis-Schale | MÖVENPICK": {
+      "category": "sweets_snacks",
+      "en": "Ice cream bowl",
+      "zh": "冰淇淋碗",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Eis-Zimtsterne | GOURMET FINEST CUISINE": {
       "category": "sweets_snacks",
@@ -5000,6 +5992,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Elektrische Zahnbürste Pro | Oral-B": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Elektrisches Fondue | SILVERCREST": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Elektrolyte | MULTINORM": {
       "category": "other",
       "en": "Electrolytes",
@@ -5023,6 +6031,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Energiespar-Zubehör | WORKZONE": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Energy Drink | Monster": {
       "category": "drinks",
@@ -5104,6 +6120,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Erdbeeren": {
+      "category": "fruits",
+      "en": "Strawberries",
+      "zh": "草莓",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Erdinger Helles, Weißbier versch. Sorten, auch alkoholfrei oder Natur-Radler": {
       "category": "alcohol",
       "en": null,
@@ -5111,6 +6135,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Erdnuss Flips | SUN SNACKS": {
+      "category": "sweets_snacks",
+      "en": "Peanut Flips",
+      "zh": "花生Flips",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Erdnussberge | WINTERTRAUM": {
       "category": "sweets_snacks",
@@ -5176,6 +6208,30 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Escal Garnelen": {
+      "category": "seafood",
+      "en": "Escal Shrimp",
+      "zh": "Escal 蝦",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "ESN GOAT Bar": {
+      "category": "sweets_snacks",
+      "en": "ESN GOAT Bar",
+      "zh": "ESN GOAT 棒",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Espresso Classico oder Caffè Gustoso | BARISSIMO": {
+      "category": "drinks",
+      "en": "Espresso Classico or Caffè Gustoso",
+      "zh": "Espresso Classico 或 Caffè Gustoso",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Essig-Essenz | DELIKATO": {
       "category": "pantry",
       "en": "Vinegar essence",
@@ -5199,6 +6255,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Esskastanien/Maronen, lose": {
+      "category": "sweets_snacks",
+      "en": "Edible chestnuts/Chestnuts, loose",
+      "zh": "食用栗子/栗子，散裝",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "experimenta - Das Science Center in Heilbronn | experimenta": {
       "category": "non_food",
@@ -5296,6 +6360,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Feastables | MRBEAST": {
+      "category": "sweets_snacks",
+      "en": "Feastables",
+      "zh": "Feastables",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Feine Bandnudeln | Nudelhof": {
       "category": "pantry",
       "en": "Fine ribbon noodles",
@@ -5343,6 +6415,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Feinfisch-Trio | GOURMET FINEST CUISINE": {
+      "category": "seafood",
+      "en": "Fine fish trio",
+      "zh": "精緻魚三拼",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Feingefüllte Kugeln | Favorina": {
       "category": "sweets_snacks",
@@ -5400,6 +6480,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Fernet-Branca | Fernet-Branca": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Ferrero Die Besten,": {
       "category": "sweets_snacks",
       "en": "Ferrero Die Besten",
@@ -5440,6 +6528,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Fertiggericht | Iglo": {
+      "category": "instant_food",
+      "en": "Ready Meal",
+      "zh": "即食餐點",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Fertiggericht | Youcook": {
       "category": "instant_food",
       "en": "Ready Meal",
@@ -5455,6 +6551,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Festtags-Aufschnitt": {
+      "category": "meat",
+      "en": "Festive Cold Cuts",
+      "zh": "節慶切片肉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Festtags-Pute | GOURMET FINEST CUISINE": {
+      "category": "meat",
+      "en": "Festive turkey",
+      "zh": "節慶火雞",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Festtags-Putenrolle": {
       "category": "meat",
@@ -5544,6 +6656,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Finello | ARLA": {
+      "category": "dairy",
+      "en": "Finello",
+      "zh": "Finello",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Finesse | DR. OETKER": {
       "category": "pantry",
       "en": "Finesse",
@@ -5575,6 +6695,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Fischstäbchen XXL | Nordsee": {
+      "category": "instant_food",
+      "en": "Fish Sticks XXL",
+      "zh": "魚條 XXL",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Fischstäbchen/Filegro XXL | IGLO": {
       "category": "instant_food",
@@ -5704,6 +6832,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "followfood Bio-Lachs-Filets": {
+      "category": "seafood",
+      "en": "followfood Organic Salmon Fillets",
+      "zh": "followfood 有機鮭魚片",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "followfood Thunfisch Filets in eigenem Saft oder in Bio-Öl Abtropfgewicht 130/185g oder -Salat": {
+      "category": "pantry",
+      "en": "followfood Tuna Fillets in Own Juice or in Organic Oil, Drained Weight 130/185g or Salad",
+      "zh": "followfood 鮪魚片 原汁 或 有機油 瀝乾重 130/185g 或 沙拉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "followfood Zander-Filets": {
       "category": "seafood",
       "en": "followfood pikeperch fillets",
@@ -5719,6 +6863,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Fondueschale | MEINE METZGEREI": {
+      "category": "meat",
+      "en": "Fondue bowl",
+      "zh": "Fondue 盤",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Forelle": {
       "category": "seafood",
@@ -5736,6 +6888,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Franken GWF Wein": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Frankreich Baron Philippe de Rothschild Bordeaux": {
       "category": "alcohol",
       "en": null,
@@ -5751,6 +6911,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Frankreich Grand Sud": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Frankreich/Österreich Weingenuss Zweigelt, Grüner Veltliner": {
       "category": "alcohol",
@@ -5816,6 +6984,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Freixenet Sekt,": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Frische Dorade „Royal“": {
       "category": "seafood",
       "en": "Fresh Dorade „Royal“",
@@ -5823,6 +6999,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Frische Festtags-Pute | Metzgerfrisch": {
+      "category": "meat",
+      "en": "Fresh Festive Turkey",
+      "zh": "新鮮節慶火雞",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Frische Forelle": {
       "category": "seafood",
@@ -5847,6 +7031,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Frische Hafermastgans": {
+      "category": "meat",
+      "en": "Fresh oat-fattened goose",
+      "zh": "新鮮燕麥肥育鵝",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Frische Hähnchen Brustfilets | METZGERFRISCH": {
       "category": "meat",
@@ -5904,6 +7096,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Frische Hamburger vom Rind | Metzgerfrisch": {
+      "category": "meat",
+      "en": "Fresh hamburgers from beef",
+      "zh": "新鮮牛肉漢堡",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Frische junge Ente": {
       "category": "meat",
       "en": "Fresh young duck",
@@ -5919,6 +7119,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Frische Kalbs-Leber | Deluxe": {
+      "category": "meat",
+      "en": "Fresh veal liver",
+      "zh": "新鮮小牛肝",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Frische Kalbs-Medaillons | Deluxe": {
       "category": "meat",
@@ -6112,6 +7320,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Frisches Hähnchen-Raclette | METZGERFRISCH": {
+      "category": "meat",
+      "en": "Fresh chicken raclette",
+      "zh": "新鮮雞肉 Raclette",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Frisches Hähnchengulasch | Metzgerfrisch": {
       "category": "meat",
       "en": "Fresh Chicken Goulash",
@@ -6120,6 +7336,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Frisches Kabeljau-Filet": {
+      "category": "seafood",
+      "en": "Fresh Cod Fillet",
+      "zh": "新鮮鱈魚排",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Frisches Kalbs-Kotelett | Deluxe": {
       "category": "meat",
       "en": "Fresh veal chop",
@@ -6127,6 +7351,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Frisches Karpfenfilet": {
+      "category": "seafood",
+      "en": "Fresh Carp Fillet",
+      "zh": "新鮮鯉魚排",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Frisches Kobe Steak | Sansibar Deluxe": {
+      "category": "meat",
+      "en": "Fresh Kobe Steak",
+      "zh": "新鮮 Kobe 牛排",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Frisches Lachsfilet \"Kräuter-Knoblauch\"": {
       "category": "seafood",
@@ -6144,6 +7384,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Frisches Puten-Brustfilet | Metzgerfrisch": {
+      "category": "meat",
+      "en": "Fresh turkey breast fillet",
+      "zh": "新鮮火雞胸肉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Frisches Puten-Fonduefleisch | METZGERFRISCH": {
+      "category": "meat",
+      "en": "Fresh Turkey Fondue Meat",
+      "zh": "新鮮火雞鍋物肉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Frisches Putenbrustfilet | Metzgerfrisch": {
       "category": "meat",
       "en": "Fresh turkey breast fillet",
@@ -6159,6 +7415,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Frisches Regenbogen-Forellen-Filet": {
+      "category": "seafood",
+      "en": "Fresh Rainbow Trout Fillet",
+      "zh": "新鮮虹鱒魚排",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Frisches Rinder-Cevapcici | Metzgerfrisch": {
       "category": "meat",
@@ -6256,6 +7520,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Frischkäse | Almette": {
+      "category": "dairy",
+      "en": "Cream cheese",
+      "zh": "奶油起司",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Frischkäse | Bresso": {
       "category": "dairy",
       "en": "Cream Cheese",
@@ -6288,6 +7560,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Frischkäse XXL | Exquisa": {
+      "category": "dairy",
+      "en": "Cream Cheese XXL",
+      "zh": "奶油起司 XXL",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Frischkäse-Fass": {
       "category": "dairy",
       "en": "Cream cheese barrel",
@@ -6311,6 +7591,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Frischkäsezubereitung | BRESSO": {
+      "category": "dairy",
+      "en": "Fresh cheese preparation",
+      "zh": "新鮮起司製品",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Frischkäsezubereitung | PHILADELPHIA": {
       "category": "dairy",
@@ -6432,6 +7720,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "funny-frisch Chipsfrisch": {
+      "category": "sweets_snacks",
+      "en": "funny-frisch Chipsfrisch",
+      "zh": "funny-frisch Chipsfrisch",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "funny-frisch Chipsfrisch oder Intense": {
       "category": "sweets_snacks",
       "en": "funny-frisch Chipsfrisch or Intense",
@@ -6447,6 +7743,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "funny-frisch Linsen- oder pop-Chips": {
+      "category": "sweets_snacks",
+      "en": "funny-frisch Lentil or pop chips",
+      "zh": "funny-frisch 扁豆或爆米花脆片",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Fürst Uranov Wodka": {
       "category": "alcohol",
@@ -6512,6 +7816,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Gans, frisch | GOURMET FINEST CUISINE": {
+      "category": "meat",
+      "en": "Goose, fresh",
+      "zh": "新鮮鵝肉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Gänsebrust von der jungen Hafermastgans | Chef Select": {
       "category": "meat",
       "en": "Goose Breast from the Young Oat-Fed Goose",
@@ -6535,6 +7847,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Ganze Lachsforelle | Fischerstolz": {
+      "category": "seafood",
+      "en": "Whole Salmon Trout",
+      "zh": "整條鮭鱒魚",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Ganzer Hummer / Schweizer Raclette Platte | Deluxe": {
       "category": "other",
@@ -6599,6 +7919,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Gebäck | Mulino Bianco": {
+      "category": "sweets_snacks",
+      "en": "Biscuits",
+      "zh": "餅乾",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Gebackene Entenbrust | GOURMET FINEST CUISINE": {
       "category": "meat",
@@ -6680,6 +8008,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Gemüse | ALL SEASONS": {
+      "category": "vegetables",
+      "en": "Vegetables",
+      "zh": "蔬菜",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Gemüsesalat | Chef Select": {
+      "category": "vegetables",
+      "en": "Vegetable salad",
+      "zh": "蔬菜沙拉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Genießer-Teller | WILTMANN": {
       "category": "meat",
       "en": "Connoisseur platter",
@@ -6703,6 +8047,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Geräucherter Heilbutt": {
+      "category": "seafood",
+      "en": "Smoked Halibut",
+      "zh": "煙燻大比目魚",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Geräucherter Rotbarsch": {
       "category": "seafood",
@@ -6760,6 +8112,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Geschenktasche mit Weihnachtsstern und Deko": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Geschirrspülmaschine mit Wassertank SGW | SilverCrest": {
       "category": "non_food",
       "en": null,
@@ -6784,6 +8144,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Gewebe-Reparaturband | WORKZONE": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Gewürz-Spekulatius | WINTERTRAUM": {
       "category": "sweets_snacks",
       "en": "Spiced Spekulatius",
@@ -6799,6 +8167,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Gewürzgurken Auslese | Freshona": {
+      "category": "pantry",
+      "en": "Pickled gherkins Auslese",
+      "zh": "醃黃瓜 Auslese",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Gewürzketchup | Hela": {
+      "category": "pantry",
+      "en": "Spice Ketchup",
+      "zh": "辛香番茄醬",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Gewürzmischung | JUST SPICES": {
       "category": "pantry",
@@ -6824,6 +8208,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Gewürzmühlen | Kotanyi": {
+      "category": "pantry",
+      "en": "Spice mills",
+      "zh": "香料研磨罐",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Giolano Prosecco D.O.C.": {
       "category": "alcohol",
       "en": null,
@@ -6848,6 +8240,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Gläser | CROFTON": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Glasur | PICKERD": {
       "category": "pantry",
       "en": "Icing",
@@ -6863,6 +8263,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-24"
+    },
+    "Glenfiddich 12": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Glenmorangie": {
       "category": "alcohol",
@@ -6888,6 +8296,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Glücksfeder": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Glückskekse": {
       "category": "sweets_snacks",
       "en": "Lucky cookies",
@@ -6903,6 +8319,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Glühwein Rot": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Glühwein-Schinken": {
       "category": "meat",
@@ -6935,6 +8359,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Gold | Nescafé": {
+      "category": "drinks",
+      "en": "Gold",
+      "zh": "金",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Gold Schickeria Vodkaliklör | Sansibar Deluxe": {
       "category": "alcohol",
@@ -6991,6 +8423,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Goldsteig Almdammer": {
+      "category": "dairy",
+      "en": "Goldsteig Almdammer",
+      "zh": "Goldsteig Almdammer",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Goldsteig Almdammer oder Emmentaler": {
       "category": "dairy",
@@ -7112,6 +8552,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Gratis Schokoladenfigur (Abb. ähnlich) ab 10 € Einkauf": {
+      "category": "sweets_snacks",
+      "en": "Free chocolate figure (image similar) from 10 € purchase",
+      "zh": "免費巧克力造型 (圖片相似) 滿 10 € 購物",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Graved Lachs „Classic“": {
+      "category": "seafood",
+      "en": "Graved Salmon „Classic“",
+      "zh": "Graved 鮭魚「Classic」",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Greco Original griechischer Joghurt": {
       "category": "dairy",
       "en": "Greco Original Greek yogurt",
@@ -7208,6 +8664,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Grünpflanze in Schwarz-Weiß-Keramik": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Gü Soufflé oder Cheesecake": {
       "category": "dairy",
       "en": "Gü Soufflé or Cheesecake",
@@ -7216,6 +8680,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Guacamole | Deluxe": {
+      "category": "pantry",
+      "en": "Guacamole",
+      "zh": "酪梨醬",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Gulasch | MEINE METZGEREI": {
       "category": "meat",
       "en": "Goulash",
@@ -7223,6 +8695,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Gummies | MULTINORM": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Gurke": {
       "category": "vegetables",
@@ -7272,6 +8752,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Gut&Günstig Bergbauern Raclette Käse": {
+      "category": "dairy",
+      "en": "Gut&Günstig Bergbauern Raclette cheese",
+      "zh": "Gut&Günstig Bergbauern Raclette 起司",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Gut&Günstig Brokkoli": {
       "category": "vegetables",
       "en": "Gut&Günstig Broccoli",
@@ -7288,6 +8776,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Gut&Günstig Crushed Ice oder Eiswürfel": {
+      "category": "other",
+      "en": "Gut&Günstig Crushed Ice or Ice Cubes",
+      "zh": "Gut&Günstig 碎冰或冰塊",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Gut&Günstig Delikatess Hinterkochschinken": {
       "category": "meat",
       "en": "Gut&Günstig Delicacy Hinterkochschinken",
@@ -7295,6 +8791,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Gut&Günstig Delikatess Krustenschinken": {
+      "category": "meat",
+      "en": "Gut&Günstig Delicacy Crust Ham",
+      "zh": "Gut&Günstig 精選脆皮火腿",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Gut&Günstig Delikatess Prosciutto Cotto": {
       "category": "meat",
@@ -7360,6 +8864,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Gut&Günstig Hähnchen-Minutenschnitzel": {
+      "category": "meat",
+      "en": "Gut&Günstig Chicken Minute Schnitzel",
+      "zh": "Gut&Günstig 雞肉快煎排",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Gut&Günstig Hähnchenkeulen": {
       "category": "meat",
       "en": "Gut&Günstig Chicken Drumsticks",
@@ -7375,6 +8887,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Gut&Günstig Himbeeren": {
+      "category": "fruits",
+      "en": "Gut&Günstig Raspberries",
+      "zh": "Gut&Günstig 覆盆子",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Gut&Günstig Joghurt": {
       "category": "dairy",
@@ -7431,6 +8951,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Gut&Günstig Norwegischer Räucher-Lachs": {
+      "category": "seafood",
+      "en": "Gut&Günstig Norwegian Smoked Salmon",
+      "zh": "Gut&Günstig 挪威煙燻鮭魚",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Gut&Günstig Original Bayerischer Leberkäse": {
       "category": "meat",
@@ -7688,6 +9216,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Hafermast-Gänsekeulen*": {
+      "category": "meat",
+      "en": "Oat-fed Goose Legs*",
+      "zh": "燕麥飼養鵝腿*",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Hafermast-Gänsekeulen* oder -brust*": {
       "category": "meat",
       "en": "Hafermast goose drumsticks* or breast*",
@@ -7800,6 +9336,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Hähnchen-Raclette-Platte | MEINE METZGEREI": {
+      "category": "meat",
+      "en": "Chicken raclette platter",
+      "zh": "雞肉 Raclette 拼盤",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Hähnchen-Rouladen | Metzgerfrisch": {
       "category": "meat",
       "en": "Chicken Rouladen",
@@ -7824,6 +9368,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Hähnchen-Schnitte | Metzgerfrisch": {
+      "category": "meat",
+      "en": "Chicken slices",
+      "zh": "雞肉片",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Hähnchen-Schnitzel": {
       "category": "meat",
       "en": "Chicken Schnitzel",
@@ -7847,6 +9399,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Halstabletten oder Hustenreizstiller | MULTINORM": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Haltbare fettarme Milch | Milbona": {
       "category": "dairy",
@@ -7959,6 +9519,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Happy Hippo | Kinder": {
+      "category": "sweets_snacks",
+      "en": "Happy Hippo",
+      "zh": "Happy Hippo",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Haribo Fruchtgummi": {
       "category": "sweets_snacks",
@@ -8112,6 +9680,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Hell | OBERBRÄU": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Hendrick‘s Gin,": {
       "category": "alcohol",
       "en": null,
@@ -8136,6 +9712,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Hengstenberg Essig": {
+      "category": "pantry",
+      "en": "Hengstenberg Vinegar",
+      "zh": "Hengstenberg 醋",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Hengstenberg Essig Altmeister, Bio oder Tafel oder Essigessenz": {
+      "category": "pantry",
+      "en": "Hengstenberg Vinegar Altmeister, Organic or Table or Vinegar Essence",
+      "zh": "Hengstenberg 醋 Altmeister、有機或餐桌醋或醋精",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Hengstenberg Gurken": {
       "category": "pantry",
       "en": "Hengstenberg cucumbers",
@@ -8143,6 +9735,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Hengstenberg Mildessa": {
+      "category": "pantry",
+      "en": "Hengstenberg Mildessa",
+      "zh": "Hengstenberg Mildessa",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Hennessy very special Cognac": {
       "category": "alcohol",
@@ -8191,6 +9791,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Herzhafte Salate | Chef Select": {
+      "category": "vegetables",
+      "en": "Savoury salads",
+      "zh": "鹹味沙拉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Herzogin-Kartoffeln | GOURMET FINEST CUISINE": {
       "category": "instant_food",
@@ -8496,6 +10104,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "iglo Goldknusper-, Schlemmer-Filet": {
+      "category": "instant_food",
+      "en": "iglo Goldknusper-, Schlemmer-Fillet",
+      "zh": "iglo Goldknusper-、Schlemmer-魚排",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "iglo Natur-Gemüse": {
       "category": "vegetables",
       "en": "iglo Natural Vegetables",
@@ -8511,6 +10127,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "iglo Rahm-Gemüse oder Gemüse-Ideen": {
+      "category": "instant_food",
+      "en": "iglo cream vegetables or vegetable ideas",
+      "zh": "iglo 奶油蔬菜或蔬菜創意",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "iglo Spinat": {
       "category": "vegetables",
@@ -8592,6 +10216,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Irische Käsescheiben | Kerrygold": {
+      "category": "dairy",
+      "en": "Irish cheese slices",
+      "zh": "愛爾蘭起司片",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Irischer Käse XXL | Kerrygold": {
       "category": "dairy",
       "en": "Irish cheese XXL",
@@ -8615,6 +10247,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Irisches Rinder-Steak | TASTE OF BRITISH ISLES": {
+      "category": "meat",
+      "en": "Irish beef steak",
+      "zh": "愛爾蘭牛排",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Irish Whiskey | Jameson": {
       "category": "alcohol",
@@ -8696,6 +10336,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Italien Piccini Chianti Classico Riserva oder Vino Nobile di Montepulciano": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Italien Primitivo di Marina": {
       "category": "alcohol",
       "en": null,
@@ -8711,6 +10359,30 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Italien Weingenuss Merlot, Soave": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Italien Zonin Lugana": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Italien Zonin Pinot Grigio, Chardonnay": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Italien/Deutschland/Spanien Bio-Pinot Grigio, Merlot": {
       "category": "alcohol",
@@ -8808,6 +10480,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Jägerkrusti": {
+      "category": "bread",
+      "en": "Jägerkrusti",
+      "zh": "Jägerkrusti",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Jägermeister Kräuterlikör,": {
       "category": "alcohol",
       "en": null,
@@ -8871,6 +10551,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Jermi Walnusstorte": {
+      "category": "dairy",
+      "en": "Jermi walnut torte",
+      "zh": "Jermi 核桃蛋糕",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Jever Pilsener": {
       "category": "alcohol",
@@ -8968,6 +10656,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Jungbullen-Filet": {
+      "category": "meat",
+      "en": "Young Bull Fillet",
+      "zh": "年輕公牛菲力",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Jungbullen-Roastbeef oder -Entrecôte": {
       "category": "meat",
       "en": "Young Bull Roast Beef or Entrecôte",
@@ -9040,6 +10736,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Jürgen Langbein Fond": {
+      "category": "pantry",
+      "en": "Jürgen Langbein Stock",
+      "zh": "Jürgen Langbein 高湯",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Jute-Nikolaus-Sack | FAVORINA": {
       "category": "sweets_snacks",
       "en": "Jute Nikolaus Sack",
@@ -9055,6 +10759,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Kabeljau Rückenfiletportionen | GOLDEN SEAFOOD": {
+      "category": "seafood",
+      "en": "Cod back fillet portions",
+      "zh": "鱈魚背脊魚片 份裝",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Kabellose Christbaumkerzen | HOME CREATION": {
       "category": "non_food",
@@ -9136,6 +10848,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Kaiserkruste": {
+      "category": "bread",
+      "en": "Kaiserkruste",
+      "zh": "Kaiserkruste",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Kakao zum Backen | Belbake": {
       "category": "pantry",
       "en": "Cocoa for baking",
@@ -9176,6 +10896,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Kalbsfilet | GOURMET FINEST CUISINE": {
+      "category": "meat",
+      "en": "Veal fillet",
+      "zh": "小牛里肌",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Kalifornien Gallo Wein oder Spritz,": {
       "category": "alcohol",
       "en": null,
@@ -9183,6 +10911,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Kaltbach Käse": {
+      "category": "dairy",
+      "en": "Kaltbach cheese",
+      "zh": "Kaltbach 起司",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Kandierte Früchte | Belbake": {
       "category": "pantry",
@@ -9215,6 +10951,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Karotten": {
+      "category": "vegetables",
+      "en": "Carrots",
+      "zh": "胡蘿蔔",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Kartoffel Püree | Harvest Basket": {
       "category": "instant_food",
@@ -9288,6 +11032,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Käsebreze": {
+      "category": "bread",
+      "en": "Cheese Pretzel",
+      "zh": "起司椒鹽捲",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Käsefondue | Deluxe": {
       "category": "dairy",
       "en": "Cheese fondue",
@@ -9327,6 +11079,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Käsescheiben | GRÜNLÄNDER": {
+      "category": "dairy",
+      "en": "Cheese slices",
+      "zh": "起司片",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Käsescheiben | MILRAM": {
       "category": "dairy",
@@ -9407,6 +11167,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Kasseler-Minutensteaks | MEINE METZGEREI": {
+      "category": "meat",
+      "en": "Kasseler minute steaks",
+      "zh": "Kasseler 速煎排",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Katjes Fruchtgummi": {
       "category": "sweets_snacks",
@@ -9504,6 +11272,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Kessel Chips | FUNNY-FRISCH": {
+      "category": "sweets_snacks",
+      "en": "Kettle Chips",
+      "zh": "鍋炸洋芋片",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Kessel Chips | SUNSNACKS": {
       "category": "sweets_snacks",
       "en": "Kessel Chips",
@@ -9511,6 +11287,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Kidney Bohnen | Freshona": {
+      "category": "pantry",
+      "en": "Kidney beans",
+      "zh": "紅腰豆",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Kimchi | HENGSTENBERG": {
       "category": "pantry",
@@ -9535,6 +11319,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Kinder Maxi King | FERRERO": {
+      "category": "sweets_snacks",
+      "en": "Kinder Maxi King",
+      "zh": "Kinder Maxi King",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "kinder Mix Bunte Mischung": {
       "category": "sweets_snacks",
@@ -9583,6 +11375,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Kirschkissen*": {
+      "category": "bread",
+      "en": "Cherry Kissen*",
+      "zh": "櫻桃 Kissen*",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "KitKat XXL | Nestlé": {
       "category": "sweets_snacks",
@@ -9688,6 +11488,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Knödel und Püree | PFANNI": {
+      "category": "instant_food",
+      "en": "Dumplings and mashed potatoes",
+      "zh": "麵團丸子與馬鈴薯泥",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Knoppers | STORCK": {
       "category": "sweets_snacks",
       "en": "Knoppers",
@@ -9704,6 +11512,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Knoppers® Goodies oder Minis | STORCK": {
+      "category": "sweets_snacks",
+      "en": "Knoppers® Goodies or Minis",
+      "zh": "Knoppers® Goodies 或 Minis",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Knorr Bouillon, auch Pur oder Delikatess-Brühe": {
       "category": "pantry",
       "en": "Knorr Bouillon, also Pur or Delikatess Broth",
@@ -9711,6 +11527,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Knorr Feinschmecker Suppe 2/3 Teller oder Sauce": {
+      "category": "instant_food",
+      "en": "Knorr Feinschmecker Soup 2/3 Plates or Sauce",
+      "zh": "Knorr Feinschmecker 濃湯 2/3 盤 或 醬汁",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Knorr Fix": {
       "category": "pantry",
@@ -9736,6 +11560,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Knusper Kroketten | Harvest Basket": {
+      "category": "instant_food",
+      "en": "Crunchy Croquettes",
+      "zh": "酥脆可樂餅",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Knusper Riegel | CHOCEUR": {
+      "category": "sweets_snacks",
+      "en": "Crunchy Bar",
+      "zh": "酥脆棒",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Knusper-Backfisch oder -Kibbelinge | GOLDEN SEAFOOD": {
       "category": "instant_food",
       "en": "Crispy Battered Fish or Kibbelinge",
@@ -9743,6 +11583,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Knusper-Garnelen | Nordsee": {
+      "category": "seafood",
+      "en": "Crunchy shrimp",
+      "zh": "脆皮蝦",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Knusperente | Chef Select": {
       "category": "meat",
@@ -9767,6 +11615,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Kobe-Steak Frisches Kobe Steak | Sansibar Deluxe": {
+      "category": "meat",
+      "en": "Kobe Steak Fresh Kobe Steak",
+      "zh": "Kobe 牛排 新鮮 Kobe 牛排",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Kochschinken | Deluxe": {
       "category": "meat",
@@ -9920,6 +11776,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Kraft Aktiv Lemon Duftspüler XXL | WC Frisch": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Kraftling Shot": {
       "category": "drinks",
       "en": "Kraftling Shot",
@@ -9927,6 +11791,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Krakauer/Knacker | Dulano": {
+      "category": "meat",
+      "en": "Krakauer/Knacker",
+      "zh": "克拉科夫香腸/Knacker",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Kräuter- oder Früchtetee | TEEKANNE": {
       "category": "drinks",
@@ -9944,6 +11816,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Kräuterbutter Original | MEGGLE": {
+      "category": "dairy",
+      "en": "Herb butter Original",
+      "zh": "香草奶油 Original",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Krokant | Deluxe": {
       "category": "sweets_snacks",
       "en": "Krokant",
@@ -9951,6 +11831,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Krombacher Pils": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Krombacher Pils oder Warsteiner Pilsener": {
       "category": "alcohol",
@@ -10056,6 +11944,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Kühne Gourmet-Sauce": {
+      "category": "pantry",
+      "en": "Kühne Gourmet Sauce",
+      "zh": "Kühne 美食醬汁",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Kühne Gurken": {
       "category": "pantry",
       "en": "Kühne cucumber",
@@ -10071,6 +11967,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Kürbiskernbrot*": {
+      "category": "bread",
+      "en": "Pumpkin Seed Bread*",
+      "zh": "南瓜籽麵包*",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Kürbisring Rucola": {
       "category": "bread",
@@ -10192,6 +12096,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Lammkarree | GOURMET FINEST CUISINE": {
+      "category": "meat",
+      "en": "Lamb rack",
+      "zh": "羊排",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Lammkrone | Sansibar Deluxe": {
       "category": "meat",
       "en": "Lamb Crown",
@@ -10199,6 +12111,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Lammlachse | Deluxe": {
+      "category": "meat",
+      "en": "Lamb Loins",
+      "zh": "羊里肌",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Lammrücken": {
       "category": "meat",
@@ -10256,6 +12176,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Langnese Cremissimo": {
+      "category": "sweets_snacks",
+      "en": "Langnese Cremissimo",
+      "zh": "Langnese Cremissimo",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Langnese Honig": {
       "category": "pantry",
       "en": "Langnese Honey",
@@ -10288,6 +12216,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Laugenstange | MEINE BACKWELT": {
+      "category": "bread",
+      "en": "Pretzel stick",
+      "zh": "椒鹽棒",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Laugenstange mit Saaten*": {
+      "category": "bread",
+      "en": "Lye Stick with Seeds*",
+      "zh": "鹼水條麵包 配種子*",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Laugenstange*": {
       "category": "bread",
       "en": "Pretzel Stick*",
@@ -10311,6 +12255,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Lay's Chips | Lay's": {
+      "category": "sweets_snacks",
+      "en": "Lay's Chips",
+      "zh": "Lay's 洋芋片",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Le Gruyère A.O.P.": {
       "category": "dairy",
@@ -10504,6 +12456,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Licor 43": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Lieblings-Kren": {
       "category": "pantry",
       "en": "Favorite Horseradish",
@@ -10528,6 +12488,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Lindt Excellence": {
+      "category": "sweets_snacks",
+      "en": "Lindt Excellence",
+      "zh": "Lindt Excellence",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Lindt Mini Pralinés Glücksbringer": {
+      "category": "sweets_snacks",
+      "en": "Lindt Mini Pralines Lucky Charm",
+      "zh": "Lindt 迷你夾心巧克力 幸運符",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Lindt Pralinés „Für Kenner“": {
       "category": "sweets_snacks",
       "en": "Lindt Pralines 'For Connoisseurs'",
@@ -10535,6 +12511,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Lindt Pralinés Hochfein": {
+      "category": "sweets_snacks",
+      "en": "Lindt Pralines Finest",
+      "zh": "Lindt 夾心巧克力 極致精選",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Lindt Weihnachtsmann": {
       "category": "sweets_snacks",
@@ -10544,6 +12528,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Linsen Chips | SUN SNACKS": {
+      "category": "sweets_snacks",
+      "en": "Lentil chips",
+      "zh": "扁豆脆片",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Linzeraugen XXL | Sondey": {
       "category": "sweets_snacks",
       "en": "Linzer eyes XXL",
@@ -10551,6 +12543,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Litschi, lose": {
+      "category": "fruits",
+      "en": "Lychees, loose",
+      "zh": "荔枝，散裝",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "live fresh Shot": {
       "category": "drinks",
@@ -10592,6 +12592,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "London Dry Gin | MANDALEY BLUE": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Longlife Batterien | VARTA": {
       "category": "non_food",
       "en": null,
@@ -10599,6 +12607,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Longlife Power Batterien | Varta": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Loose Quäse oder Hausmacher": {
       "category": "dairy",
@@ -10720,6 +12736,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "m&m‘s": {
+      "category": "sweets_snacks",
+      "en": "m&m‘s",
+      "zh": "m&m‘s",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "M&M'S | M&M'S": {
       "category": "sweets_snacks",
       "en": "M&M'S",
@@ -10743,6 +12767,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Macadamia | FARMER": {
+      "category": "sweets_snacks",
+      "en": "Macadamia",
+      "zh": "夏威夷果",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Macarons | Deluxe": {
       "category": "sweets_snacks",
@@ -10856,6 +12888,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Maiskölbchen | Let's have a Party!": {
+      "category": "pantry",
+      "en": "Baby corn",
+      "zh": "玉米筍",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Mallorca Wanderreise": {
       "category": "non_food",
       "en": null,
@@ -10887,6 +12927,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-24"
+    },
+    "Mandarinen": {
+      "category": "fruits",
+      "en": "Mandarins",
+      "zh": "蜜柑",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Mandarinen/Clementinen": {
       "category": "fruits",
@@ -10951,6 +12999,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Mangaroca Batida de Coco": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Mango": {
       "category": "fruits",
@@ -11088,6 +13144,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Mascarpone | Milbona": {
+      "category": "dairy",
+      "en": "Mascarpone",
+      "zh": "馬斯卡彭起司",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Masskara | Don Papa": {
       "category": "alcohol",
       "en": null,
@@ -11103,6 +13167,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Maultaschen | Bürger": {
+      "category": "instant_food",
+      "en": "Maultaschen",
+      "zh": "Maultaschen",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Maultaschen | BÜRGER": {
       "category": "instant_food",
@@ -11200,6 +13272,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "McCain Kroketten": {
+      "category": "instant_food",
+      "en": "McCain Croquettes",
+      "zh": "McCain 馬鈴薯可樂餅",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Medjoul Datteln | ALDI": {
       "category": "other",
       "en": "Medjoul Dates",
@@ -11256,6 +13336,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Meggle Baguette": {
+      "category": "bread",
+      "en": "Meggle Baguette",
+      "zh": "Meggle 法國長棍麵包",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Meggle Butter oder Streichzart,": {
       "category": "dairy",
       "en": "Meggle Butter or Streichzart",
@@ -11271,6 +13359,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Meistertorte | Conditorei Coppenrath & Wiese": {
+      "category": "bread",
+      "en": "Master Cake",
+      "zh": "大師蛋糕",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Melitta Bella Crema,": {
       "category": "drinks",
@@ -11311,6 +13407,30 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "merci Finest Selection": {
+      "category": "sweets_snacks",
+      "en": "merci Finest Selection",
+      "zh": "merci 極品精選",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Merci Lovelies | STORCK": {
+      "category": "sweets_snacks",
+      "en": "Merci Lovelies",
+      "zh": "Merci Lovelies",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "merci lovelies Feine Pralinen": {
+      "category": "sweets_snacks",
+      "en": "merci lovelies Fine Pralines",
+      "zh": "merci lovelies 精緻夾心巧克力",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Merci® | STORCK": {
       "category": "sweets_snacks",
@@ -11360,6 +13480,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Metaxa 5 Stern Weinbrand oder Ouzo": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Mikado oder Kekse | LU / OREO": {
       "category": "sweets_snacks",
       "en": "Mikado or biscuits",
@@ -11400,6 +13528,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Milchcreme | Amicelli": {
+      "category": "sweets_snacks",
+      "en": "Milk cream",
+      "zh": "牛奶奶餡",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Milchreis | Müller": {
       "category": "dairy",
       "en": "Milk rice",
@@ -11407,6 +13543,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Milchreis | MÜLLER": {
+      "category": "dairy",
+      "en": "Milk rice",
+      "zh": "牛奶米飯",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Milchschnitte/Pingui | Kinder": {
       "category": "sweets_snacks",
@@ -11431,6 +13575,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Milde Spirituose | GAMSLEITNER": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Milka Bonbons oder Feine Kugeln": {
       "category": "sweets_snacks",
@@ -11495,6 +13647,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Mini Babybel® | BABYBEL": {
+      "category": "dairy",
+      "en": "Mini Babybel®",
+      "zh": "Mini Babybel®",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Mini Cake | Boujee": {
+      "category": "sweets_snacks",
+      "en": "Mini Cake",
+      "zh": "迷你蛋糕",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Mini Cam’": {
       "category": "non_food",
@@ -11744,6 +13912,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Mionetto Prosecco, Spritz oder Aperitivo": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Miracel Whip | Miracel Whip": {
       "category": "pantry",
       "en": "Miracel Whip",
@@ -11759,6 +13935,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Mixed Pickles oder Silberzwiebeln | KING’S CROWN": {
+      "category": "pantry",
+      "en": "Mixed pickles or silver onions",
+      "zh": "綜合醃菜或銀珠洋蔥",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "MiXery Bier-Mix": {
       "category": "alcohol",
@@ -11800,6 +13984,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Momente Mousse | Dr. Oetker": {
+      "category": "dairy",
+      "en": "Momente Mousse",
+      "zh": "Momente 慕斯",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Mon Chéri": {
       "category": "sweets_snacks",
       "en": "Mon Chéri",
@@ -11815,6 +14007,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Mondamin": {
+      "category": "pantry",
+      "en": "Mondamin",
+      "zh": "Mondamin",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Monsieur Cuisine compact | Silvercrest": {
       "category": "non_food",
@@ -11847,6 +14047,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "MORE Soft Bar Protein Riegel": {
+      "category": "sweets_snacks",
+      "en": "MORE Soft Bar Protein Bar",
+      "zh": "MORE Soft Bar 蛋白棒",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Moskovskaya Vodka": {
       "category": "alcohol",
@@ -11912,6 +14120,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Mowi Lachs": {
+      "category": "seafood",
+      "en": "Mowi Salmon",
+      "zh": "Mowi 鮭魚",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Mozzarella | GALBANI": {
       "category": "dairy",
       "en": "Mozzarella",
@@ -11959,6 +14175,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "MSC Fish & Chips XXL | Nordsee": {
+      "category": "instant_food",
+      "en": "MSC Fish & Chips XXL",
+      "zh": "MSC 炸魚薯條 XXL",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "MSC Ganzer Hummer | Deluxe": {
       "category": "seafood",
@@ -12096,6 +14320,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Multi- oder Gleit-Schmierfett-Spray | WORKZONE": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Multivitamin Saft | RIO D’ORO": {
       "category": "drinks",
       "en": "Multivitamin juice",
@@ -12104,6 +14336,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Multivitamin-, Magnesium- oder Calcium+Vitamin-D3-Kautabletten | MULTINORM": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Mumm Sekt,": {
       "category": "alcohol",
       "en": null,
@@ -12111,6 +14351,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Münchner Weißwurst": {
+      "category": "meat",
+      "en": "Munich White Sausage",
+      "zh": "慕尼黑白香腸",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Münchner Weißwurst oder Dicke": {
       "category": "meat",
@@ -12135,6 +14383,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Muskelpflege oder Schmerzgel | MULTINORM": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Nackenbraten | MEINE METZGEREI": {
+      "category": "meat",
+      "en": "Neck roast",
+      "zh": "豬頸肉烤肉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Nackensteak | MEINE METZGEREI": {
       "category": "meat",
@@ -12192,6 +14456,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Naturjoghurt | WEIHENSTEPHAN": {
+      "category": "dairy",
+      "en": "Natural yogurt",
+      "zh": "原味優格",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Natürliches Mineralwasser | VOLVIC": {
       "category": "drinks",
       "en": "Natural mineral water",
@@ -12199,6 +14471,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Nektarinen": {
+      "category": "fruits",
+      "en": "Nectarines",
+      "zh": "油桃",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Nescafé Classic oder Crema": {
       "category": "drinks",
@@ -12223,6 +14503,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Nescafé Gold": {
+      "category": "drinks",
+      "en": "Nescafé Gold",
+      "zh": "Nescafé Gold",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Nescafé Sticks": {
       "category": "drinks",
@@ -12280,6 +14568,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Neuseeländische Hirsch-Steaks oder -Braten": {
+      "category": "meat",
+      "en": "New Zealand Deer Steaks or Roast",
+      "zh": "紐西蘭鹿肉排或鹿肉烤肉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Neuseeländische Lammfilets | MEINE METZGEREI": {
       "category": "meat",
       "en": "New Zealand lamb fillets",
@@ -12287,6 +14583,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Neuseeländische Lammkeule": {
+      "category": "meat",
+      "en": "New Zealand Lamb Leg",
+      "zh": "紐西蘭羊腿",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Nic Nac’s | LORENZ": {
       "category": "sweets_snacks",
@@ -12376,6 +14680,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Nuss-/Kakaoklasse | Ritter Sport": {
+      "category": "sweets_snacks",
+      "en": "Nut/Cocoa class",
+      "zh": "堅果/可可系列",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Nuss-Nougat Schnittfeste Masse | Belbake": {
       "category": "pantry",
       "en": "Nut nougat cut-resistant mass",
@@ -12447,6 +14759,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Nutella® | FERRERO": {
+      "category": "pantry",
+      "en": "Nutella®",
+      "zh": "Nutella®",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Nuts Royal | Alesto": {
       "category": "sweets_snacks",
@@ -12536,6 +14856,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Ofen Raclette | Milbona": {
+      "category": "dairy",
+      "en": "Oven raclette",
+      "zh": "烤箱 Raclette",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Ofen Raclette | MILBONA": {
       "category": "dairy",
       "en": "Oven Raclette",
@@ -12567,6 +14895,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Oliven | Baresa": {
+      "category": "pantry",
+      "en": "Olives",
+      "zh": "橄欖",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Oliven | KING’S CROWN": {
       "category": "pantry",
@@ -12600,6 +14936,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Olivenvariationen | Deluxe": {
+      "category": "pantry",
+      "en": "Olive variations",
+      "zh": "橄欖綜合",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Olivenvariationen | WONNEMEYER": {
       "category": "pantry",
       "en": "Olive variations",
@@ -12624,6 +14968,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Orangensaft | VALENSINA": {
+      "category": "drinks",
+      "en": "Orange juice",
+      "zh": "柳橙汁",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Orangina®": {
       "category": "drinks",
       "en": "Orangina®",
@@ -12631,6 +14983,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Orchidee \"Phalaenopsis\"": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Orchidee „Phalaenopsis“ 2-Trieber, in versch. Farben, im 12cm Topf oder Amaryllis Wachs": {
       "category": "non_food",
@@ -12640,6 +15000,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Orchideen Arrangement": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Original | Lätta": {
+      "category": "dairy",
+      "en": "Original",
+      "zh": "原味",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Original | NIPPON": {
       "category": "sweets_snacks",
       "en": "Original",
@@ -12647,6 +15023,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Original 1-2-3 Frites | McCain": {
+      "category": "instant_food",
+      "en": "Original 1-2-3 Fries",
+      "zh": "Original 1-2-3 薯條",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Original dänisches Butter- & Schokolade-Mürbegebäck | Favorina": {
       "category": "sweets_snacks",
@@ -12768,6 +15152,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Österreich Winzer Krems Sandgrube 13": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Österreichische Käseplatte | Deluxe": {
       "category": "dairy",
       "en": "Austrian cheese platter",
@@ -12783,6 +15175,38 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-24"
+    },
+    "Österreichische Wildschwein-Keule": {
+      "category": "meat",
+      "en": "Austrian Wild Boar Leg",
+      "zh": "奧地利野豬腿",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Ouzo 12 (Mit Lidl Plus) | Ouzo 12": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Ouzo 12 | Ouzo 12": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Ouzo of Plomari": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "ouzo of plomari Isidoros Arvanitis": {
       "category": "alcohol",
@@ -12807,6 +15231,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Pacific Prawns | COSTA": {
+      "category": "seafood",
+      "en": "Pacific Prawns",
+      "zh": "太平洋明蝦",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Paleta Serrana Reserva | Deluxe": {
       "category": "meat",
@@ -12848,6 +15280,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Paprika, rot": {
+      "category": "vegetables",
+      "en": "Bell peppers, red",
+      "zh": "紅甜椒",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Paradies Creme | DR. OETKER": {
+      "category": "pantry",
+      "en": "Paradise Creme",
+      "zh": "天堂奶霜",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Paradiescreme | DR. OETKER": {
       "category": "pantry",
       "en": "Paradise cream",
@@ -12887,6 +15335,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Partykranz": {
+      "category": "bread",
+      "en": "Party Wreath",
+      "zh": "派對花環",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Passierte Tomaten | KING’S CROWN": {
+      "category": "pantry",
+      "en": "Strained tomatoes",
+      "zh": "過濾番茄",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Pasta": {
       "category": "pantry",
@@ -12928,6 +15392,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Pasta Rey 1851 Nudeln": {
+      "category": "pantry",
+      "en": "Pasta Rey 1851 Noodles",
+      "zh": "Pasta Rey 1851 義大利麵",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Pasta Sauce | Barilla": {
       "category": "pantry",
       "en": "Pasta Sauce",
@@ -12951,6 +15423,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Pastis | Lidanis": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Patros Würfel": {
       "category": "dairy",
@@ -13007,6 +15487,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Pepsi Koffeinhaltig | Pepsi": {
+      "category": "drinks",
+      "en": "Pepsi Caffeinated",
+      "zh": "Pepsi 含咖啡因",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "pepsi*, Schwip Schwap* oder 7up": {
       "category": "drinks",
@@ -13072,6 +15560,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Petersilie": {
+      "category": "vegetables",
+      "en": "Parsley",
+      "zh": "巴西利",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Petersilie (Mit Lidl Plus) | Lidl Plus": {
+      "category": "vegetables",
+      "en": "Parsley (With Lidl Plus)",
+      "zh": "巴西利（Lidl Plus 專享）",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Pfalz Rheinberg Kellerei": {
       "category": "alcohol",
       "en": null,
@@ -13087,6 +15591,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Pfannen Gnocchi | Giovanni Rana": {
+      "category": "instant_food",
+      "en": "Pan Gnocchi",
+      "zh": "平底鍋 義式麵疙瘩",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Pfannengericht": {
       "category": "instant_food",
@@ -13224,6 +15736,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Pink Lady Tafeläpfel „Pink Lady“": {
+      "category": "fruits",
+      "en": "Pink Lady table apples „Pink Lady“",
+      "zh": "Pink Lady 餐用蘋果 „Pink Lady“",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Pircher Edelbrand oder Haselnuss-Spirituose": {
       "category": "alcohol",
       "en": null,
@@ -13311,6 +15831,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Pom-Bär": {
+      "category": "sweets_snacks",
+      "en": "Pom-Bär",
+      "zh": "Pom-Bär",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Pom-Bär | Pom-Bär": {
       "category": "sweets_snacks",
@@ -13408,6 +15936,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Premium Müsli | GOLDEN BRIDGE": {
+      "category": "pantry",
+      "en": "Premium muesli",
+      "zh": "Premium 穆斯里",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Premium Prinzessbohnen | Freshona": {
       "category": "vegetables",
       "en": "Premium princess beans",
@@ -13472,6 +16008,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Premium-Papier-Tischdekoration | KOKETT": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Président Meersalz-Butter": {
       "category": "dairy",
       "en": "Président Sea Salt Butter",
@@ -13504,6 +16048,38 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Primitivo Puglia IGT": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Pringles": {
+      "category": "sweets_snacks",
+      "en": "Pringles",
+      "zh": "Pringles",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Pringles®": {
+      "category": "sweets_snacks",
+      "en": "Pringles®",
+      "zh": "Pringles®",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Prinzen Rolle | DE BEUKELAER": {
+      "category": "sweets_snacks",
+      "en": "Prinzen Rolle",
+      "zh": "Prinzen Rolle",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Prinzenrolle | De Beukelaer": {
       "category": "sweets_snacks",
       "en": "Prinzenrolle",
@@ -13528,6 +16104,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Prodomo": {
+      "category": "drinks",
+      "en": "Prodomo",
+      "zh": "Prodomo",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Prodomo | Dallmayr": {
       "category": "drinks",
       "en": "Prodomo",
@@ -13535,6 +16119,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Profiteroles | Milbona": {
+      "category": "sweets_snacks",
+      "en": "Profiteroles",
+      "zh": "泡芙",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Prosciutto Cotto | CUCINA": {
       "category": "meat",
@@ -13560,6 +16152,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Prosecco DOC, extratrocken | Allini": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Prosecco Frizzante DOC | COSTELLORE": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Prosecco, brut | Sansibar Deluxe": {
       "category": "alcohol",
       "en": null,
@@ -13583,6 +16191,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Puschkin Vodka": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Pustertaler": {
       "category": "dairy",
@@ -13640,6 +16256,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Puten-Rollbraten | MEINE METZGEREI": {
+      "category": "meat",
+      "en": "Turkey roll roast",
+      "zh": "火雞肉卷烤肉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Puten-Schenkel | MEINE METZGEREI": {
       "category": "meat",
       "en": "Turkey legs",
@@ -13671,6 +16295,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Puten-Schnitzel oder -Braten": {
+      "category": "meat",
+      "en": "Turkey Schnitzel or Roast",
+      "zh": "火雞排或火雞烤肉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Putengeschnetzeltes Gyros | Metzgerfrisch": {
       "category": "meat",
@@ -13720,6 +16352,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Raclette Käse": {
+      "category": "dairy",
+      "en": "Raclette cheese",
+      "zh": "Raclette 起司",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Raclette Käse | GOURMET FINEST CUISINE": {
       "category": "dairy",
       "en": "Raclette Cheese",
@@ -13727,6 +16367,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Raclette Käse | LE RUSTIQUE": {
+      "category": "dairy",
+      "en": "Raclette cheese",
+      "zh": "Raclette 起司",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Raclette Käse | ROI DE TREFLE": {
       "category": "dairy",
@@ -13736,6 +16384,30 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Raclette Käse Classic | MILBONA": {
+      "category": "dairy",
+      "en": "Raclette cheese Classic",
+      "zh": "Raclette 起司 Classic",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Raclette Scheiben | EMMI": {
+      "category": "dairy",
+      "en": "Raclette slices",
+      "zh": "Raclette 起司片",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Raclette-/Tiroler Speck | Dulano Selection": {
+      "category": "meat",
+      "en": "Raclette/Tyrolean Speck",
+      "zh": "Raclette/提洛爾 Speck",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Raclette-Grill | Silvercrest": {
       "category": "non_food",
       "en": null,
@@ -13744,6 +16416,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Raclette-Grill | SILVERCREST": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Raclette-Käse | GOURMET FINEST CUISINE": {
       "category": "dairy",
       "en": "Raclette cheese",
@@ -13751,6 +16431,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Raclette-Platte | MEINE METZGEREI": {
+      "category": "meat",
+      "en": "Raclette platter",
+      "zh": "Raclette 拼盤",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Raffaello Geschenkbox | Ferrero": {
       "category": "sweets_snacks",
@@ -13784,6 +16472,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Rahmjoghurt | WEIHENSTEPHAN": {
+      "category": "dairy",
+      "en": "Cream yogurt",
+      "zh": "奶油優格",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Rahmspinat | ALL SEASONS": {
       "category": "vegetables",
       "en": "Creamed Spinach",
@@ -13800,6 +16496,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Rama Cremefine": {
+      "category": "dairy",
+      "en": "Rama Cremefine",
+      "zh": "Rama Cremefine",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Rama Culinesse,": {
       "category": "dairy",
       "en": "Rama Culinesse",
@@ -13807,6 +16511,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Ramazzotti": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Ramen Premium | NISSIN": {
       "category": "instant_food",
@@ -13823,6 +16535,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Rapso 100% reines Rapsöl": {
+      "category": "pantry",
+      "en": "Rapso 100% Pure Rapeseed Oil",
+      "zh": "Rapso 100% 純菜籽油",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Rapsöl | Rapso": {
+      "category": "pantry",
+      "en": "Rapeseed Oil",
+      "zh": "菜籽油",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Rätselbuch": {
       "category": "non_food",
@@ -13888,6 +16616,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Red Label Blended Scotch Whisky | Johnnie Walker": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Reese‘s": {
       "category": "sweets_snacks",
       "en": "Reese's",
@@ -13951,6 +16687,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Reinert Schinken-Nuggetz": {
+      "category": "meat",
+      "en": "Reinert Ham Nuggetz",
+      "zh": "Reinert 火腿 Nuggetz",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Reinert Sport-Salami, Geflügel-Sport-Salami oder Marten Wellness-Salami": {
       "category": "meat",
@@ -14088,6 +16832,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Riesengarnelenschwänze | GOLDEN SEAFOOD": {
+      "category": "seafood",
+      "en": "Giant prawn tails",
+      "zh": "大明蝦尾",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Riesenleberkäs": {
       "category": "meat",
       "en": "Giant Leberkäse",
@@ -14120,6 +16872,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Riesling QbA": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Riesling VDP.Gutswein, Weißwein; Vom großen Fluss Rheingau, vegan, trocken/feinherb | Weingut Balthasar Ress Bio": {
       "category": "alcohol",
       "en": null,
@@ -14127,6 +16887,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Rinder-Fonduefleisch | METZGERFRISCH": {
+      "category": "meat",
+      "en": "Beef fondue meat",
+      "zh": "牛肉火鍋用肉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Rinder-Minutensteaks | METZGERFRISCH": {
       "category": "meat",
@@ -14159,6 +16927,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Ristorante Pizza (Lidl Plus) | Dr. Oetker": {
+      "category": "instant_food",
+      "en": "Ristorante Pizza (With Lidl Plus)",
+      "zh": "Ristorante 披薩（Lidl Plus 專享）",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Ristorante Pizza | Dr. Oetker": {
+      "category": "instant_food",
+      "en": "Ristorante Pizza",
+      "zh": "Ristorante 披薩",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Ristorante Pizza | DR. OETKER": {
       "category": "instant_food",
@@ -14240,6 +17024,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Rohkostsalat | Chef Select": {
+      "category": "vegetables",
+      "en": "Raw vegetable salad",
+      "zh": "生食蔬菜沙拉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Rollbraten Schweizer Art, vom Schweinerücken, küchenfertig gefüllt mit Käse und Schinken oder Rollbraten „Adria“": {
       "category": "meat",
       "en": "Rolled roast Swiss style, from pork back, ready to cook filled with cheese and ham or rolled roast „Adria“",
@@ -14264,6 +17056,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Roner Williams-Birnen-Brand oder Limoncello": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Roquefort AOP | Deluxe": {
       "category": "dairy",
       "en": "Roquefort AOP",
@@ -14279,6 +17079,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Rosenkohl": {
+      "category": "vegetables",
+      "en": "Brussels sprouts",
+      "zh": "芽甘藍",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Rosenmehl Spezialmehl": {
       "category": "pantry",
@@ -14303,6 +17111,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Rote Bete | KING’S CROWN": {
+      "category": "pantry",
+      "en": "Red beets",
+      "zh": "紅甜菜根",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Rote Honigpomelo": {
+      "category": "fruits",
+      "en": "Red Honey Pomelo",
+      "zh": "紅色蜂蜜柚",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Rote Paprika, lose": {
       "category": "vegetables",
@@ -14336,6 +17160,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Rotkohl oder Apfel-Rotkohl | KING’S CROWN": {
+      "category": "pantry",
+      "en": "Red cabbage or apple red cabbage",
+      "zh": "紅高麗菜或蘋果紅高麗菜",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Rotkohl, lose": {
+      "category": "vegetables",
+      "en": "Red cabbage, loose",
+      "zh": "散裝紅甘藍",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Rouladen | MEINE METZGEREI": {
       "category": "meat",
       "en": "Rouladen",
@@ -14359,6 +17199,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Rügenwalder Mühle Pommersche Gutsleberwurst verschiedene Sorten oder Teewurst": {
+      "category": "meat",
+      "en": "Rügenwalder Mühle Pomeranian Gutsleberwurst various varieties or Teewurst",
+      "zh": "Rügenwalder Mühle 波美拉尼亞 Gutsleberwurst 多種口味或 Teewurst",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Rügenwalder Mühle Vegane Mühlen Schnitzel, Nuggets": {
       "category": "meat",
@@ -14424,6 +17272,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Rustikales Baguette | MEINE BACKWELT": {
+      "category": "bread",
+      "en": "Rustic baguette",
+      "zh": "鄉村長棍麵包",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Rustikales Weizenbrot*": {
       "category": "bread",
       "en": "Rustic wheat bread*",
@@ -14431,6 +17287,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "S.Pellegrino oder Acqua Panna Italienisches Mineralwasser": {
+      "category": "drinks",
+      "en": "S.Pellegrino or Acqua Panna Italian Mineral Water",
+      "zh": "S.Pellegrino 或 Acqua Panna 義大利礦泉水",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Saft | Valensina": {
       "category": "drinks",
@@ -14488,6 +17352,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Saint Albray, Chaumes, Saint Agur oder Chavroux": {
+      "category": "dairy",
+      "en": "Saint Albray, Chaumes, Saint Agur or Chavroux",
+      "zh": "Saint Albray、Chaumes、Saint Agur 或 Chavroux",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Saint Albray/ Saint Agur/ Chavroux": {
       "category": "dairy",
       "en": "Saint Albray/ Saint Agur/ Chavroux",
@@ -14528,6 +17400,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Salami | GUT DREI EICHEN": {
+      "category": "meat",
+      "en": "Salami",
+      "zh": "薩拉米",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Salami Trio | Deluxe": {
       "category": "meat",
       "en": "Salami Trio",
@@ -14535,6 +17415,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Salami-Chips | LANDBECK": {
+      "category": "meat",
+      "en": "Salami chips",
+      "zh": "沙拉米脆片",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Salami-Trio | Deluxe": {
       "category": "meat",
@@ -14583,6 +17471,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Salatschale | WONNEMEYER": {
+      "category": "vegetables",
+      "en": "Salad bowl",
+      "zh": "沙拉碗",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Saltletts | LORENZ": {
       "category": "sweets_snacks",
@@ -14704,6 +17600,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Sauerbraten | MEINE METZGEREI": {
+      "category": "meat",
+      "en": "Sauerbraten",
+      "zh": "德式酸醃牛肉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Sauerkirschen | Freshona": {
       "category": "pantry",
       "en": "Sour cherries",
@@ -14744,6 +17648,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Schafkäse/Ziegenkäse | Gazi": {
+      "category": "dairy",
+      "en": "Sheep Cheese/Goat Cheese",
+      "zh": "羊起司/山羊起司",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Schafskäse | SALAKIS": {
       "category": "dairy",
       "en": "Sheep Cheese",
@@ -14760,6 +17672,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Scheiben | Géramont": {
+      "category": "dairy",
+      "en": "Slices",
+      "zh": "切片",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Scheibenkäse | LEERDAMMER": {
       "category": "dairy",
       "en": "Sliced cheese",
@@ -14767,6 +17687,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Scheibenkäse | OLD AMSTERDAM": {
+      "category": "dairy",
+      "en": "Sliced cheese",
+      "zh": "切片起司",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Scheinzypressen in Goldtrend-Keramik": {
       "category": "non_food",
@@ -14784,6 +17712,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Schinken-Aufschnitt": {
+      "category": "meat",
+      "en": "Ham Cold Cuts",
+      "zh": "火腿切片肉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Schinken-Käse-Croissant": {
       "category": "bread",
       "en": "Ham Cheese Croissant",
@@ -14791,6 +17727,30 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Schinken/Hähnchenschinken | HERTA": {
+      "category": "meat",
+      "en": "Ham/chicken ham",
+      "zh": "火腿/雞肉火腿",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Schlagsahne | Milbona": {
+      "category": "dairy",
+      "en": "Whipping cream",
+      "zh": "動物性鮮奶油",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Schlagsahne | MILSANI": {
+      "category": "dairy",
+      "en": "Whipping cream",
+      "zh": "鮮奶油",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Schlagsahne, Gouda, H-Milch | Milbona": {
       "category": "dairy",
@@ -14864,6 +17824,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Schmetterlingsorchidee": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Schmetterlingsorchidee in Keramik": {
       "category": "non_food",
       "en": null,
@@ -14912,6 +17880,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Schoko-Bons | Kinder": {
+      "category": "sweets_snacks",
+      "en": "Chocolate Bons",
+      "zh": "巧克力 Bons",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Schoko-Bons XXL | Kinder": {
       "category": "sweets_snacks",
       "en": "Chocolate Bons XXL",
@@ -14952,6 +17928,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Schoko-Vanille Hörnchen XXL | Bon Gelati": {
+      "category": "sweets_snacks",
+      "en": "Chocolate-Vanilla Horns XXL",
+      "zh": "巧克力香草甜筒 XXL",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Schoko-Weihnachtsmann | WINTERTRAUM": {
       "category": "sweets_snacks",
       "en": "Chocolate Santa Claus",
@@ -14984,6 +17968,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Schokolade | MOSER ROTH": {
+      "category": "sweets_snacks",
+      "en": "Chocolate",
+      "zh": "巧克力",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Schokolade | Yogurette/Kinder": {
       "category": "sweets_snacks",
       "en": "Chocolate",
@@ -14999,6 +17991,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Schokolade/Yogurette | Kinder": {
+      "category": "sweets_snacks",
+      "en": "Chocolate/Yogurette",
+      "zh": "巧克力/Yogurette",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Schokoladen-Kränze | WINTERTRAUM": {
       "category": "sweets_snacks",
@@ -15064,6 +18064,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Schottischer Räucherlachs, Austern-Trilogie, Schweizer Raclette Platte | Deluxe": {
+      "category": "other",
+      "en": "Scottish Smoked Salmon, Oyster Trilogy, Swiss Raclette Platter",
+      "zh": "蘇格蘭煙燻鮭魚、牡蠣三重奏、瑞士 Raclette 拼盤",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Schottland Rundreise": {
       "category": "non_food",
       "en": null,
@@ -15104,6 +18112,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Schwarzwälder Edelobstbrand | MITTERHOF": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Schwarzwälder Schinken | GUT DREI EICHEN": {
       "category": "meat",
       "en": "Black Forest ham",
@@ -15135,6 +18151,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Schweine-Filet": {
+      "category": "meat",
+      "en": "Pork Fillet",
+      "zh": "豬菲力",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Schweine-Geschnetzeltes": {
+      "category": "meat",
+      "en": "Pork Strips",
+      "zh": "豬肉絲",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Schweine-Gyros | Metzgerfrisch": {
       "category": "meat",
@@ -15184,6 +18216,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Schweinefilet | MEINE METZGEREI": {
+      "category": "meat",
+      "en": "Pork fillet",
+      "zh": "豬里肌",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Schweinehals": {
+      "category": "meat",
+      "en": "Pork Neck",
+      "zh": "豬頸肉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Schweizer Raclette Käse | GOURMET FINEST CUISINE": {
       "category": "dairy",
       "en": "Swiss Raclette Cheese",
@@ -15207,6 +18255,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Secco | RAVINI": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Seelenwärmer | DR. OETKER": {
       "category": "pantry",
@@ -15232,6 +18288,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Sekt": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Sekt | Freixenet": {
       "category": "alcohol",
       "en": null,
@@ -15255,6 +18319,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Sekt | STOLZENFELS": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Sekt oder Alkoholfrei | FÜRST VON METTERNICH": {
       "category": "alcohol",
@@ -15336,6 +18408,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Sensor-Messgerät | FERREX": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Settele Eier-Spätzle": {
       "category": "pantry",
       "en": "Settele Egg Spätzle",
@@ -15367,6 +18447,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Silberzwiebeln/Mixed Pickles | Let's have a Party!": {
+      "category": "pantry",
+      "en": "Silver onions/Mixed Pickles",
+      "zh": "銀洋蔥/Mixed Pickles",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Silvester-Deko oder -Accessoire | JES COLLECTION": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Sinalco Cola*, Cola Mix* oder Limo": {
       "category": "drinks",
@@ -15432,6 +18528,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Smoothie | True Fruits": {
+      "category": "drinks",
+      "en": "Smoothie",
+      "zh": "思慕雪",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Snack-Hits | LORENZ": {
+      "category": "sweets_snacks",
+      "en": "Snack Hits",
+      "zh": "零食熱門",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Snowballs Milchcrème | Milka": {
       "category": "sweets_snacks",
       "en": "Snowballs Milk Cream",
@@ -15447,6 +18559,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Soft Toilettenpapier | Floralys": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Soft-Bausteine | JELLY BLOX": {
       "category": "non_food",
@@ -15488,6 +18608,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Sonnenmais | FRESHONA": {
+      "category": "pantry",
+      "en": "Sun corn",
+      "zh": "陽光玉米",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Sonnenmais | KING’S CROWN": {
       "category": "pantry",
       "en": "Sun corn",
@@ -15511,6 +18639,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Spanien Freixenet Mederaño oder Mia": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Spanien Mallorca": {
       "category": "non_food",
@@ -15551,6 +18687,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Specht Gurken": {
+      "category": "pantry",
+      "en": "Specht Cucumbers",
+      "zh": "Specht 黃瓜",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Speisekartoffeln": {
       "category": "vegetables",
@@ -16128,6 +19272,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Tafeltrauben": {
+      "category": "fruits",
+      "en": "Table grapes",
+      "zh": "餐用葡萄",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Tafeltrauben hell": {
       "category": "fruits",
       "en": "Light table grapes",
@@ -16240,6 +19392,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Tchibo Barista": {
+      "category": "drinks",
+      "en": "Tchibo Barista",
+      "zh": "Tchibo Barista",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Tchibo Caffè Crema oder Espresso": {
       "category": "drinks",
       "en": "Tchibo Coffee Crema or Espresso",
@@ -16247,6 +19407,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Tchibo Feine Milde": {
+      "category": "drinks",
+      "en": "Tchibo Fine Mild",
+      "zh": "Tchibo 細緻溫和",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Tchibo Feine Milde Kaffee": {
       "category": "drinks",
@@ -16327,6 +19495,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Tennessee Whiskey/Liqueur | Jack Daniel's": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Tessiner Senfsauce (mit Lidl Plus) | WOLFRAM BERGE": {
       "category": "pantry",
@@ -16416,6 +19592,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-24"
     },
+    "Thomas Henry Tonic Water, Wild Berry": {
+      "category": "drinks",
+      "en": "Thomas Henry Tonic Water, Wild Berry",
+      "zh": "Thomas Henry 湯尼水, 野莓",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Thomy Les Sauces": {
       "category": "pantry",
       "en": "Thomy Les Sauces",
@@ -16456,6 +19640,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Thunfisch Filets | Nixe": {
+      "category": "pantry",
+      "en": "Tuna fillets",
+      "zh": "鮪魚排",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Thunfisch Filets in eigenem Saft | Nixe": {
       "category": "seafood",
       "en": "Tuna Filets in own juice",
@@ -16487,6 +19679,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Tirol Milch Tiroler Adler": {
+      "category": "dairy",
+      "en": "Tirol Milch Tiroler Adler",
+      "zh": "Tirol Milch Tiroler Adler",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Tischgesteck Advent": {
       "category": "non_food",
@@ -16688,6 +19888,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Tortillas | CHIO": {
+      "category": "bread",
+      "en": "Tortillas",
+      "zh": "墨西哥薄餅",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Tortillas XXL | Chio": {
       "category": "sweets_snacks",
       "en": "Tortillas XXL",
@@ -16703,6 +19911,30 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Transporthilfe | WORKZONE": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Trentin Parmigiano Reggiano": {
+      "category": "dairy",
+      "en": "Trentin Parmigiano Reggiano",
+      "zh": "Trentin Parmigiano Reggiano",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Trinkgenuss | Granini": {
+      "category": "drinks",
+      "en": "Trinkgenuss",
+      "zh": "Trinkgenuss",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Trinkgenuss/Selection | Granini": {
       "category": "drinks",
@@ -16792,6 +20024,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Twix | Twix": {
+      "category": "sweets_snacks",
+      "en": "Twix",
+      "zh": "Twix",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "U. S. Rinder-Braten | GOURMET FINEST CUISINE": {
+      "category": "meat",
+      "en": "U. S. Beef roast",
+      "zh": "U. S. 牛肉烤肉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Ultimate Child Shield | Energizer": {
       "category": "non_food",
       "en": null,
@@ -16831,6 +20079,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Ungarische Salami | LANDBECK": {
+      "category": "meat",
+      "en": "Hungarian salami",
+      "zh": "匈牙利薩拉米",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Unser Bester | BARISSIMO": {
       "category": "drinks",
@@ -16960,6 +20216,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Veganes/Vegetarisches Sortiment | Rügenwalder": {
+      "category": "meat",
+      "en": "Vegan/Vegetarian Assortment",
+      "zh": "純素/素食 系列",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Vegetarische Vielfalt | VALESS": {
       "category": "meat",
       "en": "Vegetarian variety",
@@ -16976,6 +20240,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Verpoorten Original Eierlikör": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Via al Castello Valdobbiadene Prosecco Spumante": {
       "category": "alcohol",
       "en": null,
@@ -16991,6 +20263,22 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Viennetta Eis | Langnese": {
+      "category": "sweets_snacks",
+      "en": "Viennetta Ice Cream",
+      "zh": "Viennetta 冰淇淋",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Viennetta Vanilla | LANGNESE": {
+      "category": "sweets_snacks",
+      "en": "Viennetta Vanilla",
+      "zh": "Viennetta 香草",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Viña Albali Gran Selección DO Valdepeñas 2021 | FELIX SOLIS": {
       "category": "alcohol",
@@ -17031,6 +20319,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Vitality Pro Elektrische Zahnbürste | Oral-B": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Vitamin-, Magnesium- oder Calcium-Brausetabletten | MULTINORM": {
       "category": "other",
@@ -17096,6 +20392,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Vodka | ABSOLUT": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Vodka | Sansibar Deluxe": {
       "category": "alcohol",
       "en": null,
@@ -17127,6 +20431,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Volvic Touch oder Tee": {
+      "category": "drinks",
+      "en": "Volvic Touch or Tea",
+      "zh": "Volvic Touch 或 茶",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Vorhänge | HOME CREATION": {
       "category": "non_food",
@@ -17168,6 +20480,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Wackelpudding/Doppel-Decker | Müller": {
+      "category": "dairy",
+      "en": "Jelly pudding/Doppel-Decker",
+      "zh": "果凍布丁/Doppel-Decker",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Waffel-/Gebäckmischung XXL | Sondey": {
       "category": "pantry",
       "en": "Waffle/Pastry Mix XXL",
@@ -17200,6 +20520,22 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
     },
+    "Walnuss Plunder": {
+      "category": "bread",
+      "en": "Walnut Plunder",
+      "zh": "核桃丹麥酥",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Walnussbrötchen | MEINE BACKWELT": {
+      "category": "bread",
+      "en": "Walnut rolls",
+      "zh": "核桃麵包捲",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Walnusskerne | Alesto": {
       "category": "sweets_snacks",
       "en": "Walnut kernels",
@@ -17224,6 +20560,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-24"
     },
+    "Walter Popps Beilagensalat | Popp": {
+      "category": "vegetables",
+      "en": "Walter Popps side salad",
+      "zh": "Walter Popps 配菜沙拉",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Wammerl rohgeräuchert, ohne Schwarte oder Kochschinken": {
       "category": "meat",
       "en": "Wammerl raw-smoked, without rind or cooked ham",
@@ -17247,6 +20591,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Wärmetherapie | SOS": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Wärmflasche | HOME CREATION": {
       "category": "non_food",
@@ -17287,6 +20639,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Wäscheparfüm XXL | Lenor": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Waschmittel | Ariel": {
       "category": "non_food",
@@ -17400,6 +20760,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Weihenstephan Butter oder Die Streichzarte": {
+      "category": "dairy",
+      "en": "Weihenstephan butter or Die Streichzarte",
+      "zh": "Weihenstephan 奶油 或 Die Streichzarte",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Weihenstephan Frische Milch": {
       "category": "dairy",
       "en": "Weihenstephan fresh milk",
@@ -17423,6 +20791,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
+    },
+    "Weihenstephan Joghurt": {
+      "category": "dairy",
+      "en": "Weihenstephan Yogurt",
+      "zh": "Weihenstephan 優格",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Weihenstephan Rahm-Camembert": {
       "category": "dairy",
@@ -17672,6 +21048,54 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Weihnachtsstern (Poinsettie)": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Weihnachtssterne": {
+      "category": "bread",
+      "en": "Christmas Stars",
+      "zh": "聖誕星星",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Weihnachtsstrauß": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Wein- oder Cocktailzubehör | CROFTON": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Weinpaket Weißburgunder/Sauvignon Blanc QbA Premium, Weißwein, trocken": {
+      "category": "alcohol",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Weinsauerkraut | KING’S CROWN": {
+      "category": "pantry",
+      "en": "Wine sauerkraut",
+      "zh": "葡萄酒酸菜",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Weiss Herzen Sterne Brezeln Lebkuchen": {
       "category": "sweets_snacks",
       "en": "Weiss Hearts Stars Pretzels Gingerbread",
@@ -17687,6 +21111,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-24"
+    },
+    "Weißer Leberkäs oder Schweinskäs": {
+      "category": "meat",
+      "en": "White Leberkäs or Pork Loaf",
+      "zh": "白Leberkäs或豬肉捲",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Weißkäse | Milbona": {
       "category": "dairy",
@@ -17720,6 +21152,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Werkstatt-Zubehör | JES COLLECTION": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Westliches Mittelmeer Kreuzfahrt & Baden | AIDAcosma": {
       "category": "non_food",
       "en": null,
@@ -17751,6 +21191,30 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Wiederaufladbare Batterien | ACTIV ENERGY": {
+      "category": "non_food",
+      "en": null,
+      "zh": null,
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Wiener Würstchen | GUT DREI EICHEN": {
+      "category": "meat",
+      "en": "Wiener sausages",
+      "zh": "維也納香腸",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
+    "Wiener Würstchen oder Schweinsbratwürstl": {
+      "category": "meat",
+      "en": "Vienna Sausages or Pork Bratwurst",
+      "zh": "維也納香腸或豬肉烤香腸",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Wienerle Croissant": {
       "category": "bread",
@@ -17912,6 +21376,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
     },
+    "Wintertee | Meßmer": {
+      "category": "drinks",
+      "en": "Wintertee",
+      "zh": "Wintertee",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Wintertee | Teekanne": {
       "category": "drinks",
       "en": "Winter tea",
@@ -17943,6 +21415,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Wolfram Berge Tessiner Senfsauce": {
+      "category": "pantry",
+      "en": "Wolfram Berge Ticino Mustard Sauce",
+      "zh": "Wolfram Berge 提契諾芥末醬",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Wolfsbarsch | Deluxe": {
       "category": "seafood",
@@ -18072,6 +21552,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-12-14"
     },
+    "Zaziki | Apostels": {
+      "category": "pantry",
+      "en": "Zaziki",
+      "zh": "Zaziki",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Zaziki | Milbona": {
       "category": "dairy",
       "en": "Tzatziki",
@@ -18079,6 +21567,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-12-06"
+    },
+    "Zentis Frühstücks-Konfitüre,": {
+      "category": "pantry",
+      "en": "Zentis Breakfast Jam",
+      "zh": "Zentis 早餐果醬",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Zero Sirup | ALDI SPORTS": {
       "category": "drinks",
@@ -18088,6 +21584,14 @@
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
     },
+    "Zespri Kiwi „Gold“ Jumbo": {
+      "category": "fruits",
+      "en": "Zespri Kiwi „Gold“ Jumbo",
+      "zh": "Zespri 奇異果 „Gold“ Jumbo",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
+    },
     "Ziegenfrischkäse | Deluxe": {
       "category": "dairy",
       "en": "Goat fresh cheese",
@@ -18095,6 +21599,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-29"
+    },
+    "Ziegenkäse | Der Grüne Altenburger": {
+      "category": "dairy",
+      "en": "Goat cheese",
+      "zh": "山羊起司",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Zillertaler Bergkäse": {
       "category": "dairy",
@@ -18183,6 +21695,14 @@
       "rules": "7aa1f2fb1d2f",
       "model": "claude-haiku-5-5",
       "added": "2026-11-23"
+    },
+    "Zott Zottarella Minis": {
+      "category": "dairy",
+      "en": "Zott Zottarella Minis",
+      "zh": "Zott Zottarella Minis",
+      "rules": "7aa1f2fb1d2f",
+      "model": "claude-haiku-5-5",
+      "added": "2026-12-22"
     },
     "Zucchini": {
       "category": "vegetables",
