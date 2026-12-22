@@ -9,10 +9,13 @@ const retailers = { lidl: 'Lidl', aldi: 'ALDI SÜD', edeka: 'EDEKA Braun' };
 const categoryNames = new Map(offers.filter(offer => offer.categories).map(offer => [offer.category, offer.categories]));
 const storageKey = 'weekly-offers.favorites.v1';
 const languageKey = 'weekly-offers.language.v1';
+// what each favourite is ({ name, brand, category } by offer id), so it can be matched against later
+// weeks even after its own offer has left the catalog
+const productsKey = 'weekly-offers.favorite-products.v1';
 
 const translations = {
   en: {
-    title: 'Weekly offers', week: 'Flyer week', language: 'Language', search: 'Search for a product or brand',
+    title: 'Weekly offers', favoriteDeals: 'Your favorites on offer', week: 'Flyer week', language: 'Language', search: 'Search for a product or brand',
     filters: 'Filter offers', all: 'All stores', categoryFilters: 'Filter by category', allCategories: 'All categories', offers: 'Offers', saved: 'Favorites',
     more: 'Show more offers', close: 'Close', preview: 'Upcoming',
     noImage: 'No product image', noPrice: 'See flyer for price', loyalty: 'With Lidl Plus',
@@ -26,7 +29,7 @@ const translations = {
     storage: 'Browser storage is unavailable. Favorites will last until you reload.'
   },
   de: {
-    title: 'Wochenangebote', week: 'Prospektwoche', language: 'Sprache', search: 'Produkt oder Marke suchen',
+    title: 'Wochenangebote', favoriteDeals: 'Deine Merkliste im Angebot', week: 'Prospektwoche', language: 'Sprache', search: 'Produkt oder Marke suchen',
     filters: 'Angebote filtern', all: 'Alle Märkte', categoryFilters: 'Nach Kategorie filtern', allCategories: 'Alle Kategorien', offers: 'Angebote', saved: 'Merkliste',
     more: 'Weitere Angebote anzeigen', close: 'Schließen', preview: 'Vorschau',
     noImage: 'Kein Produktbild', noPrice: 'Preis siehe Prospekt', loyalty: 'Mit Lidl Plus',
@@ -40,7 +43,7 @@ const translations = {
     storage: 'Der Browser erlaubt keine dauerhafte Speicherung. Die Merkliste gilt bis zum Neuladen.'
   },
   'zh-TW': {
-    title: '每週特價', week: '優惠週期', language: '語言', search: '搜尋商品或品牌',
+    title: '每週特價', favoriteDeals: '收藏商品特價中', week: '優惠週期', language: '語言', search: '搜尋商品或品牌',
     filters: '篩選優惠', all: '所有超市', categoryFilters: '依類別篩選', allCategories: '所有類別', offers: '優惠商品', saved: '我的收藏',
     more: '顯示更多優惠', close: '關閉', preview: '即將開始',
     noImage: '沒有商品圖片', noPrice: '價格請見型錄', loyalty: '限 Lidl Plus 會員',
@@ -136,8 +139,32 @@ function readFavorites(value) {
   return new Set(Array.isArray(parsed) ? parsed.filter(id => typeof id === 'string') : []);
 }
 
+let favoriteProducts = {};
+
+/** Remember what the favourites are, for those whose offer is in the catalog; forget removed ones. */
+function saveFavoriteProducts() {
+  try {
+    favoriteProducts = { ...JSON.parse(localStorage.getItem(productsKey) ?? '{}'), ...favoriteProducts };
+  } catch {
+    // Unavailable or malformed: what this page knows still applies.
+  }
+  const kept = {};
+  for (const id of favorites) {
+    const offer = offersById.get(id);
+    const product = offer ? { name: offer.name, brand: offer.brand, category: offer.category } : favoriteProducts[id];
+    if (product) kept[id] = product;
+  }
+  favoriteProducts = kept;
+  try {
+    localStorage.setItem(productsKey, JSON.stringify(kept));
+  } catch {
+    // They still apply until the page is reloaded.
+  }
+}
+
 try {
   favorites = readFavorites(localStorage.getItem(storageKey));
+  saveFavoriteProducts();
 } catch {
   // The catalog can still run if browser storage is unavailable.
 }
@@ -158,6 +185,7 @@ function toggleFavorite(id) {
   const activeButton = document.activeElement;
   if (favorites.has(id)) favorites.delete(id);
   else favorites.add(id);
+  saveFavoriteProducts(); // before the ids: another tab reads both when the ids change
   let stored = true;
   try {
     localStorage.setItem(storageKey, JSON.stringify([...favorites]));
@@ -181,6 +209,7 @@ function heart(offer) {
 function reloadFavorites(value) {
   try {
     favorites = readFavorites(value === undefined ? localStorage.getItem(storageKey) : value);
+    saveFavoriteProducts();
     favoritesChanged({});
   } catch {
     // Ignore malformed values, or storage that is unavailable.

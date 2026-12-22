@@ -21,6 +21,8 @@ main { padding: 26px 0 48px; }
 .pill, .more, .close { border: 1px solid #9CB7C7; border-radius: 999px; background: white; padding: 9px 14px; font-size: .925rem; min-height: 42px; }
 .pill[aria-pressed="true"], .more { background: var(--navy); border-color: var(--navy); color: white; }
 #saved { margin-inline-start: auto; }
+.favorite-deals { margin-bottom: 26px; padding-bottom: 26px; border-bottom: 1px solid var(--line); }
+.favorite-deals > h2 { margin: 0 0 12px; font-size: 1.3rem; }
 #count { color: var(--muted); margin: 23px 0 12px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 255px), 1fr)); gap: 16px; }
 .card { position: relative; display: flex; flex-direction: column; background: white; border: 1px solid var(--line); border-radius: 15px; overflow: hidden; }

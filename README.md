@@ -26,6 +26,12 @@ http://localhost:8080/:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
+Above the search box, `index.html` shows the selected week's offers that match your favourites,
+from any store, cheapest first. Fresh food (fruit, vegetables, meat, fish, eggs) matches by kind,
+so a saved "Chiquita Bananen" also finds Lidl's "Bananen"; everything else needs the same brand and
+name. The matching compares words in the German names (`favorites-match.js`), so it can miss or
+mismatch. Search and the filter buttons don't change this section.
+
 `index.html` and `offer.html` share three files:
 
 - `catalog.js`: the offers, as `window.CATALOG = […]`

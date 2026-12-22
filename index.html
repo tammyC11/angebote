@@ -18,6 +18,10 @@
   </div>
 </div></header>
 <main class="wrap">
+  <section class="favorite-deals" id="favorite-deals" aria-labelledby="favorite-deals-title" hidden>
+    <h2 id="favorite-deals-title"></h2>
+    <div class="grid" id="favorite-deals-grid"></div>
+  </section>
   <div class="controls">
     <label><span class="sr" id="search-label">Produkt oder Marke suchen</span><input class="search" id="search" type="search" placeholder="Produkt oder Marke suchen"></label>
     <div class="filters" id="filters" role="group" aria-label="Angebote filtern">
@@ -39,6 +43,7 @@
   <div id="detail-body"></div>
 </dialog>
 <script src="catalog.js"></script>
+<script src="favorites-match.js"></script>
 <script src="site.js"></script>
 <script>
 // The list page. Shared texts, language, favourites and card drawing are in site.js.
@@ -80,6 +85,7 @@ function favoritesChanged({ stored, activeButton } = {}) {
     byId('storage-status').hidden = false;
   }
   syncHearts();
+  renderFavoriteDeals();
   if (favoritesOnly) render();
   else updateFavoritesCount();
   if (activeButton && !activeButton.isConnected && !dialog.open) saved.focus();
@@ -106,6 +112,25 @@ function card(offer) {
   return article;
 }
 
+// Offers of the selected week that match a favourite. Search and the filter buttons don't apply.
+let favoriteDealsShown = '';
+
+function renderFavoriteDeals() {
+  if (!globalThis.favoriteMatching) return; // the rest of the page still works without it
+  const key = [weekSelect.value, language, ...favorites].join('|');
+  if (key === favoriteDealsShown) return; // don't redraw (and reload pictures) while typing
+  favoriteDealsShown = key;
+  const section = byId('favorite-deals');
+  const list = byId('favorite-deals-grid');
+  const focused = list.contains(document.activeElement) ? document.activeElement.dataset.favorite : null;
+  const deals = favoriteMatching.favoriteDeals(offers, weekSelect.value,
+    [...favorites].map(id => favoriteProducts[id]).filter(Boolean));
+  byId('favorite-deals-title').textContent = t.favoriteDeals + ' (' + deals.length + ')';
+  list.replaceChildren(...deals.map(card));
+  section.hidden = deals.length === 0;
+  if (focused) list.querySelector(`[data-favorite="${focused}"]`)?.focus();
+}
+
 function appendBatch(moveFocus = false) {
   const batch = matches.slice(shown, shown + batchSize).map(card);
   grid.append(...batch);
@@ -128,6 +153,7 @@ function render() {
   renderCategoryButtons();
   saved.setAttribute('aria-pressed', String(favoritesOnly));
   updateFavoritesCount();
+  renderFavoriteDeals();
   grid.replaceChildren();
   shown = 0;
   appendBatch();
@@ -241,7 +267,9 @@ function syncDetail() {
   const id = location.hash.slice('#offer='.length);
   const offer = location.hash.startsWith('#offer=') && offersById.get(id);
   if (offer && offer.id !== detailOffer?.id) {
-    const trigger = grid.querySelector(`[data-offer="${offer.id}"]`);
+    // the card that was clicked may be in the favourites section, not in the main list
+    const trigger = document.activeElement?.dataset.offer === offer.id
+      ? document.activeElement : grid.querySelector(`[data-offer="${offer.id}"]`);
     openDetail(offer, trigger);
   } else if (!offer && dialog.open) {
     dialog.close();
