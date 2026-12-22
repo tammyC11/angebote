@@ -49,6 +49,7 @@
 <script src="catalog.js"></script>
 <script src="favorites-match.js"></script>
 <script src="site.js"></script>
+<script src="offer-order.js"></script>
 <script>
 // The list page. Shared texts, language, favourites and card drawing are in site.js.
 const weeks = new Map(offers.map(offer => [offer.week, offer.weekEnd]));
@@ -176,6 +177,8 @@ function render() {
     (!category || offer.category === category) &&
     terms.every(term => searchIndex.get(offer.id).includes(term))
   );
+  // Sorted when the list is drawn, not on every heart tap, so cards don't move away under the finger.
+  matches = globalThis.offerOrder?.defaultOrder(matches, offer => savedIdsFor(offer.id).length > 0) ?? matches;
   byId('count').textContent = t.count(matches.length);
   retailerButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.retailer === retailer)));
   renderCategoryButtons();

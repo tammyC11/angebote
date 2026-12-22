@@ -36,6 +36,10 @@ A heart is filled on every offer that counts as something you saved, and tapping
 saved product. The "Favorites" button in the header lists what you saved, from any week, with a
 button to remove each one.
 
+The list below is sorted: offers that match a favourite first, then organic ("Bio") ones, then the
+biggest sale first (`offer-order.js`). Most EDEKA offers print no old price or percentage, so they
+count as no sale. A newly saved product moves up the next time the list is drawn.
+
 `index.html` and `offer.html` share three files:
 
 - `catalog.js`: the offers, as `window.CATALOG = […]`
